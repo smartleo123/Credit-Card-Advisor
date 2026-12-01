@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-11-28",
+  "data_date": "2026-12-01",
   "slug": "fast-food",
   "title_zh": "速食",
   "amount_twd": 1000,
@@ -97,93 +97,6 @@
         "total": 16,
         "scenario": "best",
         "net_rate_bp": 730
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "cathay-cube",
-      "card_name": "國泰世華 CUBE 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": "autumn",
-        "tier": "level1",
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "今天切到「秋日遊」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "autumn",
-        "tier": "level1",
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "今天切到「秋日遊」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "autumn",
-        "tier": "level1",
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "今天切到「秋日遊」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          500,
-          2000,
-          5000
-        ],
-        "base": [
-          25,
-          100,
-          250
-        ],
-        "best": [
-          25,
-          100,
-          250
-        ],
-        "once": [
-          25,
-          100,
-          250
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "必勝客"
-        ],
-        "count": 1,
-        "total": 16,
-        "scenario": "best",
-        "net_rate_bp": 500
       },
       "reviewed": true
     },
@@ -1178,6 +1091,87 @@
         "scenario": "best",
         "net_rate_bp": 300
       },
+      "reviewed": true
+    },
+    {
+      "card_id": "cathay-cube",
+      "card_name": "國泰世華 CUBE 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level1",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：持有 CUBE 正卡即是。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level1",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：持有 CUBE 正卡即是。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level3",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 3」：成為國泰世華財富管理貴賓，次月升級。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-11-13",
+      "monthly": {
+        "twd": [
+          500,
+          2000,
+          5000
+        ],
+        "base": [
+          10,
+          40,
+          100
+        ],
+        "best": [
+          16.5,
+          66,
+          165
+        ],
+        "once": [
+          10,
+          40,
+          100
+        ]
+      },
+      "tie": true,
       "reviewed": true
     },
     {

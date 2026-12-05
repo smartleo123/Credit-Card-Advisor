@@ -3,8 +3,8 @@
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
   "api_version": 1,
-  "data_date": "2026-12-01",
-  "generated_at": "2026-12-01T01:04:03.320Z",
+  "data_date": "2026-12-05",
+  "generated_at": "2026-12-05T05:13:53.003Z",
   "cards": [
     {
       "id": "amex-regent",
@@ -55815,7 +55815,25 @@
       "method_issuer_note_zh": "全家官網：刷卡只收台新、中信、國泰世華、玉山、富邦、聯邦、永豐、新光；新光卡 2026/12/1 起停收。LINE Pay 只收中信、台北富邦、聯邦、台新卡。全盈+PAY 可綁 15 家銀行。",
       "logo": "/logos/merchants/familymart.webp",
       "logo_source": "https://commons.wikimedia.org/wiki/Special:FilePath/FamilyMart_Logo_(2016-).svg (Wikimedia Commons SVG, rendered 192px 2026-10-30)",
-      "domain": "www.familymart.com.tw"
+      "domain": "www.familymart.com.tw",
+      "guide": [
+        {
+          "text_zh": "My FamiPay 綁卡的線下交易有單筆上限：國泰 3,000 元，中信、聯邦 1,000 元。",
+          "source_id": "src-guide-8e34a16dbb-20261205",
+          "quote": "線下交易國泰每筆上限金額3000元；中信、聯邦上限金額1000元"
+        },
+        {
+          "text_zh": "富邦信用卡綁定 My FamiPay 後，2024/1/1 起不能繳代收。",
+          "source_id": "src-guide-8e34a16dbb-20261205",
+          "quote": "2024/1/1起綁定富邦信用卡不支援繳代收功能"
+        },
+        {
+          "text_zh": "在全家代收國稅、地方稅，繳費上限是 3 萬元。",
+          "source_id": "src-guide-8e34a16dbb-20261205",
+          "quote": "地方稅(牌照、房屋、地價稅等)＊國稅、地方稅繳費上限3萬元"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "hilife",
@@ -56197,7 +56215,20 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/momo.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.momoshop.com.tw&sz=128",
-      "domain": "www.momoshop.com.tw"
+      "domain": "www.momoshop.com.tw",
+      "guide": [
+        {
+          "text_zh": "momo 分次配訂單成立時，要一次付清整筆分次配金額。",
+          "source_id": "src-guide-4c8a2eacc7-20261205",
+          "quote": "訂單成立時一次支付整筆分次配訂單金額，可使用付款方式依結帳頁顯示為準。"
+        },
+        {
+          "text_zh": "momo 分次配不接受貨到付款。",
+          "source_id": "src-guide-4c8a2eacc7-20261205",
+          "quote": "分次配服務(下稱本服務)不接受貨到付款，其他付款選項及權益請參考會員中心之「付款方式說明」。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "pchome",
@@ -56253,7 +56284,30 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/coupang.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.coupang.com&sz=128",
-      "domain": "www.coupang.com"
+      "domain": "www.coupang.com",
+      "guide": [
+        {
+          "text_zh": "酷澎支付方式列有國內外發行的信用卡。",
+          "source_id": "src-guide-1276bb89d1-20261205",
+          "quote": "國内/外發行的信用卡"
+        },
+        {
+          "text_zh": "火箭跨境：訂單超過 NT$2,000（含運費）或半年內免稅購買超過 6 次，要付關稅。",
+          "source_id": "src-guide-1276bb89d1-20261205",
+          "quote": "由海外進口商品的訂單金額超過新台幣 2000 元（包含運費），或半年內（1-6 月／7-12 月）購買免稅超過 6 次，須支付關稅（含增值稅）給海關。"
+        },
+        {
+          "text_zh": "火箭跨境結帳時會預收預估關稅，之後退還溢收的部分。",
+          "source_id": "src-guide-1276bb89d1-20261205",
+          "quote": "所有訂單會在結帳時預收預估關稅/費用，我們將在產品完成通關日後 2 個工作日處理退款程序"
+        },
+        {
+          "text_zh": "預收的關稅如果不夠，酷澎不會再補收。",
+          "source_id": "src-guide-1276bb89d1-20261205",
+          "quote": "但如果預收關稅不足，則不會再向顧客補收費用。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "taobao",
@@ -56422,7 +56476,30 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/starbucks.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.starbucks.com.tw&sz=128",
-      "domain": "www.starbucks.com.tw"
+      "domain": "www.starbucks.com.tw",
+      "guide": [
+        {
+          "text_zh": "隨行卡自動儲值只能綁一張信用卡，限 VISA、Master、JCB。",
+          "source_id": "src-guide-cb7cd274d9-20261205",
+          "quote": "僅能設定一張信用卡，並僅接受 VISA、Master、JCB 卡設定，無法接受國外卡與 AE 卡。"
+        },
+        {
+          "text_zh": "隨行卡自動儲值每日每張卡上限 3,000 元。",
+          "source_id": "src-guide-cb7cd274d9-20261205",
+          "quote": "本服務每日每卡儲值金額上限為3,000元。"
+        },
+        {
+          "text_zh": "自動儲值後退貨，款項退回隨行卡，門市無法信用卡退刷。",
+          "source_id": "src-guide-cb7cd274d9-20261205",
+          "quote": "原支付的款項將會退回至隨行卡預設卡中，門市無法進行信用卡退刷，並取消這筆自動儲值"
+        },
+        {
+          "text_zh": "星巴克電子卡只能在手機 APP 內支付與儲值。",
+          "source_id": "src-guide-b9588e32ce-20261205",
+          "quote": "電子卡僅能透過行動裝置使用星巴克APP進行支付及儲值"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "louisa",
@@ -57189,7 +57266,30 @@
       "category_id": "streaming",
       "logo": "/logos/merchants/netflix.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.netflix.com&sz=128",
-      "domain": "www.netflix.com"
+      "domain": "www.netflix.com",
+      "guide": [
+        {
+          "text_zh": "Netflix 刷卡付費需啟用自動扣繳功能。",
+          "source_id": "src-guide-f609dd1828-20261205",
+          "quote": "我們接受下列卡片，但必須啟用自動扣繳功能。"
+        },
+        {
+          "text_zh": "Netflix 提醒：刷卡前可能要先開啟卡片的跨國交易功能。",
+          "source_id": "src-guide-f609dd1828-20261205",
+          "quote": "可能需啟用卡片的跨國交易功能。"
+        },
+        {
+          "text_zh": "也可透過電信業者合作夥伴，把 Netflix 併入電信帳單。",
+          "source_id": "src-guide-f609dd1828-20261205",
+          "quote": "以下合作夥伴可讓您將 Netflix 併入帳單，或提供包含 Netflix 的方案。"
+        },
+        {
+          "text_zh": "Netflix 每月在註冊日收費，不提供年繳或多月方案。",
+          "source_id": "src-guide-f609dd1828-20261205",
+          "quote": "每月會在您註冊的日期收費。我們不提供年度、多月或終身的會員資格。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "disney-plus",
@@ -57492,7 +57592,30 @@
         "所得稅",
         "牌照稅"
       ],
-      "category_id": "tax"
+      "category_id": "tax",
+      "guide": [
+        {
+          "text_zh": "信用卡繳稅要付發卡機構服務費，標準請洽發卡銀行。",
+          "source_id": "src-guide-da95b859bc-20261205",
+          "quote": "使用信用卡繳稅需支付發卡機構服務費，服務費收取標準請先洽各發卡機構"
+        },
+        {
+          "text_zh": "綜所稅自繳只能用本人或配偶的信用卡，每申報戶限 1 張。",
+          "source_id": "src-guide-da95b859bc-20261205",
+          "quote": "以同一申報戶內之納稅義務人本人或配偶名義持有之信用卡(限已參加金融資訊系統之發卡機構所發行之信用卡且每一申報戶以1張信用卡為限)"
+        },
+        {
+          "text_zh": "汽機車牌照稅可用信用卡繳（車籍號碼有中文字者除外）。",
+          "source_id": "src-guide-da95b859bc-20261205",
+          "quote": "汽(機)車使用牌照稅(車籍號碼有中文字者除外)"
+        },
+        {
+          "text_zh": "查核定稅款可用行動裝置掃 TWQR 或財政部網路繳稅服務網站取得授權碼。",
+          "source_id": "src-guide-da95b859bc-20261205",
+          "quote": "行動裝置掃描TWQR-Code或財政部網路繳稅服務網站"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "utilities-generic",
@@ -57589,7 +57712,25 @@
       "category_id": "online",
       "logo": "/logos/merchants/yahoo-shopping.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=tw.buy.yahoo.com&sz=128",
-      "domain": "tw.buy.yahoo.com"
+      "domain": "tw.buy.yahoo.com",
+      "guide": [
+        {
+          "text_zh": "購物中心可用信用卡、超商取貨付款、貨到付款、LINE Pay、Apple Pay 等。",
+          "source_id": "src-guide-1fb2839f07-20261205",
+          "quote": "目前提供信用卡(一次付清/分期付款/紅利折抵)、7-11 ibon 繳費、超商付款取貨、貨到付款、LINE Pay、Apple Pay"
+        },
+        {
+          "text_zh": "各商品可用的付款方式，以賣場頁面標示為準。",
+          "source_id": "src-guide-1fb2839f07-20261205",
+          "quote": "各商品可用付款方式以各賣場標示為主。"
+        },
+        {
+          "text_zh": "超商取貨付款的金額限制：扣掉購物金等折抵後 390 到 19,999 元。",
+          "source_id": "src-guide-9dc755ccec-20261205",
+          "quote": "扣除購物金、超贈點折抵的消費金額，只要在390元(含)以上，19,999元(含)以下，都可以使用超商取貨付款"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "mister-donut",
@@ -58236,7 +58377,25 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/ruten.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.ruten.com.tw&sz=128",
-      "domain": "www.ruten.com.tw"
+      "domain": "www.ruten.com.tw",
+      "guide": [
+        {
+          "text_zh": "露天的收款方式由賣家刊登商品時自行設定，各商品可能不同。",
+          "source_id": "src-guide-77529d9a06-20261205",
+          "quote": "賣家於刊登商品頁面時於「收款方式」之欄位"
+        },
+        {
+          "text_zh": "露天提供多達 11 種支付方式。",
+          "source_id": "src-guide-fd8b612e31-20261205",
+          "quote": "露天提供多達 11 種的支付方式"
+        },
+        {
+          "text_zh": "露天說明信用卡服務費由賣家負擔。",
+          "source_id": "src-guide-fd8b612e31-20261205",
+          "quote": "信用卡服務費皆由「賣家」負擔"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "pinkoi",
@@ -58356,9 +58515,35 @@
         "shein"
       ],
       "category_id": "online",
+      "cross_border_online": true,
+      "note_zh": "SHEIN 是國外商店，台灣站用新台幣標價，可能被收國外交易手續費。本站還沒確認實際扣款幣別，先保守用國內回饋扣掉手續費計算，實際可能比較高。",
+      "billed_twd": true,
       "logo": "/logos/merchants/shein.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.shein.com&sz=128",
-      "domain": "www.shein.com"
+      "domain": "www.shein.com",
+      "guide": [
+        {
+          "text_zh": "SHEIN 台灣站提供貨到付款。",
+          "source_id": "src-guide-b2eda7cc61-20261205",
+          "quote": "我們為台灣客戶提供貨到付款服務。您可以在收到訂單時付款"
+        },
+        {
+          "text_zh": "沒有 PayPal 帳戶，也能在 PayPal 頁面用卡結帳。",
+          "source_id": "src-guide-b2eda7cc61-20261205",
+          "quote": "即使您沒有Paypal賬戶，您也可以結算"
+        },
+        {
+          "text_zh": "結帳時積分最多可折抵總金額的 30%。",
+          "source_id": "src-guide-b2eda7cc61-20261205",
+          "quote": "您在結算時最多可使用總金額30%的積分"
+        },
+        {
+          "text_zh": "每筆訂單只能用一張優惠券，不能疊用。",
+          "source_id": "src-guide-b2eda7cc61-20261205",
+          "quote": "優惠券不能組合。一個訂單只可用一個優惠券。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "temu",
@@ -59378,7 +59563,25 @@
       ],
       "accepted_methods_checked": "2026-10-31",
       "accepted_methods_partial": true,
-      "domain": "www.nationwide.com.tw"
+      "domain": "www.nationwide.com.tw",
+      "guide": [
+        {
+          "text_zh": "全國電子線上購物只收台灣發行的 Visa、Master、JCB 卡。",
+          "source_id": "src-guide-264f763513-20261205",
+          "quote": "付款方式僅支援台灣發行的 Visa 、Master 與 JCB 信用卡／簽帳金融卡（需有刷卡消費功能）"
+        },
+        {
+          "text_zh": "信用卡分期可選 3 期或 6 期。",
+          "source_id": "src-guide-264f763513-20261205",
+          "quote": "信用卡分期付款可分3期或6期。"
+        },
+        {
+          "text_zh": "下單後客服無法改付款方式，要改分期得取消訂單重下。",
+          "source_id": "src-guide-264f763513-20261205",
+          "quote": "客服人員無法對信用卡付款方式做更改，請取消訂單再重新訂購。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "holytone",
@@ -59422,7 +59625,30 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/hola.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.hola.com.tw&sz=128",
-      "domain": "www.hola.com.tw"
+      "domain": "www.hola.com.tw",
+      "guide": [
+        {
+          "text_zh": "官網提供信用卡、ATM 轉帳、電子支付。",
+          "source_id": "src-guide-d092595ed5-20261205",
+          "quote": "本網站目前提供信用卡、ATM 轉帳、電子支付等方式支付價金。"
+        },
+        {
+          "text_zh": "官網信用卡不收郵政金融卡；銀行 VISA 卡視各銀行是否與聯合信用卡中心合作。",
+          "source_id": "src-guide-db266454a9-20261205",
+          "quote": "不受理郵政金融卡；銀行VISA卡視各銀行是否與聯合信用"
+        },
+        {
+          "text_zh": "官網訂單依商品品項分開授權，帳單金額會和訂單總額不同；想參加銀行活動要留意。",
+          "source_id": "src-guide-db266454a9-20261205",
+          "quote": "HOLA 和樂家居官網購物將會依您購買商品品項分別獨立授權請款，若您欲參與銀行活動，無法以訂單金額單一授權請款。"
+        },
+        {
+          "text_zh": "官網分期門檻：單筆滿 NT$7,000 可 3 期 0 利率，滿 NT$20,000 可 6 期。",
+          "source_id": "src-guide-db266454a9-20261205",
+          "quote": "單筆訂單結帳滿NT$7,000可享有3期0利率、滿NT$20,000可享6期0利率。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "sunfar",
@@ -59501,7 +59727,30 @@
       "category_id": "home",
       "logo": "/logos/merchants/nitori.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.nitori.com.tw&sz=128",
-      "domain": "www.nitori.com.tw"
+      "domain": "www.nitori.com.tw",
+      "guide": [
+        {
+          "text_zh": "宜得利官網刷卡以新台幣計價。",
+          "source_id": "src-guide-03389743df-20261205",
+          "quote": "信用卡付款可使用VISA、MasterCard、JCB等信用卡進行交易，交易幣別皆以新台幣計算。"
+        },
+        {
+          "text_zh": "官網信用卡分期：滿 5,000 元可分 3 期，滿 10,000 元可分 6 期。",
+          "source_id": "src-guide-03389743df-20261205",
+          "quote": "訂單金額滿5,000元可分三期，滿10,000元可分六期"
+        },
+        {
+          "text_zh": "美國運通卡只能在線上刷一次付清。",
+          "source_id": "src-guide-03389743df-20261205",
+          "quote": "接受美國運通卡一次付清，目前僅提供線上刷卡方式付款"
+        },
+        {
+          "text_zh": "選 ATM 匯款要在 6 小時內轉入虛擬帳號，逾期失效。",
+          "source_id": "src-guide-03389743df-20261205",
+          "quote": "請於6小時內將款項轉至虛擬帳戶，如逾期未完成付款，虛擬帳戶將會失效"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "gu",
@@ -59650,7 +59899,30 @@
       "category_id": "gaming",
       "logo": "/logos/merchants/nintendo-eshop.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.nintendo.com&sz=128",
-      "domain": "www.nintendo.com"
+      "domain": "www.nintendo.com",
+      "guide": [
+        {
+          "text_zh": "eShop 結帳時，系統會優先使用帳號餘額。",
+          "source_id": "src-guide-d97f21e944-20261205",
+          "quote": "結帳時系統會優先使用餘額"
+        },
+        {
+          "text_zh": "eShop 餘額可用信用卡增值。",
+          "source_id": "src-guide-366b2e742b-20261205",
+          "quote": "餘額可透過信用卡增值。"
+        },
+        {
+          "text_zh": "未滿 18 歲的帳號無法登錄信用卡，付款方式預設為只用餘額。",
+          "source_id": "src-guide-d97f21e944-20261205",
+          "quote": "由於未滿18歲的帳號無法登錄「信用卡」，付款方式會預設為「僅用餘額」。"
+        },
+        {
+          "text_zh": "台灣的 Nintendo Switch Online 12 個月方案標價新台幣 599 元。",
+          "source_id": "src-guide-366b2e742b-20261205",
+          "quote": "12個月（365日）：TWD 599"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "playstation-store",
@@ -59662,7 +59934,20 @@
       "category_id": "gaming",
       "logo": "/logos/merchants/playstation-store.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=store.playstation.com&sz=128",
-      "domain": "store.playstation.com"
+      "domain": "store.playstation.com",
+      "guide": [
+        {
+          "text_zh": "PlayStation Store 帳戶最多可儲存 3 張信用卡／金融卡。",
+          "source_id": "src-guide-b338bb07cb-20261205",
+          "quote": "信用卡/金融卡 (最多 3 張)"
+        },
+        {
+          "text_zh": "成人帳戶有線上錢包，可用已登記的付款方式或禮物卡儲值。",
+          "source_id": "src-guide-b338bb07cb-20261205",
+          "quote": "可使用已登記的付款方式或 PlayStation 禮物卡為您的電子錢包儲值"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "xbox-store",
@@ -59707,7 +59992,25 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/iqiyi.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.iqiyi.com&sz=128",
-      "domain": "www.iqiyi.com"
+      "domain": "www.iqiyi.com",
+      "guide": [
+        {
+          "text_zh": "愛奇藝直接付款的方式有信用卡／簽帳金融卡、街口支付、全支付。",
+          "source_id": "src-guide-ad90b4f7b7-20261205",
+          "quote": "【直接使用信用卡/签帐金融卡支付/街口支付/全支付】"
+        },
+        {
+          "text_zh": "也可以用 Apple 支付訂閱，可綁信用卡或電信帳單。",
+          "source_id": "src-guide-ad90b4f7b7-20261205",
+          "quote": "【苹果支付】（支持绑定信用卡、电信账单支付）"
+        },
+        {
+          "text_zh": "用 Apple 或 Google Play 訂閱的，要到各自帳號取消，愛奇藝的自動續費頁面無法操作。",
+          "source_id": "src-guide-ad90b4f7b7-20261205",
+          "quote": "*该界面内无法操作苹果订阅/Google play订阅的取消；"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "kktv",
@@ -59820,7 +60123,35 @@
       "category_id": "airline",
       "logo": "/logos/merchants/tigerair.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.tigerairtw.com&sz=128",
-      "domain": "www.tigerairtw.com"
+      "domain": "www.tigerairtw.com",
+      "guide": [
+        {
+          "text_zh": "官網接受 Visa、Mastercard、JCB、American Express、Diners、DISCOVER。",
+          "source_id": "src-guide-342ded86de-20261205",
+          "quote": "台灣虎航目前接受 Visa、mastercard、JCB、American Express、Diners 和 DISCOVER 信用卡。"
+        },
+        {
+          "text_zh": "AFTEE 先享後付只限中文網站、以台幣結帳時可選。",
+          "source_id": "src-guide-342ded86de-20261205",
+          "quote": "服務僅限於中文網站並選擇以台幣支付購票方可選擇AFTEE或超商支付進行付款"
+        },
+        {
+          "text_zh": "信用卡交易都要用手機收 OTP 驗證才能完成支付。",
+          "source_id": "src-guide-dad024a5d2-20261205",
+          "quote": "信用卡交易皆須通過手機接收OTP驗證後方可完成支付"
+        },
+        {
+          "text_zh": "客服中心與機場櫃台依出發地幣別付款，台灣出發付新台幣。",
+          "source_id": "src-guide-dad024a5d2-20261205",
+          "quote": "客服中心及機場櫃台：依行程出發地國家幣別進行付款，如：台灣出發支付新台幣、日本出發支付日幣。"
+        },
+        {
+          "text_zh": "官網用 LINE Pay 要選繁體中文網頁與新台幣購票。",
+          "source_id": "src-guide-dad024a5d2-20261205",
+          "quote": "請務必選擇繁體中文網頁及新台幣(TWD)進行購票"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "peach",
@@ -60056,7 +60387,20 @@
       ],
       "accepted_methods_checked": "2026-10-31",
       "accepted_methods_partial": true,
-      "domain": "www.petpark.com.tw"
+      "domain": "www.petpark.com.tw",
+      "guide": [
+        {
+          "text_zh": "寵日配可用線上刷卡、宅配貨到付款、超商取貨付款。",
+          "source_id": "src-guide-4c144f7b9d-20261205",
+          "quote": "目前可以使用【線上刷卡】、【宅配貨到付款】、【超商取貨付款】。"
+        },
+        {
+          "text_zh": "寵速配只提供線上刷卡付款。",
+          "source_id": "src-guide-525411853d-20261205",
+          "quote": "僅提供線上刷卡付款。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "et-pet",
@@ -61562,9 +61906,29 @@
         "ebay"
       ],
       "category_id": "online",
+      "cross_border_online": true,
+      "note_zh": "eBay 是國外商店，會收國外交易手續費。結帳時可以選用新台幣付款，本站用外幣結帳計算；選新台幣時，只認外幣的海外回饋可能拿不到。",
       "logo": "/logos/merchants/ebay.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.ebay.com&sz=128",
-      "domain": "www.ebay.com"
+      "domain": "www.ebay.com",
+      "guide": [
+        {
+          "text_zh": "eBay 不接受美國運通卡。",
+          "source_id": "src-guide-8e328f5c3a-20261205",
+          "quote": "American Express is not accepted on eBay."
+        },
+        {
+          "text_zh": "eBay 多數類別接受信用卡、簽帳卡、Apple Pay、Google Pay、Klarna、PayPal，各商品以頁面標示為準。",
+          "source_id": "src-guide-8e328f5c3a-20261205",
+          "quote": "credit cards, debit cards, Apple Pay, Google Pay, Venmo, Klarna, and PayPal"
+        },
+        {
+          "text_zh": "結帳時可能可以選付款幣別；改用本國幣別時會顯示匯率與總額。",
+          "source_id": "src-guide-8e328f5c3a-20261205",
+          "quote": "You may see a choice of payment currency options at checkout."
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "iherb",
@@ -61573,6 +61937,9 @@
         "iherb"
       ],
       "category_id": "online",
+      "cross_border_online": true,
+      "note_zh": "iHerb 是國外商店（台灣訂單從韓國出貨），會收國外交易手續費。本站還沒確認實際扣款幣別，先保守用國內回饋扣掉手續費計算，實際可能比較高。",
+      "billed_twd": true,
       "logo": "/logos/merchants/iherb.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=tw.iherb.com&sz=128",
       "domain": "tw.iherb.com"
@@ -61595,9 +61962,34 @@
         "OliveYoung"
       ],
       "category_id": "online",
+      "cross_border_online": true,
+      "note_zh": "Olive Young 全球站以美元標價、從韓國出貨，會收國外交易手續費；本站用外幣結帳計算。",
       "logo": "/logos/merchants/olive-young.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=global.oliveyoung.com&sz=128",
-      "domain": "global.oliveyoung.com"
+      "domain": "global.oliveyoung.com",
+      "guide": [
+        {
+          "text_zh": "Olive Young 全球站商品以美元標價。",
+          "source_id": "src-guide-e75e9eaf5e-20261205",
+          "quote": "All of our products’ prices are in US$"
+        },
+        {
+          "text_zh": "單筆訂單超過 US$300 無法出貨，需分開下單。",
+          "source_id": "src-guide-e75e9eaf5e-20261205",
+          "quote": "We are unable to ship purchases over US$300 due to customs clearance."
+        },
+        {
+          "text_zh": "進口關稅與清關費用由收件人負擔。",
+          "source_id": "src-guide-e75e9eaf5e-20261205",
+          "quote": "All related fees are the responsibility of the recipient."
+        },
+        {
+          "text_zh": "可用 PayPal，但僅限國際帳戶。",
+          "source_id": "src-guide-e75e9eaf5e-20261205",
+          "quote": "Paypal (International account only)"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "farfetch",
@@ -61676,7 +62068,35 @@
       "category_id": "streaming",
       "logo": "/logos/merchants/hamivideo.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=hamivideo.hinet.net&sz=128",
-      "domain": "hamivideo.hinet.net"
+      "domain": "hamivideo.hinet.net",
+      "guide": [
+        {
+          "text_zh": "非中華電信用戶或預付卡用戶，官方建議在 App 或網頁用信用卡付款。",
+          "source_id": "src-guide-4aa49ec9f8-20261205",
+          "quote": "如果您是中華電信行動預付卡用戶或非中華電信用戶，建議在本服務APP或WEB選擇信用卡進行付款。"
+        },
+        {
+          "text_zh": "中華電信月租型與寬頻用戶，可到門市申租 Hami Video 服務。",
+          "source_id": "src-guide-4aa49ec9f8-20261205",
+          "quote": "如果您是中華電信行動門號月租型及寬頻用戶，可至中華電信門市申租影劇館+、電視運動館及網紅館服務。"
+        },
+        {
+          "text_zh": "手機版 App 可用 Google Play 付費，Apple iOS 手機與 TV App 目前不行。",
+          "source_id": "src-guide-cbe7307635-20261205",
+          "quote": "Hami Video目前已開放手機版App的Google Play內購功能。Apple iOS的手機或TV App目前皆未開放。"
+        },
+        {
+          "text_zh": "Google Play 目前只能買計次方案，其他方案官方建議改用信用卡訂閱。",
+          "source_id": "src-guide-025ef1e696-20261205",
+          "quote": "目前開放購買影劇館+計次、電視運動館計次、網紅館計次方案。"
+        },
+        {
+          "text_zh": "不同管道購買的方案價格可能略有差異。",
+          "source_id": "src-guide-66ccb286fd-20261205",
+          "quote": "於不同管道購買Hami Video的方案價格可能略有差異"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "4gtv",
@@ -62178,7 +62598,25 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/youbike.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.youbike.com.tw&sz=128",
-      "domain": "www.youbike.com.tw"
+      "domain": "www.youbike.com.tw",
+      "guide": [
+        {
+          "text_zh": "官網註冊只能綁悠遊卡／一卡通；要用信用卡或電子支付得用 App 註冊。",
+          "source_id": "src-guide-ec5996ee02-20261205",
+          "quote": "欲使用信用卡或電子支付，請用 YouBike APP 註冊"
+        },
+        {
+          "text_zh": "掃碼借車可選悠遊付、iPASS MONEY 或信用卡，各綁 1 個（2026/5 公告）。",
+          "source_id": "src-guide-70b9c50771-20261205",
+          "quote": "可選擇悠遊付、iPASS MONEY或信用卡作為支付方式，每種限綁定各1 個，並依需求切換使用。"
+        },
+        {
+          "text_zh": "悠遊付只適用台北、新北、桃園、台中。",
+          "source_id": "src-guide-70b9c50771-20261205",
+          "quote": "悠遊付適用地區 : 臺北市、新北市、桃園市、臺中市。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "kingbus",
@@ -62413,7 +62851,25 @@
       "category_id": "airline",
       "logo": "/logos/merchants/airasia.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.airasia.com&sz=128",
-      "domain": "www.airasia.com"
+      "domain": "www.airasia.com",
+      "guide": [
+        {
+          "text_zh": "亞航收 Mastercard、Visa、美國運通卡，最晚要在起飛前 2 小時付款（頁面更新於 2025/5/21）。",
+          "source_id": "src-guide-4c7cfa5446-20261205",
+          "quote": "我們接受使用 Mastercard、Visa 和美國運通卡為主要貨幣，在航班起飛最遲 2 小時前付款。"
+        },
+        {
+          "text_zh": "亞航也收銀聯，最晚要在起飛前 24 小時付款。",
+          "source_id": "src-guide-4c7cfa5446-20261205",
+          "quote": "我們接受透過銀聯為主要貨幣，在航班起飛最遲 24 小時前付款。"
+        },
+        {
+          "text_zh": "可用亞航點數付款，但只限你第一次的航班訂位。",
+          "source_id": "src-guide-4c7cfa5446-20261205",
+          "quote": "您可使用最少 100 點 亞航點數支付航班和附加服務費用。此選項僅適用您第一次航班訂位。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "emirates",
@@ -62859,7 +63315,20 @@
       "category_id": "electronics",
       "logo": "/logos/merchants/landtop.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.landtop.com.tw&sz=128",
-      "domain": "www.landtop.com.tw"
+      "domain": "www.landtop.com.tw",
+      "guide": [
+        {
+          "text_zh": "刷卡付款的價格要洽門市或線上客服查詢。",
+          "source_id": "src-guide-3659d9514f-20261205",
+          "quote": "信用卡支付：價格請洽門市或線上客服查詢。"
+        },
+        {
+          "text_zh": "官網說明購買後會開立發票，沒有其他手續費。",
+          "source_id": "src-guide-3659d9514f-20261205",
+          "quote": "商品購買後會開立發票，並且無其他手續費等費用產生"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "xiaomi",
@@ -62871,7 +63340,30 @@
       "category_id": "electronics",
       "logo": "/logos/merchants/xiaomi.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.mi.com&sz=128",
-      "domain": "www.mi.com"
+      "domain": "www.mi.com",
+      "guide": [
+        {
+          "text_zh": "小米官網信用卡付款支援 Visa、MasterCard、JCB。",
+          "source_id": "src-guide-709885429a-20261205",
+          "quote": "小米官網信用卡付款服務支援全球發卡機構發行的Visa、MasterCard、JCB國際信用卡。"
+        },
+        {
+          "text_zh": "訂單成立後超時未付款，訂單會自動失效。",
+          "source_id": "src-guide-709885429a-20261205",
+          "quote": "若超時支付，訂單將會自動失效。"
+        },
+        {
+          "text_zh": "分期付款的訂單目前只能整單退貨，不能部分退。",
+          "source_id": "src-guide-709885429a-20261205",
+          "quote": "分期付款目前僅支援全退，暫時不支援部分退單。"
+        },
+        {
+          "text_zh": "LINE Pay 付款的訂單目前只能整單退貨。",
+          "source_id": "src-guide-709885429a-20261205",
+          "quote": "LINE Pay 目前僅支援整單退貨，暫時不支援部分退單。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "samsung",
@@ -62892,9 +63384,30 @@
         "大疆"
       ],
       "category_id": "electronics",
+      "cross_border_online": true,
+      "note_zh": "DJI 官網用新台幣標價，但收款銀行在境外，可能被收國外交易手續費。多數銀行沒寫清楚這種情況算不算海外消費，本站先用國內回饋扣掉手續費計算，實際可能比較高。",
+      "billed_twd": true,
       "logo": "/logos/merchants/dji.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.dji.com&sz=128",
-      "domain": "www.dji.com"
+      "domain": "www.dji.com",
+      "guide": [
+        {
+          "text_zh": "PayPal 付款是下單完成後立刻扣款。",
+          "source_id": "src-guide-1ecc08a68c-20261205",
+          "quote": "由於 Paypal 支付不支援延期扣款，我們會在您下單並完成支付操作後立即扣款。"
+        },
+        {
+          "text_zh": "信用卡或簽帳卡是先預授權，出貨時才扣款。",
+          "source_id": "src-guide-1ecc08a68c-20261205",
+          "quote": "我們將在發貨時完成扣款"
+        },
+        {
+          "text_zh": "DJI 收款銀行在境外，跨國交易的額外銀行費用依發卡銀行政策，DJI 不負擔。",
+          "source_id": "src-guide-1ecc08a68c-20261205",
+          "quote": "DJI 的收款銀行位於境外，跨國交易所產生的額外銀行費用依照各信用卡發卡銀行的政策有所差異。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "daiso",
@@ -62959,7 +63472,30 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/showba.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.showba.com.tw&sz=128",
-      "domain": "www.showba.com.tw"
+      "domain": "www.showba.com.tw",
+      "guide": [
+        {
+          "text_zh": "小北線上購物的信用卡是即時線上一次刷卡。",
+          "source_id": "src-guide-e71d01c6a7-20261205",
+          "quote": "信用卡即時線上一次刷卡付款"
+        },
+        {
+          "text_zh": "線上購物可用 Apple Pay。",
+          "source_id": "src-guide-e71d01c6a7-20261205",
+          "quote": "請先備妥您行動裝置中的Apple Pay Wallet，可使用綁定的信用卡結帳"
+        },
+        {
+          "text_zh": "線上購物可用 LINE Pay，免輸入卡號與 3D 驗證。",
+          "source_id": "src-guide-e71d01c6a7-20261205",
+          "quote": "付款不需輸入信用卡資訊及3D驗證，僅需輸入專屬密碼即可使用信用卡進行付款"
+        },
+        {
+          "text_zh": "線上購物可用 AFTEE 先享後付，先收貨再用電子繳費單付款。",
+          "source_id": "src-guide-e71d01c6a7-20261205",
+          "quote": "利用手機號碼認證就能下單，還能先收到商品後再利用電子繳費單付款。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "marie-home",
@@ -63009,7 +63545,30 @@
       "accepted_methods_partial": true,
       "logo": "/logos/merchants/adidas.webp",
       "logo_source": "https://www.google.com/s2/favicons?domain=www.adidas.com.tw&sz=128",
-      "domain": "www.adidas.com.tw"
+      "domain": "www.adidas.com.tw",
+      "guide": [
+        {
+          "text_zh": "官網可用信用卡線上一次刷卡付款。",
+          "source_id": "src-guide-8d821ec20c-20261205",
+          "quote": "信用卡即時線上一次刷卡付款"
+        },
+        {
+          "text_zh": "官網可用 LINE Pay 付款，不用輸入信用卡資料。",
+          "source_id": "src-guide-8d821ec20c-20261205",
+          "quote": "付款不需輸入信用卡資訊及3D驗證，僅需輸入專屬密碼即可使用信用卡進行付款"
+        },
+        {
+          "text_zh": "官網可用街口支付，搭配街口幣付款。",
+          "source_id": "src-guide-8d821ec20c-20261205",
+          "quote": "可使用街口儲值帳戶/銀行帳戶，並搭配街口幣進行付款。"
+        },
+        {
+          "text_zh": "選超商取貨的訂單，商品總金額不能超過 NT$20,000。",
+          "source_id": "src-guide-8d821ec20c-20261205",
+          "quote": "商品總金額不超過新台幣20,000元"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "new-balance",
@@ -63362,7 +63921,30 @@
         "南山"
       ],
       "category_id": "insurance",
-      "domain": "www.nanshanlife.com.tw"
+      "domain": "www.nanshanlife.com.tw",
+      "guide": [
+        {
+          "text_zh": "南山線上繳費平台可用非約定活期帳戶、信用卡、超商條碼、虛擬帳號。",
+          "source_id": "src-guide-f8438bce91-20261205",
+          "quote": "目前提供非約定活期帳戶繳費、信用卡繳費、超商條碼繳費、虛擬帳號繳費。"
+        },
+        {
+          "text_zh": "線上刷卡繳保費，持卡人要是要保人、被保險人或受益人，不收手續費。",
+          "source_id": "src-guide-f8438bce91-20261205",
+          "quote": "需使用持卡人為要保人、被保險人或受益人之信用卡繳費，保戶無須支付"
+        },
+        {
+          "text_zh": "國外發行的信用卡不支援身分驗證，線上繳保費可能不成功。",
+          "source_id": "src-guide-f8438bce91-20261205",
+          "quote": "國外發行之信用卡不支援系統檢核身分驗證，故以前述卡片繳費將可能導致驗證不成功。"
+        },
+        {
+          "text_zh": "信用卡自動扣款不適用外幣保單及部分商品。",
+          "source_id": "src-guide-a2f6c6c3c6-20261205",
+          "quote": "外幣保單及部份商品不適用信用卡繳交保險費"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "skl",
@@ -63389,7 +63971,30 @@
         "台壽"
       ],
       "category_id": "insurance",
-      "domain": "www.taiwanlife.com"
+      "domain": "www.taiwanlife.com",
+      "guide": [
+        {
+          "text_zh": "信用卡繳保費需在應繳日前 20 天提出申請，逾期延到下一期。",
+          "source_id": "src-guide-9047366b43-20261205",
+          "quote": "申請信用卡繳費請於當期保險費應繳日20天前提出申請，如逾期送達，延至次期始生效力。"
+        },
+        {
+          "text_zh": "集體彙繳件及部分險種不能用信用卡扣款。",
+          "source_id": "src-guide-9047366b43-20261205",
+          "quote": "集體彙繳件及部份險種不適用。"
+        },
+        {
+          "text_zh": "信用卡授權人限要保人、被保險人、指定受益人等關係人。",
+          "source_id": "src-guide-9047366b43-20261205",
+          "quote": "信用卡授權書所稱之授權人係為要保人、被保險人、要保書指定受益人"
+        },
+        {
+          "text_zh": "官網寫明信用卡繳費沒有繳費優惠；銀行轉帳原則上有保費 1% 優惠。",
+          "source_id": "src-guide-5e2216194f-20261205",
+          "quote": "信用卡繳費（VISA、MASTER、JCB）：無繳費優惠，集體彙繳件及部分保單不適用此項繳費方法。"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "chinalife",
@@ -64111,7 +64716,20 @@
         "無添藏壽司"
       ],
       "category_id": "japan-stores",
-      "country": "JP"
+      "country": "JP",
+      "guide": [
+        {
+          "text_zh": "藏壽司收 Visa、MasterCard、JCB、銀聯卡（中壢大江店不適用）、Apple Pay、Samsung Pay。",
+          "source_id": "src-guide-0a481978b8-20261205",
+          "quote": "Visa、MasterCard、JCB、銀聯卡(中壢大江店不適用)、Apple Pay、Samsung Pay"
+        },
+        {
+          "text_zh": "不收 Amex、LINE Pay、悠遊卡、一卡通、台灣Pay、街口，也不能分期。",
+          "source_id": "src-guide-0a481978b8-20261205",
+          "quote": "不提供 : Amex、LINE PAY、悠遊卡、一卡通、台灣pay、街口支付、分期付款"
+        }
+      ],
+      "guide_checked": "2026-12-05"
     },
     {
       "id": "jp-imahan",
@@ -69164,6 +69782,393 @@
       "kind": "official",
       "fetched_at": "2026-10-31T13:01+08:00",
       "sha256": "e50ac380c5dcb9c2ec79195f55a9186d8734ab42abb958530ebd7b559a3ce8cd"
+    },
+    {
+      "id": "src-guide-025ef1e696-20261205",
+      "url": "https://hamivideo.hinet.net/qa/in.do?index=0_11_11",
+      "title_zh": "Google Play可購買那些Hami Video方案？",
+      "publisher": "中華電信 Hami Video",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "cd4352ba1dbf7b887790d1abaac458384d8b6b841c89d33c0e87c2b24ce8f53f"
+    },
+    {
+      "id": "src-guide-03389743df-20261205",
+      "url": "https://www.nitori-net.tw/helpCenter/helpCenterCaptionPage/3500/%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%E5%8F%8A%E7%99%BC%E7%A5%A8",
+      "title_zh": "付款方式及發票",
+      "publisher": "宜得利家居",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:38+08:00",
+      "sha256": "4add551d6cceba4e1fadc26cf031ead0f974e26f9fc2d001cfee61223e726e38"
+    },
+    {
+      "id": "src-guide-0a481978b8-20261205",
+      "url": "https://www.kurasushi.tw/faq",
+      "title_zh": "常見問題",
+      "publisher": "藏壽司 台灣官方網站",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "2346b2d3053f4b5ae4bf9412f38b83e54884269e0718682e80e260314b11446b"
+    },
+    {
+      "id": "src-guide-1276bb89d1-20261205",
+      "url": "https://www.tw.coupang.com/company_info",
+      "title_zh": "Coupang 酷澎（常見問題）",
+      "publisher": "Coupang 酷澎",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "ec5d61f3fba899b7e32461f3ca11c000ff20b6ca57dc3d3899bb4b3f3c36672a"
+    },
+    {
+      "id": "src-guide-1ecc08a68c-20261205",
+      "url": "https://store.dji.com/tw/pages/help-center-payment",
+      "title_zh": "DJI 商城幫助中心：支付方式",
+      "publisher": "DJI 大疆",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:36+08:00",
+      "sha256": "8f3845e724c8757fe91193c0ffd2818505c2f3b01dee0e954ffd3e0d633480a6"
+    },
+    {
+      "id": "src-guide-1fb2839f07-20261205",
+      "url": "https://tw.help.yahoo.com/kb/SLN29089.html",
+      "title_zh": "購物中心提供哪些付款方式？",
+      "publisher": "Yahoo 服務說明",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "8ca331c2e58f6e9b02f9103ef581c338ce0d7446395bdbee6f3330e18b05ea80"
+    },
+    {
+      "id": "src-guide-264f763513-20261205",
+      "url": "https://www.elifemall.com.tw/faq/",
+      "title_zh": "常見問題",
+      "publisher": "全國電子",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "9a30dd0637aa99c6a49f8853e4aa7155b92c2b09dd9316121bde9be8f1db1104"
+    },
+    {
+      "id": "src-guide-342ded86de-20261205",
+      "url": "https://www.tigerairtw.com/zh-TW/support/faq/about-payment",
+      "title_zh": "關於付款",
+      "publisher": "台灣虎航",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:39+08:00",
+      "sha256": "3336ed0cdfe269903970dc4af388229dc0950a8bf499746b9c46aa6b5f0c60f6"
+    },
+    {
+      "id": "src-guide-3659d9514f-20261205",
+      "url": "https://www.landtop.com.tw/questions",
+      "title_zh": "常見問題",
+      "publisher": "地標網通",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "7a4348754586756c01f998c602a9bfaee0214d37c1a4a03994a68de49ece6a97"
+    },
+    {
+      "id": "src-guide-366b2e742b-20261205",
+      "url": "https://support.nintendo.com/tw/switch/support/nintendo_switch_online/03.html",
+      "title_zh": "比較個人計劃和家庭計劃",
+      "publisher": "任天堂（台灣）",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "e4e7ff92ec5c842034017fa1e2c4eeb4207d474097819e70f0efe215fe831bdd"
+    },
+    {
+      "id": "src-guide-4aa49ec9f8-20261205",
+      "url": "https://hamivideo.hinet.net/qa/in.do?index=0_11_3",
+      "title_zh": "有提供哪些付款方式？",
+      "publisher": "中華電信 Hami Video",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "30d7f5c39cbd6dc14b3749580d44b5a342c031f018a9ffd4c4f4b1e2b464e7a9"
+    },
+    {
+      "id": "src-guide-4c144f7b9d-20261205",
+      "url": "https://shop.petpark.com.tw/petpark-online/shop-faq",
+      "title_zh": "寵日配 常見問題",
+      "publisher": "寵物公園",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "2b4472ecd7dd0127048dcf3b37679d8be482ff163e4d12ce495da6357ad9c6d3"
+    },
+    {
+      "id": "src-guide-4c7cfa5446-20261205",
+      "url": "https://support.airasia.com/s/article/How-do-I-pay-for-my-flights-en?language=zh_TW",
+      "title_zh": "亞航航班: 我如何支付機票?",
+      "publisher": "AirAsia 支援中心",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "852c26ce5fd7339986c9cff7325f366971c9f65e8f0ce9c23cacc77047939624"
+    },
+    {
+      "id": "src-guide-4c8a2eacc7-20261205",
+      "url": "https://www.momoshop.com.tw/edm/cmmedm.jsp?lpn=O8gEbr8cPyT&n=1",
+      "title_zh": "momo分次配說明頁",
+      "publisher": "momo購物網",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "74a90873ae21d0093061696b4b396775bed0adec266234265e7c6a8f0b23a52b"
+    },
+    {
+      "id": "src-guide-525411853d-20261205",
+      "url": "https://shop.petpark.com.tw/petpark-online/fastbuy-faq",
+      "title_zh": "寵速配 常見問題",
+      "publisher": "寵物公園",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "7c4393e9809ac59d95c49a418e338a13b23a287591ca993f92c4cad8d23c0da2"
+    },
+    {
+      "id": "src-guide-5e2216194f-20261205",
+      "url": "https://www.taiwanlife.com/service-hotkey-QA-insurance-premium-others",
+      "title_zh": "其他",
+      "publisher": "台灣人壽",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "4a55215ca16ef62f93e84e9e2764a27a85e9accb25b60dcc2b81c28043feb6d6"
+    },
+    {
+      "id": "src-guide-66ccb286fd-20261205",
+      "url": "https://hamivideo.hinet.net/qa/in.do?index=0_11_12",
+      "title_zh": "用Google Play購買Hami Video方案的價格和在其他裝置買一樣嗎？",
+      "publisher": "中華電信 Hami Video",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "3c31bf63a34759be42c116467f90b522cba685b6b9bd61a5136b893bc55bdaa8"
+    },
+    {
+      "id": "src-guide-709885429a-20261205",
+      "url": "https://www.mi.com/tw/support/terms/pay/",
+      "title_zh": "在線支付幫助",
+      "publisher": "小米台灣",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "feba0ba094090cb41fca171cdb5c3cbb6db47aa75a2354f77142327c7e2b4a83"
+    },
+    {
+      "id": "src-guide-70b9c50771-20261205",
+      "url": "https://www.youbike.com.tw/region/main/news/service/69f82fbe9bdfa67efa09ad93/",
+      "title_zh": "【臺北.新北.桃園.臺中適用】掃碼借車付款設定悠遊付教學",
+      "publisher": "YouBike微笑單車",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "19eb413cca7867cd4cd3efcc426110d1ea83efecbd8a872fe7b2fb7c43a84c69"
+    },
+    {
+      "id": "src-guide-77529d9a06-20261205",
+      "url": "https://www.ruten.com.tw/help/seller/5137/",
+      "title_zh": "刊登商品設定收款方式 – 幫助中心 | 露天市集",
+      "publisher": "露天市集",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "b7507279cafefc818ad3c848bd2f2fa9c25ca0767311b05f63e2eaef2f5d34c2"
+    },
+    {
+      "id": "src-guide-8d821ec20c-20261205",
+      "url": "https://www.adidas.com.tw/Shop/Introduce/41571?t=2",
+      "title_zh": "購物說明",
+      "publisher": "adidas 台灣官方購物網站",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "abd5da91f5c41af3127745b6a4696af3378ae5574864355bc2b96e87e23c5aed"
+    },
+    {
+      "id": "src-guide-8e328f5c3a-20261205",
+      "url": "https://www.ebay.com/help/buying/paying-items/paying-items?id=4009",
+      "title_zh": "Paying for items（eBay 說明中心）",
+      "publisher": "eBay",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "618eff60be84aad38b2c2b9edea806c200126d3d754c16164e0d44c2e1e82770"
+    },
+    {
+      "id": "src-guide-8e34a16dbb-20261205",
+      "url": "https://www.family.com.tw/Marketing/zh/Convenience/Easycard",
+      "title_zh": "FamilyMart 支付工具",
+      "publisher": "全家便利商店",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "6907aa1cb693398a17964feca7d5e049d5d1943ed0c2d203c3cecbcf47aab85f"
+    },
+    {
+      "id": "src-guide-9047366b43-20261205",
+      "url": "https://www.taiwanlife.com/service-payment-creditcard-auto-deductio-service",
+      "title_zh": "業務人員/服務人員協助辦理",
+      "publisher": "台灣人壽",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "5416b6847d01ae4a770dc88396efbdc5518b52ae2db798240756bfdf33ae1a17"
+    },
+    {
+      "id": "src-guide-9dc755ccec-20261205",
+      "url": "https://tw.help.yahoo.com/kb/SLN29047.html",
+      "title_zh": "超商取貨",
+      "publisher": "Yahoo 服務說明",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "e815855f0e4506b61e781f497126beebf3d176fdc8e076dea428647b9c362859"
+    },
+    {
+      "id": "src-guide-a2f6c6c3c6-20261205",
+      "url": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/943",
+      "title_zh": "繳費方法及優惠方式（PDF）",
+      "publisher": "南山人壽",
+      "kind": "official",
+      "fetched_at": "2026-12-05T20:00+08:00",
+      "sha256": "f5877615ee6fa80c6c368c8ce950d4da92f8ac132f6ec01dcaf7ae73579a838c"
+    },
+    {
+      "id": "src-guide-ad90b4f7b7-20261205",
+      "url": "https://help.iqiyi.com/m/v2/tw-passport/questionInfo/31879.html",
+      "title_zh": "如何取消自动订阅？",
+      "publisher": "愛奇藝",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "8ab1bff07410b241f2a9563c9a50160663c463062a46426bc15ee4ce4328bf15"
+    },
+    {
+      "id": "src-guide-b2eda7cc61-20261205",
+      "url": "https://www.shein.tw/Payment-Method-a-278.html",
+      "title_zh": "支付方式",
+      "publisher": "SHEIN台灣",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:38+08:00",
+      "sha256": "fe2050facdec44a97302dba65aee3a8bb852246bb2d4bcfad64d77b953266217"
+    },
+    {
+      "id": "src-guide-b338bb07cb-20261205",
+      "url": "https://www.playstation.com/zh-hant-tw/support/store/payment-methods-accepted-on-ps-store",
+      "title_zh": "PlayStation Store接受的付款方式",
+      "publisher": "PlayStation",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "c37d134e667433ab0ab44039f74e66ef917704f51ebde1266b033f243216e4e2"
+    },
+    {
+      "id": "src-guide-b9588e32ce-20261205",
+      "url": "https://www.starbucks.com.tw/faq/msr_5.jspx",
+      "title_zh": "星禮程常見問題",
+      "publisher": "星巴克",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "cbbad03dcb72d5970194a6d31823b513595a4764021c8f044037bff23bd19d09"
+    },
+    {
+      "id": "src-guide-cb7cd274d9-20261205",
+      "url": "https://www.starbucks.com.tw/faq/otgcard_8.jspx",
+      "title_zh": "隨行卡常見問題",
+      "publisher": "星巴克",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "b143592cb2977d2b66f692ff9686cae12eda2f0e082ebb450264fb21cfa58ea5"
+    },
+    {
+      "id": "src-guide-cbe7307635-20261205",
+      "url": "https://hamivideo.hinet.net/qa/in.do?index=0_11_17",
+      "title_zh": "也可以用手機的Google Play付費嗎？",
+      "publisher": "中華電信 Hami Video",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "7e6ddf23c456c2fa966557f23b6b8af83e0216cd4f9760019ab368a2fb653504"
+    },
+    {
+      "id": "src-guide-d092595ed5-20261205",
+      "url": "https://www.hola.com.tw/_ui/pages/right/index.html",
+      "title_zh": "網路購物權益",
+      "publisher": "HOLA 和樂家居",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "c87bc42742ee12ed76efbd65472d968ff530a15f3bf289e885613b3459332127"
+    },
+    {
+      "id": "src-guide-d97f21e944-20261205",
+      "url": "https://support.nintendo.com/tw/switch/support/eshop/pre_order.html",
+      "title_zh": "Nintendo eShop之預購服務",
+      "publisher": "任天堂（台灣）",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "36f2b7a972b3ed2d1048c8cbe07f325cc605823e0b1f307d0dd093eac6d691ce"
+    },
+    {
+      "id": "src-guide-da95b859bc-20261205",
+      "url": "https://www.etax.nat.gov.tw/etwmain/online-service/file-e-tax-payment-service/credit-card",
+      "title_zh": "信用卡繳稅",
+      "publisher": "財政部稅務入口網",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "dedeb4153fdfae4d64aededfed19a23fe2fdec764c32ef065149f8672d360561"
+    },
+    {
+      "id": "src-guide-dad024a5d2-20261205",
+      "url": "https://www.tigerairtw.com/zh-TW/support/payment_method",
+      "title_zh": "付款方式",
+      "publisher": "台灣虎航",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:39+08:00",
+      "sha256": "cb22fda9c0634e7a976d1b4a00d9387e142ca776ab16b633a3a21a1e8f4089cf"
+    },
+    {
+      "id": "src-guide-db266454a9-20261205",
+      "url": "https://www.hola.com.tw/_ui/pages/faq/index.html",
+      "title_zh": "常見問題",
+      "publisher": "HOLA 和樂家居",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "9d58919aeb0a35bd085cb7716fa36820baad05107cb753e71cbd815296f77e08"
+    },
+    {
+      "id": "src-guide-e71d01c6a7-20261205",
+      "url": "https://shop.showba.com.tw/Shop/Introduce/41219?t=2",
+      "title_zh": "購物說明",
+      "publisher": "小北百貨線上購物",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:38+08:00",
+      "sha256": "4b9f6ba1804e32e8931b5ed1ec8b31e2596558a372894f57ba0b32eac77dff90"
+    },
+    {
+      "id": "src-guide-e75e9eaf5e-20261205",
+      "url": "https://global.oliveyoung.com/foot-info/footer-contents?foterMenuSeq=11",
+      "title_zh": "Billing",
+      "publisher": "OLIVE YOUNG Global",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "83a15eafb5f5a90de73681cef8eeaef321c151d7760fe99466785a67859d200d"
+    },
+    {
+      "id": "src-guide-ec5996ee02-20261205",
+      "url": "https://www.youbike.com.tw/region/main/signup-way/",
+      "title_zh": "YouBike微笑單車-註冊方式",
+      "publisher": "YouBike微笑單車",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "8aeeabb31a3e3060801f00c35fcf53707be3d2978acf3019f86d4eef3d999758"
+    },
+    {
+      "id": "src-guide-f609dd1828-20261205",
+      "url": "https://help.netflix.com/zh-tw/node/116380/tw",
+      "title_zh": "如何支付 Netflix 費用",
+      "publisher": "Netflix 說明中心",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:34+08:00",
+      "sha256": "c7b481c53c5a96d3e5aa30da1f9ae871f63548236b62912b1ffb1e7310d1161e"
+    },
+    {
+      "id": "src-guide-f8438bce91-20261205",
+      "url": "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/5891",
+      "title_zh": "線上繳費平台 Q&A（PDF）",
+      "publisher": "南山人壽",
+      "kind": "official",
+      "fetched_at": "2026-12-05T20:00+08:00",
+      "sha256": "b66b6bb0d8ed2fe149ca91f081614ce609e5a45798f2e4508d63402220fe06a0"
+    },
+    {
+      "id": "src-guide-fd8b612e31-20261205",
+      "url": "https://www.ruten.com.tw/help/seller/2884/",
+      "title_zh": "帳務相關問題 – 幫助中心 | 露天市集",
+      "publisher": "露天市集",
+      "kind": "official",
+      "fetched_at": "2026-12-05T12:35+08:00",
+      "sha256": "390390e604eac8ec6c29ca1a55efbacfde1792ced9b6c365e1e3f0cc3d03b4ff"
     },
     {
       "id": "src-hncb-general-def-r11",

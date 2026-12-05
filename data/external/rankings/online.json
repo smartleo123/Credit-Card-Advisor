@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-01",
+  "data_date": "2026-12-05",
   "slug": "online",
   "title_zh": "網購總排行",
   "amount_twd": 1000,
@@ -335,7 +335,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 7,
+        "count": 6,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 488
@@ -1260,7 +1260,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -1691,7 +1691,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 167
@@ -1771,7 +1771,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 167
@@ -1847,9 +1847,10 @@
       "only_at": {
         "merchant_names": [
           "淘寶",
-          "Amazon"
+          "Amazon",
+          "eBay"
         ],
-        "count": 2,
+        "count": 4,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 160
@@ -2012,7 +2013,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -2270,7 +2271,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -2354,7 +2355,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -2446,7 +2447,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 13,
+        "count": 10,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 330
@@ -2538,7 +2539,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 13,
+        "count": 10,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 330
@@ -2618,7 +2619,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 120
@@ -2976,7 +2977,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -3144,7 +3145,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 120
@@ -3312,7 +3313,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 103
@@ -3404,7 +3405,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 39
@@ -3657,7 +3658,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 260
@@ -3740,7 +3741,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 260
@@ -3906,7 +3907,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 240
@@ -4064,10 +4065,9 @@
       },
       "only_at": {
         "merchant_names": [
-          "iHerb",
           "Farfetch"
         ],
-        "count": 2,
+        "count": 1,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 600
@@ -4303,7 +4303,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -4465,7 +4465,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -4548,7 +4548,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -4635,7 +4635,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 300
@@ -4719,7 +4719,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 250
@@ -4795,9 +4795,10 @@
       "only_at": {
         "merchant_names": [
           "淘寶",
-          "Amazon"
+          "Amazon",
+          "eBay"
         ],
-        "count": 2,
+        "count": 4,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -4876,7 +4877,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 123
@@ -4955,7 +4956,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 122
@@ -5034,7 +5035,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 120
@@ -5119,7 +5120,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 120
@@ -5206,7 +5207,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 500
@@ -5283,11 +5284,9 @@
       "tie": true,
       "only_at": {
         "merchant_names": [
-          "樂天市場",
-          "eBay",
-          "iHerb"
+          "樂天市場"
         ],
-        "count": 4,
+        "count": 1,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 500
@@ -5452,7 +5451,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 100
@@ -5531,7 +5530,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 100
@@ -5610,7 +5609,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 39,
+        "count": 37,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 100
@@ -5776,9 +5775,9 @@
         "merchant_names": [
           "淘寶",
           "Amazon",
-          "Canva"
+          "SHEIN"
         ],
-        "count": 3,
+        "count": 7,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -6035,9 +6034,10 @@
       "tie": true,
       "only_at": {
         "merchant_names": [
-          "Amazon"
+          "Amazon",
+          "eBay"
         ],
-        "count": 1,
+        "count": 2,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 290
@@ -6124,7 +6124,7 @@
           "momo購物網",
           "PChome 24h購物"
         ],
-        "count": 37,
+        "count": 33,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 150
@@ -6291,7 +6291,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 88
@@ -7134,7 +7134,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 200
@@ -7216,7 +7216,7 @@
           "friDay 購物",
           "樂天市場"
         ],
-        "count": 6,
+        "count": 5,
         "total": 41,
         "scenario": "best",
         "net_rate_bp": 200

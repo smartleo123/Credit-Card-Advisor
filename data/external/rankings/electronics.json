@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-01",
+  "data_date": "2026-12-05",
   "slug": "electronics",
   "title_zh": "3C（Apple、燦坤、全國電子）",
   "amount_twd": 1000,
@@ -1005,6 +1005,17 @@
           188
         ]
       },
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 188
+      },
       "reviewed": true
     },
     {
@@ -1074,6 +1085,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 167
+      },
       "reviewed": true
     },
     {
@@ -1143,6 +1165,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 167
+      },
       "reviewed": true
     },
     {
@@ -1212,6 +1245,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 150
+      },
       "reviewed": true
     },
     {
@@ -1365,6 +1409,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 150
+      },
       "reviewed": true
     },
     {
@@ -1438,6 +1493,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 150
+      },
       "reviewed": true
     },
     {
@@ -1691,6 +1757,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 120
+      },
       "reviewed": true
     },
     {
@@ -1769,6 +1846,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 120
+      },
       "reviewed": true
     },
     {
@@ -2373,6 +2461,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2448,6 +2547,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2517,6 +2627,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2592,6 +2713,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2661,6 +2793,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2730,6 +2873,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": true
     },
     {
@@ -2811,6 +2965,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 39
+      },
       "reviewed": true
     },
     {
@@ -2966,6 +3131,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 450
+      },
       "reviewed": true
     },
     {
@@ -3124,6 +3300,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 8
+      },
       "reviewed": true
     },
     {
@@ -3271,6 +3458,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 123
+      },
       "reviewed": false
     },
     {
@@ -3339,6 +3537,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 122
+      },
       "reviewed": false
     },
     {
@@ -3407,6 +3616,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 120
+      },
       "reviewed": false
     },
     {
@@ -3481,6 +3701,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 120
+      },
       "reviewed": false
     },
     {
@@ -3557,6 +3788,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 500
+      },
       "reviewed": false
     },
     {
@@ -3625,6 +3867,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -3693,6 +3946,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -3761,6 +4025,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -3829,6 +4104,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -3897,6 +4183,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4049,6 +4346,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4117,6 +4425,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4185,6 +4504,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4259,6 +4589,99 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "chb-my-cash",
+      "card_name": "彰銀鈦金商旅卡（My樂現金回饋卡）",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。",
+          "需完成「數位存款月平均 2 萬」：正卡人開立彰銀數位存款帳戶，當月臺／外幣活期存款月平均餘額達 20,000 元。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          15,
+          45,
+          150
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "DJI 大疆"
+        ],
+        "count": 1,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 150
+      },
       "reviewed": false
     },
     {
@@ -4331,6 +4754,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4491,6 +4925,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4563,6 +5008,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 100
+      },
       "reviewed": false
     },
     {
@@ -4639,6 +5095,17 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Apple 直營店（含官網）",
+          "燦坤 3C",
+          "全國電子"
+        ],
+        "count": 10,
+        "total": 11,
+        "scenario": "best",
+        "net_rate_bp": 150
+      },
       "reviewed": false
     },
     {

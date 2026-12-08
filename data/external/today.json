@@ -3,8 +3,8 @@
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
   "api_version": 1,
-  "data_date": "2026-12-07",
-  "generated_at": "2026-12-07T00:45:42.121Z",
+  "data_date": "2026-12-08",
+  "generated_at": "2026-12-08T01:06:54.564Z",
   "cards": [
     {
       "id": "amex-regent",
@@ -11831,6 +11831,30 @@
           "source_id": "src-esun-pi-r11",
           "quotes": [
             "核卡後60天內一般消費累積100,000元(含)以上， 滿額贈「AirPods 4等值之Studio A禮券」",
+            "新戶定義為正卡核卡日前六個月內未持有玉山銀行任一張流通正卡卡片 (含認同卡、聯名卡)"
+          ]
+        },
+        {
+          "id": "pi-first-airpods5-2026q4",
+          "title_zh": "新戶滿額贈：AirPods 5 等值 Studio A 禮券",
+          "valid_from": "2026-12-01",
+          "valid_to": "2027-02-28",
+          "choose": 1,
+          "options": [
+            {
+              "name_zh": "AirPods 5 等值之 Studio A 禮券",
+              "kind": "voucher",
+              "value_twd": null
+            }
+          ],
+          "threshold_zh": "核卡後 60 天內一般消費累積 100,000 元（含）以上",
+          "threshold_twd": 100000,
+          "threshold_days": 60,
+          "eligibility_zh": "新戶首次申辦玉山 Pi 拍錢包信用卡正卡，並於 2026/12/1–2027/2/28 申辦且核卡；新戶定義為正卡核卡日前六個月內未持有玉山銀行任一張流通正卡卡片（含認同卡、聯名卡）。",
+          "notes_zh": "禮券依回饋時商品售價，自 2027 年 6 月起匯入玉山 Wallet，無使用效期；每歸戶於活動期間限回饋 1 次。官網未標禮券金額。另有新戶 5% P 幣加碼，見新戶優惠。",
+          "source_id": "src-esun-pi-card-20261208",
+          "quotes": [
+            "核卡後60天內一般消費累積100,000元(含)以上， 滿額贈「AirPods 5等值之Studio A禮券」",
             "新戶定義為正卡核卡日前六個月內未持有玉山銀行任一張流通正卡卡片 (含認同卡、聯名卡)"
           ]
         }
@@ -65914,6 +65938,30 @@
           ],
           "corroborating_source_ids": [],
           "verified_at": "2026-10-19"
+        },
+        {
+          "id": "ew-ride-dec2026",
+          "label_zh": "雙北捷運公車 單月 11／21／30 趟送回饋券（12 月–1 月）",
+          "funding": [
+            "balance",
+            "bank_account",
+            "card"
+          ],
+          "reward_zh": "悠遊付現金回饋券（20＋30＋50 元）",
+          "unit_zh": "每月累計趟數",
+          "conditions_zh": "用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。官方頁沒寫限哪種付款來源。",
+          "valid_from": "2026-12-01",
+          "valid_to": "2027-01-31",
+          "requires_registration": false,
+          "quota_zh": "20 元券限量 2.5 萬份、30 元券 1.5 萬份、50 元券 1.5 萬份；券須在次月 5 日前用掉",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-easycard-ride-dec2026"
+          ],
+          "corroborating_source_ids": [
+            "src-easywallet-ride-dec2026"
+          ],
+          "verified_at": "2026-12-08"
         }
       ]
     },
@@ -68389,6 +68437,15 @@
       "sha256": "8d3920d2d5b72536324c629ec9a9e8d4812e600a301f70e194e9278274355fb8"
     },
     {
+      "id": "src-easycard-ride-dec2026",
+      "url": "https://www.easycard.com.tw/offer?cls=1506473503%2C1508721884%2C1506473490%2C&id=1795661375",
+      "title_zh": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100（2026/12/1–2027/1/31）",
+      "publisher": "悠遊卡公司",
+      "kind": "official",
+      "fetched_at": "2026-12-08T08:48+08:00",
+      "sha256": "b8494adde776261bcbc9f5e6c90c65c9f33c8416dbc14075a99651292fbb910f"
+    },
+    {
       "id": "src-easycard-ride-q4",
       "url": "https://www.easycard.com.tw/offer?cls=1506473503%2C1508721884%2C1506473490%2C&id=1790677750",
       "title_zh": "用悠遊付搭雙北捷運公車 滿 30 趟最高送 100 元（2026/10/1–11/30）",
@@ -68432,6 +68489,15 @@
       "kind": "official",
       "fetched_at": "2026-10-19T20:21+08:00",
       "sha256": "270c1918bde577f852cd65a820de4514241791e446318acfb829fa6d334c6f1d"
+    },
+    {
+      "id": "src-easywallet-ride-dec2026",
+      "url": "https://easywallet.easycard.com.tw/benefit/content?id=1795661375",
+      "title_zh": "悠遊付網站 好康特區：用悠遊付搭乘雙北捷運公車 滿30趟最高送$100（2026/12/1–2027/1/31）",
+      "publisher": "悠遊付",
+      "kind": "official",
+      "fetched_at": "2026-12-08T08:55+08:00",
+      "sha256": "c6eb2254ff3d4363742c613f0b1ec75377d84e716eec05fc1a454edd27828e14"
     },
     {
       "id": "src-esun-autopay-2026q4",

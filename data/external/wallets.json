@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-07",
+  "data_date": "2026-12-08",
   "wallets": [
     {
       "id": "physical",
@@ -409,6 +409,30 @@
           ],
           "corroborating_source_ids": [],
           "verified_at": "2026-10-19"
+        },
+        {
+          "id": "ew-ride-dec2026",
+          "label_zh": "雙北捷運公車 單月 11／21／30 趟送回饋券（12 月–1 月）",
+          "funding": [
+            "balance",
+            "bank_account",
+            "card"
+          ],
+          "reward_zh": "悠遊付現金回饋券（20＋30＋50 元）",
+          "unit_zh": "每月累計趟數",
+          "conditions_zh": "用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。官方頁沒寫限哪種付款來源。",
+          "valid_from": "2026-12-01",
+          "valid_to": "2027-01-31",
+          "requires_registration": false,
+          "quota_zh": "20 元券限量 2.5 萬份、30 元券 1.5 萬份、50 元券 1.5 萬份；券須在次月 5 日前用掉",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-easycard-ride-dec2026"
+          ],
+          "corroborating_source_ids": [
+            "src-easywallet-ride-dec2026"
+          ],
+          "verified_at": "2026-12-08"
         }
       ]
     },

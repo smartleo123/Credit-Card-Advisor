@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-09T20:58:12+08:00",
+  "checkedAt": "2026-12-10T23:29:13+08:00",
   "sources": [
     {
       "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
-      "sha256": "b45b2511bb832c5730b7a782573a5f509d8d88c351a564b0e7567a469d616184",
+      "sha256": "3dcf25f6b3466eae6cf9dc2f76d8dacf2c152a8caa3d3e0d4fee1188667e4f6c",
       "changed": true
     },
     {
       "url": "https://event.esunbank.com.tw/credit/unicard/index.html",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
       "sha256": "92918fca115f12435aea9ba5c6fd128b37898f3b52e4700a4e9913a93ae54ed4",
@@ -19,7 +19,7 @@
     },
     {
       "url": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
       "sha256": "574155573469ca5117333fc15dafbbda0f543f765b67c2cd86b98d250c3e2344",
@@ -27,15 +27,15 @@
     },
     {
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
-      "sha256": "67ff45fef0e68043f398278e788f06e4c67a5e6e6373f7ffc1b293ddde3b9c18",
+      "sha256": "eee4c6cb5cbc909c21bc9c8d40774fad11694d367d1aa85a4f1c951b15e015f7",
       "changed": true
     },
     {
       "url": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
       "sha256": "7f966799c7797c619795238ec69f957baf0f4dc18b112d4531c45dedd2d56835",
@@ -43,7 +43,7 @@
     },
     {
       "url": "https://www.fubon.com/banking/JF/",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
       "sha256": "efcaf86dffcad51e5e4554c2926936828025a1f89e42fbfc2f454241251df91f",
@@ -51,7 +51,7 @@
     },
     {
       "url": "https://www.hsbc.com.tw/credit-cards/products/liveplus/",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
       "sha256": "39fac1628fd193b24c0e83aa985a712ea682df8cf349b92dd6bec1cb1880cfcd",
@@ -59,10 +59,10 @@
     },
     {
       "url": "https://www.taishinbank.com.tw/TSB/personal/credit/",
-      "checkedAt": "2026-12-09T20:58:12+08:00",
+      "checkedAt": "2026-12-10T23:29:13+08:00",
       "ok": true,
       "httpStatus": 200,
-      "sha256": "81048874c9111c6664209dee68d26be280665c4d25f05ec7d8f7d5a700575a92",
+      "sha256": "eef196b5faa4def44ebf5078267587514837e7840964f2f32a6962215cf0ac21",
       "changed": true
     }
   ],

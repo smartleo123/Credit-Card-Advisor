@@ -2,14 +2,14 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-08",
-  "generated_at": "2026-12-08T01:06:54.564Z",
+  "data_date": "2026-12-11",
+  "generated_at": "2026-12-11T00:44:02.581Z",
   "formula_version": "persona-v1",
   "method_zh": "每月淨回饋：把每月刷卡金額（小資 1 萬、一般 3 萬、重度 8 萬）依消費比重分到各商店，每家店用該類別的中間單筆金額算回饋，同一個上限跨商店合併，再扣海外手續費與年費的 1/12。lists[消費習慣][付款習慣] 依 monthly_once（做一次就好）由高到低排序；monthly_base 是不用做任何事的金額；tie＝true 表示和同組並列（差距小於每月消費的 0.05%）。詳見 https://pay.elggum.com/methodology/#score",
   "default_persona": "normal",
   "default_habit": "physical",
   "version": "persona-v1",
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "tie_ratio": 0.0005,
   "personas": [
     "light",
@@ -2409,9 +2409,9 @@
         {
           "card_id": "taishin-skm",
           "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": -363.45,
-          "monthly_base": -363.45,
-          "rate_bp": -363.45,
+          "monthly_once": -363.31,
+          "monthly_base": -363.31,
+          "rate_bp": -363.31,
           "fee_month": 375,
           "fee_month_once": 375,
           "fee_month_base": 375,
@@ -5106,9 +5106,9 @@
         {
           "card_id": "taishin-skm",
           "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": -363.43,
-          "monthly_base": -363.43,
-          "rate_bp": -363.43,
+          "monthly_once": -363.29,
+          "monthly_base": -363.29,
+          "rate_bp": -363.29,
           "fee_month": 375,
           "fee_month_once": 375,
           "fee_month_base": 375,
@@ -7261,6 +7261,22 @@
           "tie": true
         },
         {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 37.22,
+          "monthly_base": 37.22,
+          "rate_bp": 12.41,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 36.75,
@@ -7271,22 +7287,6 @@
           "fee_month_base": 0,
           "tags": [
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 36.75,
-          "monthly_base": 36.75,
-          "rate_bp": 12.25,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -9980,6 +9980,23 @@
           "tie": true
         },
         {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 37.31,
+          "monthly_base": 37.31,
+          "rate_bp": 12.44,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 36.84,
@@ -9991,23 +10008,6 @@
           "tags": [
             "wallet",
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 36.84,
-          "monthly_base": 36.84,
-          "rate_bp": 12.28,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "wallet",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -12766,6 +12766,22 @@
           "tie": true
         },
         {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 73.8,
+          "monthly_base": 73.8,
+          "rate_bp": 9.23,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "dbs-aov",
           "card_name": "星展傳說對決聯名卡",
           "monthly_once": 73.67,
@@ -12791,22 +12807,6 @@
           "fee_month_base": 0,
           "tags": [
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 72.62,
-          "monthly_base": 72.62,
-          "rate_bp": 9.08,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -15510,6 +15510,23 @@
           "tie": true
         },
         {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 74.03,
+          "monthly_base": 74.03,
+          "rate_bp": 9.25,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 72.84,
@@ -15521,23 +15538,6 @@
           "tags": [
             "wallet",
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 72.84,
-          "monthly_base": 72.84,
-          "rate_bp": 9.11,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "wallet",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true

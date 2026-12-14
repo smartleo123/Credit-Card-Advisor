@@ -3,8 +3,8 @@
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
   "api_version": 1,
-  "data_date": "2026-12-11",
-  "generated_at": "2026-12-11T00:44:02.581Z",
+  "data_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:39:17.838Z",
   "cards": [
     {
       "id": "amex-regent",
@@ -27284,16 +27284,15 @@
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
-          "verified_ai": "2026-11-23",
-          "verified_ai_hash": "8a3d4270fcab8718",
-          "confidence": "conflict",
+          "confidence": "official_only",
           "source_ids": [
             "src-nextbank-jiangjiang",
             "src-nextbank-card",
-            "src-nextbank-nbusiness-browser"
+            "src-nextbank-nbusiness-browser",
+            "src-nextbank-jiangjiang-20261214"
           ],
           "corroborating_source_ids": [],
-          "notes_zh": "官方活動期間寫 2026/7/1–12/31，也列了 10–12 月登錄時間；但基本 0.5% 段落仍寫「消費日須於 2026/9/30 前」。卡蹭因此暫列到 9/30，新手理財的領路者列到 12/31。本站依活動期間收錄並標示有出入，10 月起的基本回饋請向銀行確認。n-business 活動頁（瀏覽器存檔）寫將將卡國內 0.5% 無上限、指定通路完成任務最高 4.5%，期間引用的公告同樣是 7/1–12/31，但沒有解開 9/30 那段的矛盾，所以 conflict 保留。Apple Pay、Google Pay、Samsung Pay 官方寫尚未開放綁定。2026/10/31 重抓官網活動公告，內容與 10/19 相同（基本 0.5% 段落仍寫消費日須於 9/30 前，公告列表也沒有 10 月起的新公告）；依公告補上易遊網與「娛樂數位」（Apple 媒體服務、Google Play）兩個理想生活通路，並把蝦皮美食外送排除在餐飲加碼外（官網外送只列 Uber Eats、foodpanda）。基本 0.5% 依公告原文改成只算到 2026/9/30 消費（矛盾時採保守），10 月起沒有基本回饋，等銀行公告新活動再補。",
+          "notes_zh": "官方活動期間寫 2026/7/1–12/31，也列了 10–12 月登錄時間；但基本 0.5% 段落仍寫「消費日須於 2026/9/30 前」。卡蹭因此暫列到 9/30，新手理財的領路者列到 12/31。本站依活動期間收錄並標示有出入，10 月起的基本回饋請向銀行確認。n-business 活動頁（瀏覽器存檔）寫將將卡國內 0.5% 無上限、指定通路完成任務最高 4.5%，期間引用的公告同樣是 7/1–12/31，但沒有解開 9/30 那段的矛盾，所以 conflict 保留。Apple Pay、Google Pay、Samsung Pay 官方寫尚未開放綁定。2026/10/31 重抓官網活動公告，內容與 10/19 相同（基本 0.5% 段落仍寫消費日須於 9/30 前，公告列表也沒有 10 月起的新公告）；依公告補上易遊網與「娛樂數位」（Apple 媒體服務、Google Play）兩個理想生活通路，並把蝦皮美食外送排除在餐飲加碼外（官網外送只列 Uber Eats、foodpanda）。基本 0.5% 依公告原文改成只算到 2026/9/30 消費（矛盾時採保守），10 月起沒有基本回饋，等銀行公告新活動再補。2026-12-14 每日到期檢查：官方公告（event1186）基本回饋段落已改為「消費日須於 2026年12月31日前，商店須於 2027年1月15日前完成請款」，Cardli（2026-12-10 更新）與卡蹭也寫消費日到 2026/12/31，原本的日期出入已消失；本站補上基本 0.5% 到 2026/12/31（因 2026-10-30 的官方存檔仍寫 9/30，從 2026/11/1 起算）。",
           "rules": [
             {
               "id": "base",
@@ -27313,6 +27312,33 @@
               "incremental": false,
               "cap_period": "none",
               "valid_to": "2026-09-30"
+            },
+            {
+              "id": "base-h2b",
+              "label_zh": "一般消費（國內）",
+              "scope": "general_domestic",
+              "rate_bp": 50,
+              "quote": "持卡人刷卡消費日須於2026年12月31日前，且持卡人之消費商店須於2027年1月15日前完成請款",
+              "quote_source_id": "src-nextbank-jiangjiang-20261214",
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2026-11-01",
+              "valid_to": "2026-12-31",
+              "conditions_zh": "2026-12-14 每日到期檢查：官方公告（event1186）基本回饋段落已改成「消費日須於 2026年12月31日前」，商店須在 2027/1/15 前完成請款；基本 0.5% 無上限。Cardli、卡蹭兩個第三方整理也寫消費日到 2026/12/31。"
+            },
+            {
+              "id": "base-ovs-h2b",
+              "label_zh": "一般消費（海外）",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "rate_bp": 50,
+              "quote": "持卡人刷卡消費日須於2026年12月31日前，且持卡人之消費商店須於2027年1月15日前完成請款",
+              "quote_source_id": "src-nextbank-jiangjiang-20261214",
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2026-11-01",
+              "valid_to": "2026-12-31",
+              "conditions_zh": "2026-12-14 每日到期檢查：官方公告基本回饋段落已改成「消費日須於 2026年12月31日前」；基本 0.5% 無上限。"
             },
             {
               "id": "ideal-ovs",
@@ -71090,6 +71116,15 @@
       "kind": "official",
       "fetched_at": "2026-10-19T20:12+08:00",
       "sha256": "8eb16a7b2c8f06f9dcdce1c4e058597b1688501e3553b7c3999ad534b9a52418"
+    },
+    {
+      "id": "src-nextbank-jiangjiang-20261214",
+      "url": "https://www.nextbank.com.tw/announcement/45c1e31fa40000000285cadc56793797/event1186",
+      "title_zh": "將將卡 理想生活最高 5%（2026/7/1–12/31；基本回饋段落已改為消費日須於 2026年12月31日前）",
+      "publisher": "將來銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-14T08:57+08:00",
+      "sha256": "9e43a6d669abe318a1303f2305b3458b919943a73d7157d5fb6df924242e252d"
     },
     {
       "id": "src-nextbank-nbusiness-browser",

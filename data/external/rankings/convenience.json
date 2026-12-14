@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-11",
+  "data_date": "2026-12-14",
   "slug": "convenience",
   "title_zh": "超商（7-11、全家、萊爾富、OK）",
   "amount_twd": 1000,
@@ -3968,6 +3968,82 @@
       "reviewed": false
     },
     {
+      "card_id": "nextbank-jiangjiang",
+      "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須開立將來銀行數位存款帳戶。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須開立將來銀行數位存款帳戶。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 500,
+        "cap_twd_max": 225,
+        "max_spend_twd": null,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "單筆滿 1,000 元才有加碼",
+          "前提：須開立將來銀行數位存款帳戶。",
+          "每月登錄：理想生活 國內 LINE Pay／街口／icash Pay 單筆滿 1,000 送 45 點"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          500,
+          2000,
+          5000
+        ],
+        "base": [
+          2.5,
+          10,
+          25
+        ],
+        "best": [
+          25,
+          100,
+          250
+        ],
+        "once": [
+          2.5,
+          10,
+          25
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "chb-my-cash",
       "card_name": "彰銀鈦金商旅卡（My樂現金回饋卡）",
       "confidence": "official_x2",
@@ -4032,6 +4108,7 @@
           25
         ]
       },
+      "tie": true,
       "reviewed": false
     },
     {
@@ -4100,83 +4177,6 @@
           25,
           100,
           250
-        ],
-        "once": [
-          0,
-          0,
-          0
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "nextbank-jiangjiang",
-      "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
-      "confidence": "conflict",
-      "basic": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立將來銀行數位存款帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立將來銀行數位存款帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 45,
-        "net_rate_bp": 450,
-        "cap_twd_max": 225,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "單筆滿 1,000 元才有加碼",
-          "前提：須開立將來銀行數位存款帳戶。",
-          "每月登錄：理想生活 國內 LINE Pay／街口／icash Pay 單筆滿 1,000 送 45 點"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-23",
-      "monthly": {
-        "twd": [
-          500,
-          2000,
-          5000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          22.5,
-          90,
-          225
         ],
         "once": [
           0,

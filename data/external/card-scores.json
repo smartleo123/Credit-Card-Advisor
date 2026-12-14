@@ -2,14 +2,14 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-11",
-  "generated_at": "2026-12-11T00:44:02.581Z",
+  "data_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:39:17.838Z",
   "formula_version": "persona-v1",
   "method_zh": "每月淨回饋：把每月刷卡金額（小資 1 萬、一般 3 萬、重度 8 萬）依消費比重分到各商店，每家店用該類別的中間單筆金額算回饋，同一個上限跨商店合併，再扣海外手續費與年費的 1/12。lists[消費習慣][付款習慣] 依 monthly_once（做一次就好）由高到低排序；monthly_base 是不用做任何事的金額；tie＝true 表示和同組並列（差距小於每月消費的 0.05%）。詳見 https://pay.elggum.com/methodology/#score",
   "default_persona": "normal",
   "default_habit": "physical",
   "version": "persona-v1",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "tie_ratio": 0.0005,
   "personas": [
     "light",
@@ -1690,6 +1690,21 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 27.63,
+          "monthly_base": 27.63,
+          "rate_bp": 27.63,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "kgi-more-fun",
           "card_name": "凱基魔FUN悠遊御璽卡",
           "monthly_once": 26.47,
@@ -2307,19 +2322,6 @@
           "tie": true
         },
         {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
-          "monthly_once": -12.4,
-          "monthly_base": -12.4,
-          "rate_bp": -12.4,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
           "card_id": "firstbank-icash",
           "card_name": "第一銀行 icash 聯名卡",
           "monthly_once": -12.4,
@@ -2409,9 +2411,9 @@
         {
           "card_id": "taishin-skm",
           "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": -363.31,
-          "monthly_base": -363.31,
-          "rate_bp": -363.31,
+          "monthly_once": -363.45,
+          "monthly_base": -363.45,
+          "rate_bp": -363.45,
           "fee_month": 375,
           "fee_month_once": 375,
           "fee_month_base": 375,
@@ -4218,6 +4220,22 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 32.52,
+          "monthly_base": 32.52,
+          "rate_bp": 32.52,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "esun-kumamon",
           "card_name": "玉山熊本熊卡",
           "monthly_once": 32.25,
@@ -5014,19 +5032,6 @@
           "tie": true
         },
         {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
-          "monthly_once": -12.4,
-          "monthly_base": -12.4,
-          "rate_bp": -12.4,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
           "card_id": "hsbc-travelone-signature",
           "card_name": "滙豐 旅人御璽卡",
           "monthly_once": -77.51,
@@ -5106,9 +5111,9 @@
         {
           "card_id": "taishin-skm",
           "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": -363.29,
-          "monthly_base": -363.29,
-          "rate_bp": -363.29,
+          "monthly_once": -363.43,
+          "monthly_base": -363.43,
+          "rate_bp": -363.43,
           "fee_month": 375,
           "fee_month_once": 375,
           "fee_month_base": 375,
@@ -7090,6 +7095,21 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 86.01,
+          "monthly_base": 86.01,
+          "rate_bp": 28.67,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "kgi-more-fun",
           "card_name": "凱基魔FUN悠遊御璽卡",
           "monthly_once": 82.19,
@@ -7261,22 +7281,6 @@
           "tie": true
         },
         {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 37.22,
-          "monthly_base": 37.22,
-          "rate_bp": 12.41,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 36.75,
@@ -7287,6 +7291,22 @@
           "fee_month_base": 0,
           "tags": [
             "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 36.75,
+          "monthly_base": 36.75,
+          "rate_bp": 12.25,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring",
+            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -7772,19 +7792,6 @@
         {
           "card_id": "fubon-guardians-braves",
           "card_name": "富邦 悍將勇士聯名卡",
-          "monthly_once": -36.54,
-          "monthly_base": -36.54,
-          "rate_bp": -12.18,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
           "monthly_once": -36.54,
           "monthly_base": -36.54,
           "rate_bp": -12.18,
@@ -9625,6 +9632,22 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 96.9,
+          "monthly_base": 96.9,
+          "rate_bp": 32.3,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "rakuten-tigerair",
           "card_name": "樂天 樂虎卡（台灣虎航聯名卡）",
           "monthly_once": 96.69,
@@ -9980,23 +10003,6 @@
           "tie": true
         },
         {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 37.31,
-          "monthly_base": 37.31,
-          "rate_bp": 12.44,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "wallet",
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 36.84,
@@ -10008,6 +10014,23 @@
           "tags": [
             "wallet",
             "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 36.84,
+          "monthly_base": 36.84,
+          "rate_bp": 12.28,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring",
+            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -10486,19 +10509,6 @@
         {
           "card_id": "fubon-guardians-braves",
           "card_name": "富邦 悍將勇士聯名卡",
-          "monthly_once": -36.54,
-          "monthly_base": -36.54,
-          "rate_bp": -12.18,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
           "monthly_once": -36.54,
           "monthly_base": -36.54,
           "rate_bp": -12.18,
@@ -12533,6 +12543,21 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 205.18,
+          "monthly_base": 205.18,
+          "rate_bp": 25.65,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "tcb-dual",
           "card_name": "合庫 雙幣信用卡",
           "monthly_once": 202.67,
@@ -12588,7 +12613,7 @@
           "fee_month_base": 0,
           "tags": [],
           "valid_to": null,
-          "tie": true
+          "tie": false
         },
         {
           "card_id": "ctbc-tsmall",
@@ -12766,22 +12791,6 @@
           "tie": true
         },
         {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 73.8,
-          "monthly_base": 73.8,
-          "rate_bp": 9.23,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "dbs-aov",
           "card_name": "星展傳說對決聯名卡",
           "monthly_once": 73.67,
@@ -12807,6 +12816,22 @@
           "fee_month_base": 0,
           "tags": [
             "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 72.62,
+          "monthly_base": 72.62,
+          "rate_bp": 9.08,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring",
+            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -13262,19 +13287,6 @@
         {
           "card_id": "fubon-guardians-braves",
           "card_name": "富邦 悍將勇士聯名卡",
-          "monthly_once": -124.73,
-          "monthly_base": -124.73,
-          "rate_bp": -15.59,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
           "monthly_once": -124.73,
           "monthly_base": -124.73,
           "rate_bp": -15.59,
@@ -15091,6 +15103,22 @@
           "tie": true
         },
         {
+          "card_id": "nextbank-jiangjiang",
+          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+          "monthly_once": 232.99,
+          "monthly_base": 232.99,
+          "rate_bp": 29.12,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-09-30",
+          "tie": true
+        },
+        {
           "card_id": "landbank-debit",
           "card_name": "土地銀行 Debit 金融卡",
           "monthly_once": 228.7,
@@ -15510,23 +15538,6 @@
           "tie": true
         },
         {
-          "card_id": "taishin-skm",
-          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-          "monthly_once": 74.03,
-          "monthly_base": 74.03,
-          "rate_bp": 9.25,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "wallet",
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "taishin-skm-park",
           "card_name": "台新 SKM Park Outlets 聯名卡",
           "monthly_once": 72.84,
@@ -15538,6 +15549,23 @@
           "tags": [
             "wallet",
             "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "taishin-skm",
+          "card_name": "台新 新光三越聯名卡（無限／世界卡）",
+          "monthly_once": 72.84,
+          "monthly_base": 72.84,
+          "rate_bp": 9.11,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring",
+            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -15984,19 +16012,6 @@
         {
           "card_id": "fubon-guardians-braves",
           "card_name": "富邦 悍將勇士聯名卡",
-          "monthly_once": -124.73,
-          "monthly_base": -124.73,
-          "rate_bp": -15.59,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [],
-          "valid_to": null,
-          "tie": true
-        },
-        {
-          "card_id": "nextbank-jiangjiang",
-          "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
           "monthly_once": -124.73,
           "monthly_base": -124.73,
           "rate_bp": -15.59,

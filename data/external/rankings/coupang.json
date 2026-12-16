@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-15",
+  "data_date": "2026-12-16",
   "slug": "coupang",
   "title_zh": "酷澎 Coupang",
   "amount_twd": 1000,
@@ -2231,75 +2231,6 @@
       "reviewed": true
     },
     {
-      "card_id": "taishin-dual-currency",
-      "card_name": "台新雙幣信用卡（美元／日圓／歐元）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
       "card_id": "esun-pi",
       "card_name": "玉山 Pi 拍錢包信用卡",
       "confidence": "official_only",
@@ -2736,6 +2667,81 @@
           380
         ]
       },
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-daway",
+      "card_name": "永豐 DAWAY 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 55,
+        "net_rate_bp": 550,
+        "cap_twd_max": 75,
+        "max_spend_twd": 1500,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 55,
+        "net_rate_bp": 550,
+        "cap_twd_max": 75,
+        "max_spend_twd": 1500,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "daway_go",
+        "net_twd_per_1000": 70,
+        "net_rate_bp": 700,
+        "cap_twd_max": 75,
+        "max_spend_twd": 1500,
+        "base_uncapped": true,
+        "cap_points_max": 300,
+        "requirements": [
+          "需符合「DAWAY GO」：① 設定永豐或京城帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。",
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          55,
+          90,
+          125
+        ],
+        "best": [
+          70,
+          135,
+          275
+        ],
+        "once": [
+          55,
+          90,
+          125
+        ]
+      },
+      "tie": true,
       "reviewed": false
     },
     {
@@ -4212,81 +4218,6 @@
           50,
           150,
           275
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-daway",
-      "card_name": "永豐 DAWAY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "daway_go",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": 300,
-        "requirements": [
-          "需符合「DAWAY GO」：① 設定永豐或京城帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。",
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          20,
-          60,
-          200
         ],
         "once": [
           5,

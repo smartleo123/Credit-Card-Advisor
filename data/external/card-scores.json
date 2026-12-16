@@ -2,14 +2,14 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-15",
-  "generated_at": "2026-12-15T03:13:22.042Z",
+  "data_date": "2026-12-16",
+  "generated_at": "2026-12-16T03:29:43.182Z",
   "formula_version": "persona-v1",
   "method_zh": "每月淨回饋：把每月刷卡金額（小資 1 萬、一般 3 萬、重度 8 萬）依消費比重分到各商店，每家店用該類別的中間單筆金額算回饋，同一個上限跨商店合併，再扣海外手續費與年費的 1/12。lists[消費習慣][付款習慣] 依 monthly_once（做一次就好）由高到低排序；monthly_base 是不用做任何事的金額；tie＝true 表示和同組並列（差距小於每月消費的 0.05%）。詳見 https://pay.elggum.com/methodology/#score",
   "default_persona": "normal",
   "default_habit": "physical",
   "version": "persona-v1",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "tie_ratio": 0.0005,
   "personas": [
     "light",
@@ -2187,9 +2187,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 3.6,
-          "monthly_base": 3.6,
-          "rate_bp": 3.6,
+          "monthly_once": 3.66,
+          "monthly_base": 3.66,
+          "rate_bp": 3.66,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -4053,6 +4053,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 44.57,
+          "monthly_base": -205.43,
+          "rate_bp": 44.57,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "ubot-omamori",
           "card_name": "聯邦 幸福御守卡",
           "monthly_once": 44,
@@ -4076,23 +4094,6 @@
           "fee_month_base": 0,
           "tags": [
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 41.89,
-          "monthly_base": -208.11,
-          "rate_bp": 41.89,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -4894,9 +4895,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 3.62,
-          "monthly_base": 3.62,
-          "rate_bp": 3.62,
+          "monthly_once": 3.68,
+          "monthly_base": 3.68,
+          "rate_bp": 3.68,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -7653,9 +7654,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 12.44,
-          "monthly_base": 12.44,
-          "rate_bp": 4.15,
+          "monthly_once": 12.62,
+          "monthly_base": 12.62,
+          "rate_bp": 4.21,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -9430,6 +9431,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 135.13,
+          "monthly_base": -114.87,
+          "rate_bp": 45.04,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "taishin-everrich",
           "card_name": "台新昇恆昌聯名卡（御璽／白金／普卡）",
           "monthly_once": 129.72,
@@ -9441,23 +9460,6 @@
           "tags": [
             "wallet",
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 129.23,
-          "monthly_base": -120.77,
-          "rate_bp": 43.08,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -10366,9 +10368,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 12.51,
-          "monthly_base": 12.51,
-          "rate_bp": 4.17,
+          "monthly_once": 12.69,
+          "monthly_base": 12.69,
+          "rate_bp": 4.23,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -13163,9 +13165,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 7.15,
-          "monthly_base": 7.15,
-          "rate_bp": 0.89,
+          "monthly_once": 7.59,
+          "monthly_base": 7.59,
+          "rate_bp": 0.95,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -14806,6 +14808,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 372.5,
+          "monthly_base": 122.5,
+          "rate_bp": 46.56,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "mega-young",
           "card_name": "兆豐 e秒刷 悠遊／一卡通聯名卡",
           "monthly_once": 371.89,
@@ -14817,23 +14837,6 @@
           "tags": [
             "task",
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 357.41,
-          "monthly_base": 107.41,
-          "rate_bp": 44.68,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -15885,9 +15888,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 7.32,
-          "monthly_base": 7.32,
-          "rate_bp": 0.92,
+          "monthly_once": 7.76,
+          "monthly_base": 7.76,
+          "rate_bp": 0.97,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,

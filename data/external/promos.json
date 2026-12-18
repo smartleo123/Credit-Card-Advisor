@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-17",
+  "data_date": "2026-12-18",
   "promos": [
     {
       "id": "cathay-cube-dining-2026",
@@ -1662,7 +1662,7 @@
       "period_label": "2026/9/1–11/30",
       "valid_from": "2026-09-01",
       "valid_to": "2026-11-30",
-      "status": "active",
+      "status": "expired",
       "requires_registration": true,
       "registration_windows": [
         {

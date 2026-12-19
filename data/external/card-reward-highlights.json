@@ -12174,6 +12174,290 @@
         "dataDate": "2026-12-18"
       }
     ],
+    "esun-pi": [
+      {
+        "slug": "pchome",
+        "title": "PChome",
+        "rateBp": 500,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
+          "單筆滿 499 元才有加碼",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
+          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
+        ],
+        "method": "pi_wallet",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "apple-pay",
+        "title": "Apple Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "apple_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "line-pay",
+        "title": "LINE Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "line_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "momo",
+        "title": "momo",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "general",
+        "title": "無腦一卡（不限通路）",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "shopee",
+        "title": "蝦皮",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "coupang",
+        "title": "酷澎 Coupang",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "pi-wallet",
+        "title": "Pi 拍錢包",
+        "rateBp": 500,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
+          "單筆滿 499 元才有加碼",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
+          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
+        ],
+        "method": "pi_wallet",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "tra",
+        "title": "台鐵",
+        "rateBp": 500,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
+          "單筆滿 499 元才有加碼",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
+          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
+        ],
+        "method": "pi_wallet",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2026h2",
+        "title": "2026 下半年優惠",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "monthly-2026-12",
+        "title": "2026 年 12 月優惠整理",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "quarter-2026q4",
+        "title": "2026 第四季優惠",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "electronics",
+        "title": "3C（Apple、燦坤、全國電子）",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "google_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "ktv",
+        "title": "KTV",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
     "hsbc-live-plus": [
       {
         "slug": "pchome",
@@ -12891,6 +13175,152 @@
         ],
         "method": "physical",
         "capTwd": 300,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "sinopac-mitsui-outlet": [
+      {
+        "slug": "pchome",
+        "title": "PChome",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "pluspay",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "familymart",
+        "title": "全家",
+        "rateBp": 700,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "pluspay",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "pluspay",
+        "title": "全盈+PAY",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "pluspay",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "tra",
+        "title": "台鐵",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "pluspay",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "drinks-coffee",
+        "title": "手搖飲和咖啡",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "hotpot",
+        "title": "火鍋燒肉",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "fast-food",
+        "title": "速食",
+        "rateBp": 730,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
+          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "pxpay-plus",
+        "title": "全支付",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [],
+        "method": "pxpay_plus",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "cobrand",
+        "title": "聯名卡",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "points",
+        "title": "點數卡",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
         "dataDate": "2026-12-18"
       }
     ],
@@ -15406,290 +15836,6 @@
         "dataDate": "2026-12-18"
       }
     ],
-    "esun-pi": [
-      {
-        "slug": "pchome",
-        "title": "PChome",
-        "rateBp": 500,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
-          "單筆滿 499 元才有加碼",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
-          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
-        ],
-        "method": "pi_wallet",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "apple-pay",
-        "title": "Apple Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "apple_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "line-pay",
-        "title": "LINE Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "line_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "momo",
-        "title": "momo",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "general",
-        "title": "無腦一卡（不限通路）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "shopee",
-        "title": "蝦皮",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "coupang",
-        "title": "酷澎 Coupang",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "pi-wallet",
-        "title": "Pi 拍錢包",
-        "rateBp": 500,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
-          "單筆滿 499 元才有加碼",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
-          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
-        ],
-        "method": "pi_wallet",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "tra",
-        "title": "台鐵",
-        "rateBp": 500,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "需完成「玉山帳戶自動扣款」：申辦玉山銀行臺幣帳戶自動扣繳卡費，Pi 拍錢包單筆滿 499 元加碼才算。",
-          "單筆滿 499 元才有加碼",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
-          "登錄：綁 Pi 拍錢包單筆滿 499 元加碼（合計最高 5%）"
-        ],
-        "method": "pi_wallet",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2026h2",
-        "title": "2026 下半年優惠",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "monthly-2026-12",
-        "title": "2026 年 12 月優惠整理",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "quarter-2026q4",
-        "title": "2026 第四季優惠",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "electronics",
-        "title": "3C（Apple、燦坤、全國電子）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "ktv",
-        "title": "KTV",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
     "kgi-more-buy": [
       {
         "slug": "apple-pay",
@@ -17925,108 +18071,6 @@
         "slug": "telecom",
         "title": "電信帳單",
         "rateBp": 30,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "dbs-aov": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "shopee",
-        "title": "蝦皮",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 20,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "fast-food",
-        "title": "速食",
-        "rateBp": 20,
         "reviewed": false,
         "needs": [],
         "method": "physical",
@@ -20864,264 +20908,6 @@
         "dataDate": "2026-12-18"
       }
     ],
-    "ubot-jiho": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "drugstore",
-        "title": "藥妝",
-        "rateBp": 500,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": 500,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "japan",
-        "title": "日本",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-green": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "ev-charging",
-        "title": "充電",
-        "rateBp": 600,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": 250,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "supermarket",
-        "title": "量販（全聯、大全聯、家樂福、Costco、愛買）",
-        "rateBp": 600,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": 250,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "utilities",
-        "title": "水電瓦斯",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「電子化帳單＋自動代扣繳」：成功申辦電子化帳單，並把該費用設定成本卡自動代扣繳。"
-        ],
-        "method": "physical",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 100,
-        "reviewed": true,
-        "needs": [
-          "需完成「電子化帳單＋自動代扣繳」：成功申辦電子化帳單，並把該費用設定成本卡自動代扣繳。"
-        ],
-        "method": "physical",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      }
-    ],
     "firstbank-titanium-travel": [
       {
         "slug": "general",
@@ -21520,898 +21306,6 @@
         "reviewed": true,
         "needs": [
           "需完成「電子帳單」：只收電子帳單（紙本併行不算），海外外幣實體店家再加 1%。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "firstbank-glory": [
-      {
-        "slug": "overseas",
-        "title": "海外消費總排行",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 40,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "jkopay",
-        "title": "街口支付",
-        "rateBp": 40,
-        "reviewed": true,
-        "needs": [],
-        "method": "jkopay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "china",
-        "title": "中國",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "canada",
-        "title": "加拿大",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "indonesia",
-        "title": "印尼",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "germany",
-        "title": "德國",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "singapore",
-        "title": "新加坡",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "japan",
-        "title": "日本",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "europe",
-        "title": "歐洲（另標出排除歐洲的卡）",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "france",
-        "title": "法國",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "thailand",
-        "title": "泰國",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "overseas-uncapped",
-        "title": "海外消費・回饋無上限",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "australia",
-        "title": "澳洲",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "macau",
-        "title": "澳門",
-        "rateBp": 170,
-        "reviewed": true,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-infinite": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 80,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-omamori": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "insurance",
-        "title": "保費",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-bafu": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 30,
-        "reviewed": false,
-        "needs": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-npc": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "points",
-        "title": "點數卡",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-breeze-diamond": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "points",
-        "title": "點數卡",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-breeze-infinite": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "points",
-        "title": "點數卡",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-breeze": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "points",
-        "title": "點數卡",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "ubot-breeze-black": [
-      {
-        "slug": "online",
-        "title": "網購總排行",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "dining",
-        "title": "餐廳",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "uber-eats",
-        "title": "Uber Eats",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "foodpanda",
-        "title": "foodpanda",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "streaming",
-        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "delivery",
-        "title": "外送（Uber Eats、foodpanda）",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "points",
-        "title": "點數卡",
-        "rateBp": 17,
-        "reviewed": false,
-        "needs": [
-          "前提：年收入 NT$200 萬以上"
         ],
         "method": "physical",
         "capTwd": null,
@@ -23136,115 +22030,91 @@
         "dataDate": "2026-12-18"
       }
     ],
-    "sinopac-mitsui-outlet": [
+    "ubot-jiho": [
       {
-        "slug": "pchome",
-        "title": "PChome",
-        "rateBp": 730,
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 100,
         "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
-        ],
-        "method": "pluspay",
-        "capTwd": 100,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
         "dataDate": "2026-12-18"
       },
       {
         "slug": "dining",
         "title": "餐廳",
-        "rateBp": 730,
+        "rateBp": 100,
         "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
-        ],
+        "needs": [],
         "method": "physical",
-        "capTwd": 100,
+        "capTwd": null,
         "dataDate": "2026-12-18"
       },
       {
-        "slug": "familymart",
-        "title": "全家",
-        "rateBp": 700,
+        "slug": "drugstore",
+        "title": "藥妝",
+        "rateBp": 500,
         "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
-        ],
-        "method": "pluspay",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "pluspay",
-        "title": "全盈+PAY",
-        "rateBp": 730,
-        "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
-        ],
-        "method": "pluspay",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "tra",
-        "title": "台鐵",
-        "rateBp": 730,
-        "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）"
-        ],
-        "method": "pluspay",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "drinks-coffee",
-        "title": "手搖飲和咖啡",
-        "rateBp": 730,
-        "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
-        ],
+        "needs": [],
         "method": "physical",
-        "capTwd": 100,
+        "capTwd": 500,
         "dataDate": "2026-12-18"
       },
       {
-        "slug": "hotpot",
-        "title": "火鍋燒肉",
-        "rateBp": 730,
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 100,
         "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
-        ],
-        "method": "physical",
-        "capTwd": 100,
+        "needs": [],
+        "method": "google_pay",
+        "capTwd": null,
         "dataDate": "2026-12-18"
       },
       {
-        "slug": "fast-food",
-        "title": "速食",
-        "rateBp": 730,
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 100,
         "reviewed": true,
-        "needs": [
-          "需完成「電子／行動帳單＋永豐或京城帳戶自扣」：活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。",
-          "登錄：館外實體餐飲 7% 刷卡金（需登錄＋任務）"
-        ],
+        "needs": [],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [],
         "method": "physical",
-        "capTwd": 100,
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
         "dataDate": "2026-12-18"
       },
       {
         "slug": "annual-fee-free",
         "title": "免年費",
-        "rateBp": 30,
+        "rateBp": 100,
         "reviewed": true,
         "needs": [],
         "method": "physical",
@@ -23252,20 +22122,810 @@
         "dataDate": "2026-12-18"
       },
       {
-        "slug": "pxpay-plus",
-        "title": "全支付",
-        "rateBp": 30,
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 100,
         "reviewed": true,
         "needs": [],
-        "method": "pxpay_plus",
+        "method": "physical",
         "capTwd": null,
         "dataDate": "2026-12-18"
       },
       {
-        "slug": "cobrand",
-        "title": "聯名卡",
-        "rateBp": 30,
+        "slug": "japan",
+        "title": "日本",
+        "rateBp": 100,
         "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-green": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "ev-charging",
+        "title": "充電",
+        "rateBp": 600,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": 250,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "supermarket",
+        "title": "量販（全聯、大全聯、家樂福、Costco、愛買）",
+        "rateBp": 600,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": 250,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "google_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "utilities",
+        "title": "水電瓦斯",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子化帳單＋自動代扣繳」：成功申辦電子化帳單，並把該費用設定成本卡自動代扣繳。"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 100,
+        "reviewed": true,
+        "needs": [
+          "需完成「電子化帳單＋自動代扣繳」：成功申辦電子化帳單，並把該費用設定成本卡自動代扣繳。"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "firstbank-glory": [
+      {
+        "slug": "overseas",
+        "title": "海外消費總排行",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 40,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "jkopay",
+        "title": "街口支付",
+        "rateBp": 40,
+        "reviewed": true,
+        "needs": [],
+        "method": "jkopay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "china",
+        "title": "中國",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "canada",
+        "title": "加拿大",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "indonesia",
+        "title": "印尼",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "germany",
+        "title": "德國",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "singapore",
+        "title": "新加坡",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "japan",
+        "title": "日本",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "europe",
+        "title": "歐洲（另標出排除歐洲的卡）",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "france",
+        "title": "法國",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "thailand",
+        "title": "泰國",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "overseas-uncapped",
+        "title": "海外消費・回饋無上限",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "australia",
+        "title": "澳洲",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "macau",
+        "title": "澳門",
+        "rateBp": 170,
+        "reviewed": true,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-infinite": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "google_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 80,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-omamori": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "google_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "insurance",
+        "title": "保費",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-bafu": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 30,
+        "reviewed": false,
+        "needs": [
+          "需符合「白金卡／普卡」：持白金卡或普卡。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "dbs-aov": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "shopee",
+        "title": "蝦皮",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "fast-food",
+        "title": "速食",
+        "rateBp": 20,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-npc": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 17,
+        "reviewed": false,
         "needs": [],
         "method": "physical",
         "capTwd": null,
@@ -23274,9 +22934,349 @@
       {
         "slug": "points",
         "title": "點數卡",
-        "rateBp": 30,
-        "reviewed": true,
+        "rateBp": 17,
+        "reviewed": false,
         "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-breeze-diamond": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "points",
+        "title": "點數卡",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-breeze-infinite": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "points",
+        "title": "點數卡",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-breeze": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "points",
+        "title": "點數卡",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "ubot-breeze-black": [
+      {
+        "slug": "online",
+        "title": "網購總排行",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "dining",
+        "title": "餐廳",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "uber-eats",
+        "title": "Uber Eats",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "foodpanda",
+        "title": "foodpanda",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "streaming",
+        "title": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "delivery",
+        "title": "外送（Uber Eats、foodpanda）",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "points",
+        "title": "點數卡",
+        "rateBp": 17,
+        "reviewed": false,
+        "needs": [
+          "前提：年收入 NT$200 萬以上"
+        ],
         "method": "physical",
         "capTwd": null,
         "dataDate": "2026-12-18"
@@ -25215,48 +25215,6 @@
         "dataDate": "2026-12-18"
       }
     ],
-    "tcb-i-sport": [
-      {
-        "slug": "ev-charging",
-        "title": "充電",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "tra",
-        "title": "台鐵",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "thsr",
-        "title": "高鐵",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
     "esun-icash": [
       {
         "slug": "icash-pay",
@@ -26037,6 +25995,48 @@
         "dataDate": "2026-12-18"
       }
     ],
+    "tcb-i-sport": [
+      {
+        "slug": "ev-charging",
+        "title": "充電",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "tra",
+        "title": "台鐵",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "thsr",
+        "title": "高鐵",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
     "scb-cashback": [
       {
         "slug": "parking",
@@ -26321,341 +26321,6 @@
         "rateBp": 30,
         "reviewed": false,
         "needs": [],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "sinopac-sea-mastercard": [
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 300,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子／行動帳單」：電信 2.4% 需要；一般消費不需要。",
-          "前提：限外籍人士（需居留證與工作證明）"
-        ],
-        "method": "physical",
-        "capTwd": 100,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "google-pay",
-        "title": "Google Pay",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "前提：限外籍人士（需居留證與工作證明）"
-        ],
-        "method": "google_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "samsung-pay",
-        "title": "Samsung Pay",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "前提：限外籍人士（需居留證與工作證明）"
-        ],
-        "method": "samsung_pay",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "前提：限外籍人士（需居留證與工作證明）"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "pxpay-plus",
-        "title": "全支付",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "前提：限外籍人士（需居留證與工作證明）"
-        ],
-        "method": "pxpay_plus",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "bot-debit": [
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
-          "單筆滿 500 元才有加碼",
-          "前提：須有臺灣銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
-          "單筆滿 500 元才有加碼",
-          "前提：須有臺灣銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "utilities",
-        "title": "水電瓦斯",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
-          "單筆滿 500 元才有加碼",
-          "前提：須有臺灣銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "debit",
-        "title": "簽帳金融卡",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
-          "單筆滿 500 元才有加碼",
-          "前提：須有臺灣銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 60,
-        "reviewed": true,
-        "needs": [
-          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
-          "單筆滿 500 元才有加碼",
-          "前提：須有臺灣銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "landbank-debit": [
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 50,
-        "reviewed": true,
-        "needs": [
-          "前提：須有土地銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 50,
-        "reviewed": true,
-        "needs": [
-          "前提：須有土地銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "utilities",
-        "title": "水電瓦斯",
-        "rateBp": 50,
-        "reviewed": true,
-        "needs": [
-          "前提：須有土地銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "debit",
-        "title": "簽帳金融卡",
-        "rateBp": 50,
-        "reviewed": true,
-        "needs": [
-          "前提：須有土地銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 50,
-        "reviewed": true,
-        "needs": [
-          "前提：須有土地銀行存款帳戶。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "yuanta-debit": [
-      {
-        "slug": "half-2027h1",
-        "title": "2027 上半年優惠",
-        "rateBp": 30,
-        "reviewed": true,
-        "needs": [
-          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 30,
-        "reviewed": true,
-        "needs": [
-          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "utilities",
-        "title": "水電瓦斯",
-        "rateBp": 30,
-        "reviewed": true,
-        "needs": [
-          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "debit",
-        "title": "簽帳金融卡",
-        "rateBp": 30,
-        "reviewed": true,
-        "needs": [
-          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 30,
-        "reviewed": true,
-        "needs": [
-          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      }
-    ],
-    "linebank-debit": [
-      {
-        "slug": "japan",
-        "title": "日本",
-        "rateBp": 100,
-        "reviewed": false,
-        "needs": [
-          "今天切到「快點吃 TGIF」方案",
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "thailand",
-        "title": "泰國",
-        "rateBp": 100,
-        "reviewed": false,
-        "needs": [
-          "今天切到「快點吃 TGIF」方案",
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "annual-fee-free",
-        "title": "免年費",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "utilities",
-        "title": "水電瓦斯",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "debit",
-        "title": "簽帳金融卡",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "method": "physical",
-        "capTwd": null,
-        "dataDate": "2026-12-18"
-      },
-      {
-        "slug": "telecom",
-        "title": "電信帳單",
-        "rateBp": 50,
-        "reviewed": false,
-        "needs": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
         "method": "physical",
         "capTwd": null,
         "dataDate": "2026-12-18"
@@ -27013,6 +26678,341 @@
         "reviewed": false,
         "needs": [],
         "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "bot-debit": [
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
+          "單筆滿 500 元才有加碼",
+          "前提：須有臺灣銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
+          "單筆滿 500 元才有加碼",
+          "前提：須有臺灣銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "utilities",
+        "title": "水電瓦斯",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
+          "單筆滿 500 元才有加碼",
+          "前提：須有臺灣銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "debit",
+        "title": "簽帳金融卡",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
+          "單筆滿 500 元才有加碼",
+          "前提：須有臺灣銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子帳單」：申辦臺銀 VISA 金融卡電子帳單的期間，現金紅利再加 0.1%（合計 0.6%）。",
+          "單筆滿 500 元才有加碼",
+          "前提：須有臺灣銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "landbank-debit": [
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 50,
+        "reviewed": true,
+        "needs": [
+          "前提：須有土地銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 50,
+        "reviewed": true,
+        "needs": [
+          "前提：須有土地銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "utilities",
+        "title": "水電瓦斯",
+        "rateBp": 50,
+        "reviewed": true,
+        "needs": [
+          "前提：須有土地銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "debit",
+        "title": "簽帳金融卡",
+        "rateBp": 50,
+        "reviewed": true,
+        "needs": [
+          "前提：須有土地銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 50,
+        "reviewed": true,
+        "needs": [
+          "前提：須有土地銀行存款帳戶。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "yuanta-debit": [
+      {
+        "slug": "half-2027h1",
+        "title": "2027 上半年優惠",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [
+          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [
+          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "utilities",
+        "title": "水電瓦斯",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [
+          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "debit",
+        "title": "簽帳金融卡",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [
+          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 30,
+        "reviewed": true,
+        "needs": [
+          "前提：須有元大活期帳戶；海外刷卡功能要另外申請啟用。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "linebank-debit": [
+      {
+        "slug": "japan",
+        "title": "日本",
+        "rateBp": 100,
+        "reviewed": false,
+        "needs": [
+          "今天切到「快點吃 TGIF」方案",
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "thailand",
+        "title": "泰國",
+        "rateBp": 100,
+        "reviewed": false,
+        "needs": [
+          "今天切到「快點吃 TGIF」方案",
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "utilities",
+        "title": "水電瓦斯",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "debit",
+        "title": "簽帳金融卡",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 50,
+        "reviewed": false,
+        "needs": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      }
+    ],
+    "sinopac-sea-mastercard": [
+      {
+        "slug": "telecom",
+        "title": "電信帳單",
+        "rateBp": 300,
+        "reviewed": true,
+        "needs": [
+          "需完成「申辦電子／行動帳單」：電信 2.4% 需要；一般消費不需要。",
+          "前提：限外籍人士（需居留證與工作證明）"
+        ],
+        "method": "physical",
+        "capTwd": 100,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "google-pay",
+        "title": "Google Pay",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "前提：限外籍人士（需居留證與工作證明）"
+        ],
+        "method": "google_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "samsung-pay",
+        "title": "Samsung Pay",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "前提：限外籍人士（需居留證與工作證明）"
+        ],
+        "method": "samsung_pay",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "annual-fee-free",
+        "title": "免年費",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "前提：限外籍人士（需居留證與工作證明）"
+        ],
+        "method": "physical",
+        "capTwd": null,
+        "dataDate": "2026-12-18"
+      },
+      {
+        "slug": "pxpay-plus",
+        "title": "全支付",
+        "rateBp": 60,
+        "reviewed": true,
+        "needs": [
+          "前提：限外籍人士（需居留證與工作證明）"
+        ],
+        "method": "pxpay_plus",
         "capTwd": null,
         "dataDate": "2026-12-18"
       }

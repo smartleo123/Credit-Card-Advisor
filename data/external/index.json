@@ -5,152 +5,152 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "providerSite": "https://pay.elggum.com/",
     "sourceApi": "https://pay.elggum.com/api/v1/meta.json",
-    "dataDate": "2026-12-22",
-    "generatedAt": "2026-12-22T03:13:03.094Z",
-    "syncedAt": "2026-12-22T08:50:47.410285+00:00",
+    "dataDate": "2026-12-23",
+    "generatedAt": "2026-12-23T03:13:17.372Z",
+    "syncedAt": "2026-12-23T08:45:09.635649+00:00",
     "counts": {
       "issuers": 51,
       "cards": 200,
-      "promos": 57,
+      "promos": 60,
       "merchants": 473,
       "wallets": 23,
-      "sources": 1250
+      "sources": 1306
     },
     "recordCounts": {
       "cards": 200,
       "today": 200,
       "wallets": 23,
       "issuers": 51,
-      "promos": 57,
+      "promos": 60,
       "fee_rules": 34,
       "rankings": 112,
       "card-scores": 0
     },
     "notes": "Third-party data, not proof of actual reward eligibility. Check the issuing bank's terms.",
     "sha256": {
-      "meta": "12d368d6b771e13fcd33db4ba814fa2d7e9e65fa8f1494b2a2793ecce07e4e73",
-      "cards": "c1604cd58bf173595e136623920f62eee084daab02caecb7a0660efb40f42796",
-      "today": "73b800552003067f38273a67036b6f9467f17725df91c849d6b85de734e8fb9c",
-      "wallets": "bcaef340547d56579a3d87fdb9742c2c55a0ec415e365e0064bba01d0ae3df35",
-      "issuers": "d232e72aaed7e7c790ecc72bfc490ad4be9cecf1cf5dc26f0b6aa9106619a3f4",
-      "promos": "3f62c459661fb0e94e381e3ce7d8cf3824a2b0a4b69a78e80a19d7a98e344a9c",
-      "fee_rules": "66eaca909cb17c58d9e4847bc3c7a66648c5e1787cad08c48b085397a361b3ff",
-      "sources": "3ac370e5348d3164f9504f65df6713b79ab417118585ce658cd0042015028e25",
-      "coverage": "51c8933a281ddcdc6f9cd86a4e43ad653410d48139bfa4b634081e5afb3e8a42",
-      "rankings": "409a1e4f4eb2b81d4262792069b4b46b8654140f6eed6cc809339fabb998d339",
-      "card-scores": "0f74d67f0391f7cbdf7928081ef80c35ac8bffece6c332fedb8d179620e34bb2"
+      "meta": "16c4d329ec319f22c9da5d8665f0e4bb7df0a1eb712056af193d09142c0da9aa",
+      "cards": "07bab889bb9862321946ca0f70877b5e0846013842bae5147ac2abffe3a4baf0",
+      "today": "fbbb6b3615f4dece7741c28c3b0fc0cac435343b1da667a605b44ffd7704b048",
+      "wallets": "ecb11832e64d31e815af22da13d960cd7f8c217e94957298e8b3324d485b65a7",
+      "issuers": "70b04178bcf596205428aed6424cf64afbeb9fa09c181d0780140b06ad03d68e",
+      "promos": "83f4f00ac9ad127681f36b7daddd12dc76b77dd7a360bf0e319c4911ab7d96b8",
+      "fee_rules": "884de3e8c488c7bf872bb01ec3bff65aca620bb0833907e5c5674e9d11083f19",
+      "sources": "d66a646cf1c047d078132a693b27b193082d81ff91a14739ba3689c86d1bdef2",
+      "coverage": "741cfe55c51de756b8768d76deffbfcfbbad9cc50c69d8638eb278d92d19ffaa",
+      "rankings": "9c5d8bd93805b51fc1a4a6a2241bd180b911298091d07aa3491dc1a90e1294b0",
+      "card-scores": "f686fc31d98e4af840973e323f7e248c1c02b3d25140a4ffca0339fb573da42d"
     },
     "rankings": {
-      "momo": 63,
-      "online": 86,
-      "general": 74,
       "general-uncapped": 50,
-      "shopee": 62,
-      "coupang": 62,
+      "taobao": 62,
       "pchome": 64,
-      "taobao": 61,
-      "amazon": 67,
-      "seven-eleven": 32,
+      "momo": 64,
+      "shopee": 63,
+      "general": 74,
+      "coupang": 62,
+      "online": 86,
+      "amazon": 68,
+      "familymart": 31,
       "costco": 1,
+      "seven-eleven": 32,
+      "pxmart": 5,
+      "convenience": 87,
       "carrefour": 61,
-      "convenience": 88,
-      "pxmart": 6,
-      "familymart": 32,
-      "supermarket": 75,
-      "delivery": 81,
-      "uber-eats": 81,
+      "supermarket": 76,
+      "delivery": 82,
       "foodpanda": 81,
-      "drinks-coffee": 73,
-      "dining": 94,
+      "uber-eats": 81,
       "hotpot": 69,
+      "dining": 94,
       "fast-food": 69,
-      "fuel": 88,
-      "transit": 1,
+      "drinks-coffee": 74,
       "ev-charging": 63,
+      "transit": 1,
+      "fuel": 89,
       "parking": 59,
-      "thsr": 72,
-      "tra": 67,
-      "department": 68,
+      "tra": 68,
       "taxi": 67,
-      "drugstore": 62,
-      "insurance": 40,
+      "thsr": 72,
+      "drugstore": 63,
+      "department": 68,
       "telecom": 20,
-      "tuition": 0,
-      "streaming": 75,
-      "utilities": 6,
       "electronics": 62,
+      "insurance": 40,
+      "streaming": 75,
       "tax": 1,
+      "tuition": 0,
       "medical": 0,
-      "new-customer": 0,
+      "utilities": 6,
       "pet": 60,
-      "movie": 61,
       "ktv": 63,
+      "annual-fee-free": 130,
+      "movie": 61,
       "debit": 9,
-      "annual-fee-free": 128,
+      "cashback": 62,
+      "new-customer": 0,
       "student": 0,
-      "cashback": 61,
-      "miles": 3,
-      "cobrand": 10,
       "points": 41,
-      "business": 2,
+      "cobrand": 10,
+      "miles": 3,
       "premium": 9,
       "apple-pay": 60,
+      "business": 2,
       "mobile-pay": 72,
       "google-pay": 50,
-      "jkopay": 27,
-      "pxpay-plus": 32,
-      "pluspay": 9,
       "samsung-pay": 52,
-      "icash-pay": 29,
+      "jkopay": 27,
       "line-pay": 64,
       "easywallet": 13,
-      "ipass-money": 4,
+      "icash-pay": 29,
+      "pluspay": 9,
       "pi-wallet": 8,
-      "japan": 70,
+      "ipass-money": 4,
+      "taiwan-pay": 33,
       "overseas": 53,
       "overseas-uncapped": 48,
-      "wallet-best-card": 70,
-      "taiwan-pay": 33,
+      "japan": 70,
+      "wallet-best-card": 71,
+      "pxpay-plus": 32,
       "korea": 65,
       "thailand": 64,
-      "singapore": 62,
-      "hong-kong": 61,
-      "malaysia": 61,
-      "philippines": 61,
-      "china": 61,
-      "vietnam": 61,
-      "macau": 61,
+      "hong-kong": 62,
+      "singapore": 63,
+      "vietnam": 62,
+      "macau": 62,
+      "china": 62,
+      "malaysia": 62,
+      "philippines": 62,
+      "indonesia": 63,
       "uk": 53,
-      "indonesia": 62,
-      "usa": 62,
-      "australia": 61,
-      "canada": 62,
-      "germany": 53,
+      "usa": 63,
+      "canada": 63,
+      "new-zealand": 62,
+      "australia": 62,
       "france": 53,
-      "spain": 52,
-      "new-zealand": 61,
       "italy": 53,
-      "switzerland": 62,
+      "switzerland": 63,
+      "germany": 53,
+      "spain": 52,
       "europe": 52,
       "overseas-online": 63,
       "hotel-booking": 70,
-      "duty-free": 61,
-      "travel-insurance": 0,
-      "travel-agency": 63,
       "airline": 66,
-      "airport-transfer": 0,
       "lounge": 0,
-      "monthly-2026-10": 0,
+      "travel-agency": 63,
       "monthly-2026-11": 0,
+      "airport-transfer": 0,
+      "monthly-2026-10": 0,
+      "travel-insurance": 0,
       "monthly-2026-12": 73,
-      "quarter-2026q4": 73,
-      "half-2026h2": 73,
+      "duty-free": 61,
       "double-11": 0,
-      "double-12": 0,
+      "half-2026h2": 73,
+      "half-2027h1": 159,
       "anniversary": 0,
-      "half-2027h1": 177,
-      "lunar-new-year": 0,
+      "double-12": 0,
+      "quarter-2026q4": 73,
       "mothers-day": 0,
+      "lunar-new-year": 0,
       "black-friday": 0,
       "618": 0
     },
@@ -2247,7 +2247,7 @@
         "name": "國泰世華 CUBE 卡",
         "issuer": "bank-cathay",
         "summary": "國泰世華 CUBE 卡",
-        "search": "cathay-cube bank-cathay 國泰世華 CUBE 卡 credit visa mastercard jcb 依卡等 points switchable tiered https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/product/credit-card/digicard/cube/V_signature.png 2026-11-09 https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube 消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。 points 小樹點（信用卡） 1 每筆請款入帳後依授權日當天的方案計算，次二日（遇假日順延）入正卡人帳戶。 3 年（以入點月份起算）。 src-cathay-japanrewards src-cathay-point-2026 0 1800 True 首年免年費，次年起 NT$1,800（附卡免年費）；申辦電子帳單、正卡年消費 12 次以上或正附卡年消費 18 萬以上，任一即免。CUBE 無限卡年費規則相同，COMBO 白金／金／普卡終身免年費。 official_only src-cathay-cube-card-browser cube-first-t1-2026q4 新戶首刷禮 任務一：小樹點 100 點＋7-11 50 元抵用券 2026-10-01 2026-12-31 1 核卡後 30 天內任刷 1 筆 NT$888（含）以上，且成功申辦電子帳單 888 30 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 價值依官網寫的「價值NT$100」「價值NT$50」相加。官網另有任務二、三與抽獎（最高等值 NT$500 不含抽獎）。 src-cathay-cube-card-model-r11 cube-first-t2-2026q4 新戶首刷禮 任務二：小樹點 150 點 2026-10-01 2026-12-31 1 核卡後 30 天內總消費金額達 NT$20,000（含）以上 20000 30 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 src-cathay-cube-card-model-r11 cube-first-t3-2026q4 新戶首刷禮 任務三：小樹點 200 點 2026-10-01 2026-12-31 1 核卡後 90 天內申辦任一筆單筆消費分期（刷卡樂分期）或當月帳單分期且分期成功 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 分期金額最低為 NT$3,000（見官網注意事項）。 src-cathay-cube-card-model-r11 level1 Level 1 持有 CUBE 正卡即是。 level2 Level 2 用 CUBE App 繳本人 CUBE 卡費，或申請以本人國泰世華帳戶自動扣繳卡費，次月升級。 level3 Level 3 成為國泰世華財富管理貴賓，次月升級。 dining_shopping 樂饗購 指定百貨、Uber Eats／foodpanda、國內餐飲、麥當勞、康是美、屈臣氏 select 集精選 7-ELEVEN／全家實體店、全聯實體店（不含大全聯）、萬家福、LOPIA、中油直營、IKEA、指定充電站與停車 fpg 台塑家 台塑體系加油站、台塑生醫／長庚生技／台塑購物網、7-ELEVEN／全家／萊爾富實體店（6/1–12/31） pxpay 全支付 用全支付綁 CUBE 卡在全聯、大全聯與全支付合作通路付款（4/22–12/31）",
+        "search": "cathay-cube bank-cathay 國泰世華 CUBE 卡 credit visa mastercard jcb 依卡等 points switchable tiered https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/product/credit-card/digicard/cube/V_signature.png 2026-11-09 https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube 消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。 points 小樹點（信用卡） 1 每筆請款入帳後依授權日當天的方案計算，次二日（遇假日順延）入正卡人帳戶。 3 年（以入點月份起算）。 src-cathay-japanrewards src-cathay-point-2026 0 1800 True 首年免年費，次年起 NT$1,800（附卡免年費）；申辦電子帳單、正卡年消費 12 次以上或正附卡年消費 18 萬以上，任一即免。CUBE 無限卡年費規則相同，COMBO 白金／金／普卡終身免年費。 official_only src-cathay-cube-card-browser cube-first-t1-2026q4 新戶首刷禮 任務一：小樹點 100 點＋7-11 50 元抵用券 2026-10-01 2026-12-31 1 核卡後 30 天內任刷 1 筆 NT$888（含）以上，且成功申辦電子帳單 888 30 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 價值依官網寫的「價值NT$100」「價值NT$50」相加。官網另有任務二、三與抽獎（最高等值 NT$500 不含抽獎）。 src-cathay-cube-card-model-r11 cube-first-t2-2026q4 新戶首刷禮 任務二：小樹點 150 點 2026-10-01 2026-12-31 1 核卡後 30 天內總消費金額達 NT$20,000（含）以上 20000 30 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 src-cathay-cube-card-model-r11 cube-first-t3-2026q4 新戶首刷禮 任務三：小樹點 200 點 2026-10-01 2026-12-31 1 核卡後 90 天內申辦任一筆單筆消費分期（刷卡樂分期）或當月帳單分期且分期成功 新戶定義為核卡日前6個月內未曾持有本行任一張有效正卡卡片（核卡日依本行系統所載）；2026/12/31（含）前申辦並核卡 CUBE 信用卡正卡。每戶限參加一種新戶活動。 分期金額最低為 NT$3,000（見官網注意事項）。 src-cathay-cube-card-model-r11 level1 Level 1 持有 CUBE 正卡即是。 level2 Level 2 用 CUBE App 繳本人 CUBE 卡費，或申請以本人國泰世華帳戶自動扣繳卡費，次月升級。 level3 Level 3 成為國泰世華財富管理貴賓，次月升級。 dining_shopping 樂饗購 指定百貨、Uber Eats／foodpanda、國內餐飲、麥當勞、康是美、屈臣氏 select 集精選 全家實體店、LOPIA、中油直營、指定充電站與停車；7-ELEVEN、全聯實體店、萬家福、IKEA 只到 2026/12/31 fpg 台塑家 台塑體系加油站、台塑生醫／長庚生技／台塑購物網、7-ELEVEN／全家／萊爾富實體店（延長到 2027/6/30） pxpay 全支付 用全支付綁 CUBE 卡在全聯、大全聯與全支付合作通路付款；2027/1/1 起全聯用 PXPay 綁卡也算（延長到 2027/6/30）",
         "url": ""
       },
       {
@@ -2295,7 +2295,7 @@
         "name": "中信 ALL ME 卡",
         "issuer": "bank-ctbc",
         "summary": "中信 ALL ME 卡",
-        "search": "ctbc-allme bank-ctbc 中信 ALL ME 卡 credit mastercard Mastercard 商務鈦金卡 cashback overseas https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_AllMe.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_AllMe.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_AllMe_MEH_8788.png 2026-10-30 points ALL ME 點 1 回饋計劃寫 1 ALL ME 點＝NT$1，可在 Hami Pay 換成 Hami Point，或在 Pi 拍錢包換成 P 幣折抵。 消費入帳後約 2–3 個工作日撥入正卡人。 給點日起加 6 個月，計至月底。 src-ctbc-allme-page 0 1800 True 首年免年費；2026/1/1–12/31 卡片綁定 Hami Pay 或 Pi 拍錢包即免年費；之後正卡 1,800、附卡 900 元（年消費滿 6 萬元或 12 次、電子帳單或自動扣繳也可免） official_x2 src-ctbc-allme-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 ctbc-allme@2026 half_year 115/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 2026-11-13 6e54a868311ae610 official_only 目前公告的回饋期間是 115/7/1–12/31，消費日要在期間內、且 116/1/15 前請款入帳。2026/1/16 起中信點（ALL ME）轉為 ALL ME 點，1 點＝1 元，效期只有 6 個月。通路加碼 1（指定商店用 Pi 拍錢包或 Hami Pay 掃碼）與通路加碼 2（中華電信集團、網家集團）合計每戶每月加碼上限 300 點，正附卡合併，以",
+        "search": "ctbc-allme bank-ctbc 中信 ALL ME 卡 credit mastercard Mastercard 商務鈦金卡 cashback overseas https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_AllMe.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_AllMe.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_AllMe_MEH_8788.png 2026-10-30 points ALL ME 點 1 回饋計劃寫 1 ALL ME 點＝NT$1，可在 Hami Pay 換成 Hami Point，或在 Pi 拍錢包換成 P 幣折抵。 消費入帳後約 2–3 個工作日撥入正卡人。 給點日起加 6 個月，計至月底。 src-ctbc-allme-page 0 1800 True 首年免年費；2026、2027 年卡片綁定 Hami Pay 或 Pi 拍錢包即免年費；之後正卡 1,800、附卡 900 元（年消費滿 6 萬元或 12 次、電子帳單或自動扣繳也可免） official_x2 src-ctbc-allme-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-allme@2026 half_year 115/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 2026-11-13 6e54a868311ae610 official_only 目前公告的回饋期間是 115/7/1–12/31，消費日要在期間內、且 116/1/15 前請款入帳。2026/1/16 起中信點（ALL ME）轉為 ALL ME 點，1 點＝1 元，效期只有 6 個月。通路加碼 1（指定商店用 Pi 拍錢包或 Hami Pay 掃碼）與通路加碼 2（中華電信集團、網家集團）合計每戶每月加碼上限 300 點，正附卡合併，以",
         "url": ""
       },
       {
@@ -2303,7 +2303,7 @@
         "name": "中信 中華電信聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 中華電信聯名卡",
-        "search": "ctbc-cht bank-ctbc 中信 中華電信聯名卡 credit visa VISA 無限卡／御璽卡 telecom online streaming https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CHT.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CHT.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CHT_VEH_8700.png 2026-10-20 points Hami Point 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-cht-page src-ctbc-cht-hami-terms 0 5000 True 首年免年費；之後御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；無限卡／世界卡等鼎極卡種：年消費滿 36 萬元免次年 official_x2 src-ctbc-cht-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 cht-first-2026h2 新戶禮：刷卡金 NT$300 2026-07-01 2026-12-31 1 自核卡日起 30 天內，累積刷卡消費滿 NT$888（含）以上 888 30 新戶定義為申辦前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡）之客戶；每位新戶限參加一種中信信用卡新戶活動。 信用卡申請書收件日 2026/7/1–2026/12/31（含）前，且 2027/1/15（含）前核卡。 每戶（正附卡合併）限領取乙次。 src-ctbc-cht-page-20261031 cht_autopay 中華電信帳單代扣繳 在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。 once ctbc-cht@2026q4 custom 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 Hami Point 點數：回饋計劃寫退貨扣點時以每 1 點等同 1 元計算，本站以 1 點＝1 元計；點數效期到撥入次年年底，使用範圍依中華電信 Hami Point。2026/1/1 起新申辦只能選 Hami Point 方案（不能改電信紅利點數）。2026-10-31 依卡片頁與回饋計劃 PDF 補上：定期代扣繳中華電信資費 2%（沒有基本 1%，屬加",
+        "search": "ctbc-cht bank-ctbc 中信 中華電信聯名卡 credit visa VISA 無限卡／御璽卡 telecom online streaming https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CHT.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CHT.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CHT_VEH_8700.png 2026-10-20 points Hami Point 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-cht-page src-ctbc-cht-hami-terms 0 5000 True 首年免年費；之後御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；無限卡／世界卡等鼎極卡種：年消費滿 36 萬元免次年 official_x2 src-ctbc-cht-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 cht-first-2026h2 新戶禮：刷卡金 NT$300 2026-07-01 2026-12-31 1 自核卡日起 30 天內，累積刷卡消費滿 NT$888（含）以上 888 30 新戶定義為申辦前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡）之客戶；每位新戶限參加一種中信信用卡新戶活動。 信用卡申請書收件日 2026/7/1–2026/12/31（含）前，且 2027/1/15（含）前核卡。 每戶（正附卡合併）限領取乙次。 src-ctbc-cht-page-20261031 cht_autopay 中華電信帳單代扣繳 在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。 once ctbc-cht@2026q4 custom 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 Hami Point 點數：回饋計劃寫退貨扣點時以每 1 點等同 1 元計算，本站以 1 點＝1 元計；點數效期到撥入次年年底，使用範圍依中華電信 Hami Point。2026/1/1 起新申辦只能選 Hami Point 方案（不能改電信紅利點數）。2026-10-31 依卡片頁與回饋計劃 PDF 補上：定期代扣繳中華電信資費 2%（沒有基本 1%，屬加",
         "url": ""
       },
       {
@@ -2311,7 +2311,7 @@
         "name": "中信 中油聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 中油聯名卡",
-        "search": "ctbc-cpc bank-ctbc 中信 中油聯名卡 credit visa VISA 御璽卡（2026/1/1 起只發行御璽卡） fuel https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CPC.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CPC.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CPC_VEH_8515.png 2026-10-30 points 中信紅利點數 0.08 卡片頁原文「每100點可折抵NT8元加油金」，本站以 1 點＝0.08 元計。 依中信刷卡得利計劃。 依中信刷卡得利計劃。 src-ctbc-cpc-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；年消費滿 6 萬元或 12 次，或申請電子／行動帳單、中信帳戶自動扣繳卡款、綁定中油Pay，任一項即免次年年費 official_x2 src-ctbc-cpc-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 ctbc-cpc@2026 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 中油站刷卡同時累積中油會員點數（汽油 1 元 1 點、柴油 2 元 1 點，每 5,000 點折 25 元，約 0.5%；自助加油機不累積），本站未計入。中油站以外的消費依刷卡得利計劃每 NT$30 1 點（刷卡得利計劃另寫當月新增消費要滿 NT$3,000，本卡是否受限卡片頁沒寫）。紅利 3 倍只限由中信收單的中油直營與加盟站。2026-10-31 重看卡",
+        "search": "ctbc-cpc bank-ctbc 中信 中油聯名卡 credit visa VISA 御璽卡（2026/1/1 起只發行御璽卡） fuel https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CPC.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CPC.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CPC_VEH_8515.png 2026-10-30 points 中信紅利點數 0.08 卡片頁原文「每100點可折抵NT8元加油金」，本站以 1 點＝0.08 元計。 依中信刷卡得利計劃。 依中信刷卡得利計劃。 src-ctbc-cpc-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；年消費滿 6 萬元或 12 次，或申請電子／行動帳單、中信帳戶自動扣繳卡款、綁定中油Pay，任一項即免次年年費 official_x2 src-ctbc-cpc-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-cpc@2026 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 中油站刷卡同時累積中油會員點數（汽油 1 元 1 點、柴油 2 元 1 點，每 5,000 點折 25 元，約 0.5%；自助加油機不累積），本站未計入。中油站以外的消費依刷卡得利計劃每 NT$30 1 點（刷卡得利計劃另寫當月新增消費要滿 NT$3,000，本卡是否受限卡片頁沒寫）。紅利 3 倍只限由中信收單的中油直營與加盟站。2026-10-31 重看卡",
         "url": ""
       },
       {
@@ -2319,7 +2319,7 @@
         "name": "中信 foodpanda 聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 foodpanda 聯名卡",
-        "search": "ctbc-foodpanda bank-ctbc 中信 foodpanda 聯名卡 credit visa VISA 御璽卡 delivery overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_FP.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_FP.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_FP_VEH_8827.png 2026-10-20 points 胖達幣 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-foodpanda-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半） official_x2 src-ctbc-foodpanda-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 bind-pandapay 綁定 pandapay 錢包 foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。 once ctbc-foodpanda@2026q4 annual 2026 全年（foodpanda 加碼 10/1–12/31） 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 胖達幣 1 元＝NT$1，可折抵 foodpanda 平台消費、沒有門檻，效期 2 年；只能在 foodpanda 用。卡片要綁定 pandapay 才會給點。第二份官方文件＝中信 foodpanda 聯名卡官方活動網站（國內外 1%、國外實體 2% 與卡片頁一致）與不回饋交易項目 PDF。2026-10-31 重看卡片頁：國內外 1%、國外實體 2%、fo",
+        "search": "ctbc-foodpanda bank-ctbc 中信 foodpanda 聯名卡 credit visa VISA 御璽卡 delivery overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_FP.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_FP.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_FP_VEH_8827.png 2026-10-20 points 胖達幣 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-foodpanda-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半） official_x2 src-ctbc-foodpanda-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 bind-pandapay 綁定 pandapay 錢包 foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。 once ctbc-foodpanda@2026q4 annual 2026 全年（foodpanda 加碼 10/1–12/31） 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 胖達幣 1 元＝NT$1，可折抵 foodpanda 平台消費、沒有門檻，效期 2 年；只能在 foodpanda 用。卡片要綁定 pandapay 才會給點。第二份官方文件＝中信 foodpanda 聯名卡官方活動網站（國內外 1%、國外實體 2% 與卡片頁一致）與不回饋交易項目 PDF。2026-10-31 重看卡片頁：國內外 1%、國外實體 2%、fo",
         "url": ""
       },
       {
@@ -2327,7 +2327,7 @@
         "name": "中信 Global Mall聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 Global Mall聯名卡",
-        "search": "ctbc-globalmall bank-ctbc 中信 Global Mall聯名卡 credit visa 無限卡／御璽卡／白金卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_Globalmall.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_Globalmall.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Globalmall_VTH_8118.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 points 中信紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-globalmall-page 0 5000 True 首年免年費；之後白金卡正卡 1,500 元、御璽卡 1,800 元、無限卡（屬鼎極卡）5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；白金卡年消費滿 1.2 萬元 official_x2 src-ctbc-globalmall-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 inf 無限卡 依中信規定。 sig 御璽卡 固定年收入 NT$20 萬以上。 plat 白金卡 依中信規定。 ctbc-globalmall@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。卡片頁沒有寫紅利 1 點值多少元，本站只顯示點數、不排名。館內消費同時累積 iMall 點數（Global Mall 提供，未建）。每週二館內指定專櫃紅利多 1 倍（活動網站），未建。第二份官方文件＝中信 Global Mall 聯名卡官方活動",
+        "search": "ctbc-globalmall bank-ctbc 中信 Global Mall聯名卡 credit visa 無限卡／御璽卡／白金卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_Globalmall.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_Globalmall.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Globalmall_VTH_8118.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 points 中信紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-globalmall-page 0 5000 True 首年免年費；之後白金卡正卡 1,500 元、御璽卡 1,800 元、無限卡（屬鼎極卡）5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；白金卡年消費滿 1.2 萬元 official_x2 src-ctbc-globalmall-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 inf 無限卡 依中信規定。 sig 御璽卡 固定年收入 NT$20 萬以上。 plat 白金卡 依中信規定。 ctbc-globalmall@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。卡片頁沒有寫紅利 1 點值多少元，本站只顯示點數、不排名。館內消費同時累積 iMall 點數（Global Mall 提供，未建）。每週二館內指定專櫃紅利多 1 倍（活動網站），未建。第二份官方文件＝中信 Global Mall 聯名卡官方活動",
         "url": ""
       },
       {
@@ -2335,7 +2335,7 @@
         "name": "中信 寰遊美國運通卡",
         "issuer": "bank-ctbc",
         "summary": "中信 寰遊美國運通卡",
-        "search": "ctbc-hae bank-ctbc 中信 寰遊美國運通卡 credit amex 美國運通卡 cashback https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_HAE.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_HAE.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_HAE_AGH_8116.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hae-page 0 600 True 首年免年費；之後適用金卡標準，正附卡每卡 600 元；年消費滿 1.2 萬元或 6 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費 official_x2 src-ctbc-hae-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 ctbc-hae@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 0a0cd8292771b1f0 official_only 回饋金次月自動折抵帳單（現金回饋計劃）。本卡不累積紅利點數。第二份官方文件＝中信「現金回饋計劃」PDF（寰遊美國運通卡列在適用產品、回饋金自動折抵次期帳單）與「不回饋交易項目」PDF。2026-10-31 重看卡片頁：保險 1.68%、量販超市與餐廳 1%（限國內）、其他與國外 0.6%，回饋無上限，期間 115/1/1–12/31，與本站一致；中信不回饋項",
+        "search": "ctbc-hae bank-ctbc 中信 寰遊美國運通卡 credit amex 美國運通卡 cashback https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_HAE.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_HAE.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/B_HAE_AGH_8116.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hae-page 0 600 True 首年免年費；之後適用金卡標準，正附卡每卡 600 元；年消費滿 1.2 萬元或 6 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費 official_x2 src-ctbc-hae-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-hae@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 0a0cd8292771b1f0 official_only 回饋金次月自動折抵帳單（現金回饋計劃）。本卡不累積紅利點數。第二份官方文件＝中信「現金回饋計劃」PDF（寰遊美國運通卡列在適用產品、回饋金自動折抵次期帳單）與「不回饋交易項目」PDF。2026-10-31 重看卡片頁：保險 1.68%、量販超市與餐廳 1%（限國內）、其他與國外 0.6%，回饋無上限，期間 115/1/1–12/31，與本站一致；中信不回饋項",
         "url": ""
       },
       {
@@ -2343,7 +2343,7 @@
         "name": "中信 漢神聯名卡（台中漢神洲際）",
         "issuer": "bank-ctbc",
         "summary": "中信 漢神聯名卡（台中漢神洲際）",
-        "search": "ctbc-hanshin-taichung bank-ctbc 中信 漢神聯名卡（台中漢神洲際） credit jcb JCB 極緻卡／晶緻卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HanShin.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HanShin.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_HanShin_JTH_8104.png 2026-10-20 points 中信點 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hanshin-taichung-page src-ctbc-point-terms-2026 0 5000 True 首年免年費；之後極緻卡正附卡各 5,000 元，晶緻卡正卡 1,800、附卡 900 元。依中信 115 年度免年費辦法：晶緻卡年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；極緻卡（屬鼎極卡）年消費滿 36 萬元免次年年費 official_only src-ctbc-hanshin-taichung-page src-ctbc-feewaiver-2026 hanshin-tc-first-2026 新戶首刷好禮：行李箱或 NT$500 刷卡金（二選一） 2026-04-10 2026-12-31 1 核卡 30 天內任刷一筆（無金額門檻） 30 新戶定義：本次申辦日前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡），且限首次申辦漢神 JCB 聯名卡正卡、未曾持有該產品任一卡別。信用卡申請書收件日 2026/4/10–2026/12/31 且 2027/1/15 前核卡。 未選定贈品者視同贈送刷卡金 500 元。另有「新卡禮」NT$100 刷卡金（首次申辦該卡但不符新戶資格者），新戶禮與新卡禮不可同時享有。 src-ctbc-hanshin-page-b top 極緻卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 jing 晶緻卡 固定年收入 NT$20 萬以上。 ctbc-hanshin-taichung@2026q4 custom 2026/4/10–12/31 2026-04-10 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。中信點 1 點＝1 元（卡片頁與中信點回饋計劃）。漢神洲際購物廣場／漢神百貨館內基本回饋 1%（取代館外 0.5%）＋漢神洲際加碼 2%（極緻卡每月上限 7,500 點、晶緻卡 2,500 點）；2026-10-22 起漢神百貨館內 1% 建成",
+        "search": "ctbc-hanshin-taichung bank-ctbc 中信 漢神聯名卡（台中漢神洲際） credit jcb JCB 極緻卡／晶緻卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HanShin.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HanShin.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_HanShin_JTH_8104.png 2026-10-20 points 中信點 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hanshin-taichung-page src-ctbc-point-terms-2026 0 5000 True 首年免年費；之後極緻卡正附卡各 5,000 元，晶緻卡正卡 1,800、附卡 900 元。依中信 115、116 年度免年費辦法：晶緻卡年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；極緻卡（屬鼎極卡）年消費滿 36 萬元免次年年費 official_only src-ctbc-hanshin-taichung-page src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 hanshin-tc-first-2026 新戶首刷好禮：行李箱或 NT$500 刷卡金（二選一） 2026-04-10 2026-12-31 1 核卡 30 天內任刷一筆（無金額門檻） 30 新戶定義：本次申辦日前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡），且限首次申辦漢神 JCB 聯名卡正卡、未曾持有該產品任一卡別。信用卡申請書收件日 2026/4/10–2026/12/31 且 2027/1/15 前核卡。 未選定贈品者視同贈送刷卡金 500 元。另有「新卡禮」NT$100 刷卡金（首次申辦該卡但不符新戶資格者），新戶禮與新卡禮不可同時享有。 src-ctbc-hanshin-page-b top 極緻卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 jing 晶緻卡 固定年收入 NT$20 萬以上。 ctbc-hanshin-taichung@2026q4 custom 2026/4/10–12/31 2026-04-10 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。中信點 1 點＝1 元（卡片頁與中信點回饋計劃）。漢神洲際購物廣場／漢神百貨館內基本回饋 1%（取代館外 0.5%）＋漢神洲際加碼 2%（極緻卡每月上限 7,500 點、晶緻卡 2,500 點）；2026-10-22 起漢神百貨館內 1% 建成",
         "url": ""
       },
       {
@@ -2351,7 +2351,7 @@
         "name": "中信 和泰聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 和泰聯名卡",
-        "search": "ctbc-hotai bank-ctbc 中信 和泰聯名卡 credit visa VISA 御璽卡 car cashback https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HOTAI.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HOTAI.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Hotai_VEH_8687.png 2026-10-20 points 和泰Points 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hotai-page src-ctbc-hotai-terms 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；綁定和泰Pay、電子或行動帳單、中信帳戶自動扣繳、年消費滿 6 萬元或 12 次，任一項即免次年年費 official_x2 src-ctbc-hotai-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 hotai-first-2026h2 新戶禮 2 選 1：Lexus 耐熱玻璃水瓶或 300 點和泰 Points 2026-07-01 2026-12-31 1 核卡 30 天內累積刷卡消費滿 NT$888（含）以上 888 30 新戶定義：申辦前12個月內未曾持有中國信託信用卡正卡之客戶；信用卡申請書收件日 2026/7/1–2026/12/31（含）且 2027/1/15（含）前核卡。 Lexus 耐熱玻璃水瓶限量 3,000 個，兌換完畢將改回饋 300 點和泰 Points。 官網寫「1點和泰Points = 1元新台幣」（2026/12/31 前有效），故 300 點記為 300 元。贈品選定後不提供變更，未選定者由本行隨機贈送。 src-ctbc-hotai-site bind-hotaipay 和泰聯名卡綁定和泰Pay 消費當日與請款當日都要是綁定狀態才累點。 once ctbc-hotai@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。和泰Points 1 點＝1 元，可在和泰集團旗下（TOYOTA、Lexus 服務廠、HOTAI購等）折抵，不能折抵中信帳款；此價值寫到 2026/12/31。指定通路加碼（加油、量販、旅遊、國外 2%；yoxi、iRent、HOTAI購等最高 ctbc-hotai@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-11-23 2026-11-23 official_only 2026-11-23 官網卡片頁公告「自2027年1月1日起，將調整產品優惠內容」，註5 寫明 2027/1/1~2027/6/30 於 yoxi、iRent、HOTAI購商城、充電漫遊、洗車地圖及去趣eSIM 消費，享基本回饋 1%、中信加碼回饋 2% 及「限時」加碼回饋 7%，共計最高 10%（每卡每月加碼上限 800 點，限時 7% 需登錄）。本版只建",
+        "search": "ctbc-hotai bank-ctbc 中信 和泰聯名卡 credit visa VISA 御璽卡 car cashback https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HOTAI.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_HOTAI.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_Hotai_VEH_8687.png 2026-10-20 points 和泰Points 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-hotai-page src-ctbc-hotai-terms 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；綁定和泰Pay、電子或行動帳單、中信帳戶自動扣繳、年消費滿 6 萬元或 12 次，任一項即免次年年費 official_x2 src-ctbc-hotai-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 hotai-first-2026h2 新戶禮 2 選 1：Lexus 耐熱玻璃水瓶或 300 點和泰 Points 2026-07-01 2026-12-31 1 核卡 30 天內累積刷卡消費滿 NT$888（含）以上 888 30 新戶定義：申辦前12個月內未曾持有中國信託信用卡正卡之客戶；信用卡申請書收件日 2026/7/1–2026/12/31（含）且 2027/1/15（含）前核卡。 Lexus 耐熱玻璃水瓶限量 3,000 個，兌換完畢將改回饋 300 點和泰 Points。 官網寫「1點和泰Points = 1元新台幣」（2026/12/31 前有效），故 300 點記為 300 元。贈品選定後不提供變更，未選定者由本行隨機贈送。 src-ctbc-hotai-site bind-hotaipay 和泰聯名卡綁定和泰Pay 消費當日與請款當日都要是綁定狀態才累點。 once ctbc-hotai@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。和泰Points 1 點＝1 元，可在和泰集團旗下（TOYOTA、Lexus 服務廠、HOTAI購等）折抵，不能折抵中信帳款；此價值寫到 2026/12/31。指定通路加碼（加油、量販、旅遊、國外 2%；yoxi、iRent、HOTAI購等最高 ctbc-hotai@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-11-23 2026-11-23 official_only 2026-11-23 官網卡片頁公告「自2027年1月1日起，將調整產品優惠內容」，註5 寫明 2027/1/1~2027/6/30 於 yoxi、iRent、HOTAI購商城、充電漫遊、洗車地圖及去趣eSIM 消費，享基本回饋 1%、中信加碼回饋 2% 及「限時」加碼回饋 7%，共計最高 10%（每卡每月加碼上限 800 點，限時 7% 需登錄）。本版只建",
         "url": ""
       },
       {
@@ -2359,7 +2359,7 @@
         "name": "中信 Mitsui Shopping Park LaLaport 聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 Mitsui Shopping Park LaLaport 聯名卡",
-        "search": "ctbc-lalaport bank-ctbc 中信 Mitsui Shopping Park LaLaport 聯名卡 credit visa mastercard jcb VISA 御璽卡／Mastercard 商務鈦金卡／JCB 晶緻卡 department https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LaLaport.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LaLaport.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LALAPORT_VEH_8133.png 2026-10-30 官方有 VISA／Mastercard／JCB 多種卡面，這裡顯示 VISA 御璽卡 points 中信點 1 卡片頁原文「回饋中信點(1點=NT1元)」。 消費入帳後 2–3 個工作日撥入。 發放日起加 24 個月，計至月底。 src-ctbc-lalaport-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費 official_x2 src-ctbc-lalaport-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 ctbc-lalaport@2026 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。館內＝開立「三中東區啦啦寶都」或「台灣三井不動產南港分公司」發票的店。館內超市（限 LaLaport 內的 LOPIA）2%、館內餐飲 4%、生日當月館內 6%，加碼每月每戶合計上限 500 點；本站沒有「館內餐飲」這種商店，只建館內 0.8%",
+        "search": "ctbc-lalaport bank-ctbc 中信 Mitsui Shopping Park LaLaport 聯名卡 credit visa mastercard jcb VISA 御璽卡／Mastercard 商務鈦金卡／JCB 晶緻卡 department https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LaLaport.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LaLaport.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LALAPORT_VEH_8133.png 2026-10-30 官方有 VISA／Mastercard／JCB 多種卡面，這裡顯示 VISA 御璽卡 points 中信點 1 卡片頁原文「回饋中信點(1點=NT1元)」。 消費入帳後 2–3 個工作日撥入。 發放日起加 24 個月，計至月底。 src-ctbc-lalaport-page 0 1800 True 首年免年費；之後正卡 1,800、附卡 900 元；年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費 official_x2 src-ctbc-lalaport-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-lalaport@2026 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。館內＝開立「三中東區啦啦寶都」或「台灣三井不動產南港分公司」發票的店。館內超市（限 LaLaport 內的 LOPIA）2%、館內餐飲 4%、生日當月館內 6%，加碼每月每戶合計上限 500 點；本站沒有「館內餐飲」這種商店，只建館內 0.8%",
         "url": ""
       },
       {
@@ -2367,7 +2367,7 @@
         "name": "中信 LEXUS聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 LEXUS聯名卡",
-        "search": "ctbc-lexus bank-ctbc 中信 LEXUS聯名卡 credit mastercard Mastercard 商務世界卡 car overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LEXUS.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LEXUS.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LEXUS_MTH_8537.png 2026-10-20 LEXUS 車主或車主的配偶、子女、父母、兄弟姊妹；固定年收入 NT$120 萬以上或近 2 個月平均資產 150 萬元以上 points 中信紅利點數 0.08 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-lexus-page 0 10000 True 首年免年費，次年 10,000 元（附卡免年費）；當年刷卡累計滿 50 萬元，或滿 36 萬元且含 2 筆 LEXUS 經銷商據點消費，免次年年費（含繳稅，正附卡合併） official_only src-ctbc-lexus-page ctbc-lexus@2026q4 custom 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。紅利點數價值：本站依卡片頁整理：1,000 點折抵 LEXUS 消費（購車、維修保養）80 元、可折 100%，本站以 1 點＝0.08 元計。紅利依「刷卡得利計劃」每筆 NT$30 1 點（倍數含原本 1 倍）；刷卡得利計劃另寫當月新增消費要",
+        "search": "ctbc-lexus bank-ctbc 中信 LEXUS聯名卡 credit mastercard Mastercard 商務世界卡 car overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LEXUS.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LEXUS.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LEXUS_MTH_8537.png 2026-10-20 LEXUS 車主或車主的配偶、子女、父母、兄弟姊妹；固定年收入 NT$120 萬以上或近 2 個月平均資產 150 萬元以上 points 中信紅利點數 0.08 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-lexus-page 0 10000 True 首年免年費，次年 10,000 元（附卡免年費）；當年刷卡累計滿 50 萬元，或滿 36 萬元且含 2 筆 LEXUS 經銷商據點消費，免次年年費（含繳稅，正附卡合併） official_only src-ctbc-lexus-page src-ctbc-feewaiver-2027 ctbc-lexus@2026q4 custom 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。紅利點數價值：本站依卡片頁整理：1,000 點折抵 LEXUS 消費（購車、維修保養）80 元、可折 100%，本站以 1 點＝0.08 元計。紅利依「刷卡得利計劃」每筆 NT$30 1 點（倍數含原本 1 倍）；刷卡得利計劃另寫當月新增消費要",
         "url": ""
       },
       {
@@ -2375,7 +2375,7 @@
         "name": "中信 LINE Pay 信用卡",
         "issuer": "bank-ctbc",
         "summary": "中信 LINE Pay 信用卡",
-        "search": "ctbc-linepay bank-ctbc 中信 LINE Pay 信用卡 credit visa jcb 御璽／商務御璽／無限（邀請制） line_points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LINEPay_VEBH_8720.png 2026-10-20 partner_points LINE POINTS 1 中信官方攻略頁寫 1 點可折抵 NT$1。 回饋到綁定的 LINE Pay 帳號。 依 LINE POINTS 規定。 src-ctbc-linepay-guide 0 5000 True 首年免年費；2026/1/1–12/31 卡片成功綁定 LINE Pay 就免年費。沒綁定時御璽／商務御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元（依年消費減免）。 official_x2 src-ctbc-linepay src-ctbc-fees-2026 src-ctbc-feewaiver-2026 ctbc-linepay@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 b96f1c08e91cc163 official_only JCB 極緻卡 2026/1/1 起、晶緻卡 2026/6/1 起停止受理申辦。國外實體 2.8% 限信用卡，簽帳金融卡不適用。2026-10-31 重看官方回饋計劃頁：國內外一般消費 1%、國外實體 2.8%（1%＋1.8%，面對面交易，網路、條碼、第三方支付不算），期間 2026/7/1–12/31，與本站一致；LINE POINTS 扣回時以 1 點＝",
+        "search": "ctbc-linepay bank-ctbc 中信 LINE Pay 信用卡 credit visa jcb 御璽／商務御璽／無限（邀請制） line_points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LINEPay_VEBH_8720.png 2026-10-20 partner_points LINE POINTS 1 中信官方攻略頁寫 1 點可折抵 NT$1。 回饋到綁定的 LINE Pay 帳號。 依 LINE POINTS 規定。 src-ctbc-linepay-guide 0 5000 True 首年免年費；2026/1/1–2027/12/31 卡片成功綁定 LINE Pay 就免年費。沒綁定時御璽／商務御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元（依年消費減免）。 official_x2 src-ctbc-linepay src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-linepay@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 b96f1c08e91cc163 official_only JCB 極緻卡 2026/1/1 起、晶緻卡 2026/6/1 起停止受理申辦。國外實體 2.8% 限信用卡，簽帳金融卡不適用。2026-10-31 重看官方回饋計劃頁：國內外一般消費 1%、國外實體 2.8%（1%＋1.8%，面對面交易，網路、條碼、第三方支付不算），期間 2026/7/1–12/31，與本站一致；LINE POINTS 扣回時以 1 點＝",
         "url": ""
       },
       {
@@ -2383,7 +2383,7 @@
         "name": "中信 秀泰聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 秀泰聯名卡",
-        "search": "ctbc-showtime bank-ctbc 中信 秀泰聯名卡 credit jcb JCB 晶緻卡（白金卡已停發） movie department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_SHOWTIME.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_SHOWTIME.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_SHOWTIME_JEH_8117.png 2026-10-20 points 中信紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-showtime-page 0 1800 True 首年免年費；之後晶緻卡正卡 1,800 元（目前只發行 JCB 晶緻卡；白金卡已停發，舊卡 1,500 元）。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半） official_x2 src-ctbc-showtime-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 jing 晶緻卡 固定年收入 NT$20 萬以上。 plat 白金卡 依中信規定。 ctbc-showtime@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。卡片頁只寫紅利在秀泰影城購票可 100 點折 10 元，沒有一般的點數價值，本站只顯示點數、不排名。秀泰影城平日 6 折購票、週五卡友日滿額送抵用券等折扣未建。第二份官方文件＝刷卡得利計劃 PDF（每 NT$30 1 點、當月滿 3,000 元",
+        "search": "ctbc-showtime bank-ctbc 中信 秀泰聯名卡 credit jcb JCB 晶緻卡（白金卡已停發） movie department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_SHOWTIME.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_SHOWTIME.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_SHOWTIME_JEH_8117.png 2026-10-20 points 中信紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-showtime-page 0 1800 True 首年免年費；之後晶緻卡正卡 1,800 元（目前只發行 JCB 晶緻卡；白金卡已停發，舊卡 1,500 元）。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半） official_x2 src-ctbc-showtime-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 jing 晶緻卡 固定年收入 NT$20 萬以上。 plat 白金卡 依中信規定。 ctbc-showtime@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。卡片頁只寫紅利在秀泰影城購票可 100 點折 10 元，沒有一般的點數價值，本站只顯示點數、不排名。秀泰影城平日 6 折購票、週五卡友日滿額送抵用券等折扣未建。第二份官方文件＝刷卡得利計劃 PDF（每 NT$30 1 點、當月滿 3,000 元",
         "url": ""
       },
       {
@@ -2391,7 +2391,7 @@
         "name": "中信 遠東SOGO聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 遠東SOGO聯名卡",
-        "search": "ctbc-sogo bank-ctbc 中信 遠東SOGO聯名卡 credit visa VISA 鼎尊無限卡（邀約制）／無限卡／御璽卡 department overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CS.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CS.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CS_VTH_8156.png 2026-10-20 points SOGO金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-sogo-page src-ctbc-point-terms-2026 0 28000 True 首年免年費；之後御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元、鼎尊無限卡 28,000 元。鼎尊無限卡持卡期間符合中信臻、傳富家資格且為 SOGO 邀約會員免年費；無限卡為 SOGO 邀約會員免年費。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到 official_x2 src-ctbc-sogo-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 sogo-first-2026h2 新戶禮 2 選 1：SOGO 即享券 500 元或 20 吋行李箱 2026-07-01 2026-12-31 1 核卡後 30 天內任刷一筆（無金額門檻） 30 新戶定義：本次申辦日前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡），且限首次申辦遠東SOGO聯名卡正卡、未曾持有該產品任一卡別者。2026/7/1–2026/12/31（含）前申辦、2027/1/15（含）前核卡。 需登錄。另有「新卡禮」SOGO 金 100 元（首次申辦該卡但不符新戶資格者），新戶禮與新卡禮不可同時享有。 src-ctbc-sogo-mkt-20261030 zunzun 鼎尊無限卡（邀約制） 中信邀請才能申辦。 inf 無限卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 sig 御璽卡 固定年收入 NT$20 萬以上。 ctbc-sogo@2026q4 custom 2026/10/1–12/31 2026-10-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。SOGO金 1 點＝1 元：本站依卡片頁整理：2026/1/16 起中信點更名為 SOGO金（中信點回饋計劃寫 1 點等值 1 元），違規扣回時也以 SOGO金 1 元＝NT$1 計；可用範圍依 SOGO 聯名卡回饋計劃。宜睿 SOGO 即享券",
+        "search": "ctbc-sogo bank-ctbc 中信 遠東SOGO聯名卡 credit visa VISA 鼎尊無限卡（邀約制）／無限卡／御璽卡 department overseas https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CS.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_CS.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_CS_VTH_8156.png 2026-10-20 points SOGO金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-sogo-page src-ctbc-point-terms-2026 0 28000 True 首年免年費；之後御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元、鼎尊無限卡 28,000 元。鼎尊無限卡持卡期間符合中信臻、傳富家資格且為 SOGO 邀約會員免年費；無限卡為 SOGO 邀約會員免年費。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到 official_x2 src-ctbc-sogo-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 sogo-first-2026h2 新戶禮 2 選 1：SOGO 即享券 500 元或 20 吋行李箱 2026-07-01 2026-12-31 1 核卡後 30 天內任刷一筆（無金額門檻） 30 新戶定義：本次申辦日前1年內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡），且限首次申辦遠東SOGO聯名卡正卡、未曾持有該產品任一卡別者。2026/7/1–2026/12/31（含）前申辦、2027/1/15（含）前核卡。 需登錄。另有「新卡禮」SOGO 金 100 元（首次申辦該卡但不符新戶資格者），新戶禮與新卡禮不可同時享有。 src-ctbc-sogo-mkt-20261030 zunzun 鼎尊無限卡（邀約制） 中信邀請才能申辦。 inf 無限卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 sig 御璽卡 固定年收入 NT$20 萬以上。 ctbc-sogo@2026q4 custom 2026/10/1–12/31 2026-10-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。SOGO金 1 點＝1 元：本站依卡片頁整理：2026/1/16 起中信點更名為 SOGO金（中信點回饋計劃寫 1 點等值 1 元），違規扣回時也以 SOGO金 1 元＝NT$1 計；可用範圍依 SOGO 聯名卡回饋計劃。宜睿 SOGO 即享券 ctbc-sogo@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 2027/1/1 起店內回饋由最高 3% 降為最高 2.5%（基本 0.5%＋加碼 2%），加碼的每月回饋上限也調低：鼎尊無限卡 20,000 元、無限卡 6,000 元、御璽卡 2,000 元。SOGO金 1 點＝1 元與 2027 全年適用期間依中信 116 年度遠東SOGO聯名卡回饋計劃。國外消費與國外實體商店加碼，2027 年的數字還沒公告，本站先不",
         "url": ""
       },
       {
@@ -2399,7 +2399,7 @@
         "name": "中信 TAIPEI 101 聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 TAIPEI 101 聯名卡",
-        "search": "ctbc-taipei101 bank-ctbc 中信 TAIPEI 101 聯名卡 credit visa VISA 尊榮鼎極（邀約制）／新鼎極／新御璽卡 cashback overseas department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TAIPEI101.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TAIPEI101.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_TAIPEI101_VEH_8128.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-taipei101-page 0 28000 True 尊榮鼎極卡正卡 28,000 元（持卡期間符合中信財富管理臻、傳富家會員資格或 101 尊榮俱樂部指定會員免年費）；新鼎極卡首年免年費，之後正附卡各 5,000 元；新御璽卡首年免年費，之後正卡 1,800、附卡 900 元。依中信 115 年度免年費辦法：鼎極卡年消費滿 36 萬元、御璽卡年消費滿 6 萬元或 12 次（或電子／行動帳單、中信帳戶自動扣繳） official_only src-ctbc-fees-2026 src-ctbc-feewaiver-2026 honor 尊榮鼎極卡（邀約制） 中信邀請才能申辦。 top 新鼎極卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產餘額 240 萬元以上。 sig 新御璽卡 固定年收入 NT$20 萬以上。 ctbc-taipei101@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補建共用排除（稅費與縣市路邊停車、儲值、全聯、超商、電信費代扣繳、歐洲實體商店）；歐洲實體商店只有「台北 101 尊榮鼎極卡」可例外，排除不分卡等，保守全擋。國內外回饋都沒有上限，適用期間 2026/1/1–12/31。台北 101 館內另有 2% 101 POINT（官網只在尊榮鼎極卡摘",
+        "search": "ctbc-taipei101 bank-ctbc 中信 TAIPEI 101 聯名卡 credit visa VISA 尊榮鼎極（邀約制）／新鼎極／新御璽卡 cashback overseas department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TAIPEI101.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TAIPEI101.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_TAIPEI101_VEH_8128.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-taipei101-page 0 28000 True 尊榮鼎極卡正卡 28,000 元（持卡期間符合中信財富管理臻、傳富家會員資格或 101 尊榮俱樂部指定會員免年費）；新鼎極卡首年免年費，之後正附卡各 5,000 元；新御璽卡首年免年費，之後正卡 1,800、附卡 900 元。依中信 115、116 年度免年費辦法：鼎極卡年消費滿 36 萬元、御璽卡年消費滿 6 萬元或 12 次（或電子／行動帳單、中信帳戶自 official_only src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 honor 尊榮鼎極卡（邀約制） 中信邀請才能申辦。 top 新鼎極卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產餘額 240 萬元以上。 sig 新御璽卡 固定年收入 NT$20 萬以上。 ctbc-taipei101@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補建共用排除（稅費與縣市路邊停車、儲值、全聯、超商、電信費代扣繳、歐洲實體商店）；歐洲實體商店只有「台北 101 尊榮鼎極卡」可例外，排除不分卡等，保守全擋。國內外回饋都沒有上限，適用期間 2026/1/1–12/31。台北 101 館內另有 2% 101 POINT（官網只在尊榮鼎極卡摘",
         "url": ""
       },
       {
@@ -2407,7 +2407,7 @@
         "name": "中信 南紡購物中心聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 南紡購物中心聯名卡",
-        "search": "ctbc-tsmall bank-ctbc 中信 南紡購物中心聯名卡 credit visa 鼎極無限卡／御璽卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TSDreamMall.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TSDreamMall.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_TSDreamMall_VEH_8113.png 2026-10-20 points 中信紅利點數 0.08 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-tsmall-page 0 5000 True 首年免年費；之後御璽卡正卡 1,800 元、鼎極無限卡 5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；無限卡／世界卡等鼎極卡種：年消費滿 36 萬元免次年年費； official_x2 src-ctbc-tsmall-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 top 鼎極無限卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 sig 御璽卡 固定年收入 NT$20 萬以上。 ctbc-tsmall@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。紅利點數價值：本站依卡片頁整理：中信紅利每 1,000 點在南紡館內現抵 80 元（單筆最多折 20%），本站以 1 點＝0.08 元計；也可 1,250 點換 100 元南紡提貨單。館內同時累積 Fun Card 會員點數（南紡提供，未建）。",
+        "search": "ctbc-tsmall bank-ctbc 中信 南紡購物中心聯名卡 credit visa 鼎極無限卡／御璽卡 department https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TSDreamMall.html https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_TSDreamMall.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_TSDreamMall_VEH_8113.png 2026-10-20 points 中信紅利點數 0.08 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ctbc-tsmall-page 0 5000 True 首年免年費；之後御璽卡正卡 1,800 元、鼎極無限卡 5,000 元。御璽／晶緻／商務鈦金／商務御璽等卡種：年消費滿 6 萬元或 12 次，或申請電子／行動帳單、或用中信帳戶自動扣繳卡款，任一項即免次年年費；沒達到時年消費未滿 3 萬元收正卡 1,800 元、3–6 萬元收 900 元（附卡減半）；無限卡／世界卡等鼎極卡種：年消費滿 36 萬元免次年年費； official_x2 src-ctbc-tsmall-page src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 top 鼎極無限卡 固定年收入 NT$200 萬以上，或近 3 個月平均資產 240 萬元以上。 sig 御璽卡 固定年收入 NT$20 萬以上。 ctbc-tsmall@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 對照中信 115 年度「不回饋交易項目」PDF 補齊共用排除（縣市路邊停車、電信費代扣繳等）。紅利點數價值：本站依卡片頁整理：中信紅利每 1,000 點在南紡館內現抵 80 元（單筆最多折 20%），本站以 1 點＝0.08 元計；也可 1,250 點換 100 元南紡提貨單。館內同時累積 Fun Card 會員點數（南紡提供，未建）。",
         "url": ""
       },
       {
@@ -2423,7 +2423,7 @@
         "name": "星展傳說對決聯名卡",
         "issuer": "bank-dbs",
         "summary": "星展傳說對決聯名卡",
-        "search": "dbs-aov bank-dbs 星展傳說對決聯名卡 credit mastercard 依卡等 cashback overseas gaming https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html points 現金積點 1 本頁只寫現金積點可兌換刷卡金、未寫比例；比照同行星展 eco 卡官網「1 點等於 1 元」估算。 每期帳單結帳時回饋；存戶升級加碼為每月回饋，最快次次月 1 號起陸續入帳。 基本回饋自該回饋週期的帳單結帳日起 18 個月。 src-dbs-aov 0 3000 True 正卡年費 3,000 元、附卡免年費；首年免年費，當年度正卡交易滿 12 次、或累積消費滿 3 萬元、或全年使用電子帳單，任一項即免次年年費。 official_only src-dbs-aov regular 一般 預設（沒設星展帳戶自動轉帳）。 autopay 存戶升級（自動轉帳） 以指定星展帳戶（活期存款、活儲、星禧數位帳戶等）設定信用卡自動轉帳付款。 dbs-aov@2026h2 custom 2026/7–12 2026-07-01 2026-12-31 False active 2026-10-31 2026-10-31 official_only 2026-10-31 對官網卡片頁與注意事項：基本回饋國內 0.2%、國外 1.0%（0.2%＋國外加碼倍數 4）無上限。存戶升級（指定星展帳戶設定自動轉帳）國內外一般消費 1%；生活玩家精選通路（帳單須明確顯示官網列舉的交易名稱）1%＋加碼 9%，每人每月上限 500 點；日本／韓國／泰國／新加坡／美洲／歐洲實體商店（持卡或 Apple Pay／Samsu",
+        "search": "dbs-aov bank-dbs 星展傳說對決聯名卡 credit mastercard 依卡等 cashback overseas gaming https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html points 現金積點 1 本頁只寫現金積點可兌換刷卡金、未寫比例；比照同行星展 eco 卡官網「1 點等於 1 元」估算。 每期帳單結帳時回饋；存戶升級加碼為每月回饋，最快次次月 1 號起陸續入帳。 基本回饋自該回饋週期的帳單結帳日起 18 個月。 src-dbs-aov 0 3000 True 正卡年費 3,000 元、附卡免年費；首年免年費，當年度正卡交易滿 12 次、或累積消費滿 3 萬元、或全年使用電子帳單，任一項即免次年年費。 official_only src-dbs-aov regular 一般 預設（沒設星展帳戶自動轉帳）。 autopay 存戶升級（自動轉帳） 以指定星展帳戶（活期存款、活儲、星禧數位帳戶等）設定信用卡自動轉帳付款。 dbs-aov@2026h2 custom 2026/7–2027/6 2026-07-01 2027-06-30 False active 2026-10-31 2026-10-31 official_only 2026-12-23：官網把同樣的內容延長到 2027/6/30。2026-10-31 對官網卡片頁與注意事項：基本回饋國內 0.2%、國外 1.0%（0.2%＋國外加碼倍數 4）無上限。存戶升級（指定星展帳戶設定自動轉帳）國內外一般消費 1%；生活玩家精選通路（帳單須明確顯示官網列舉的交易名稱）1%＋加碼 9%，每人每月上限 500 點；日本／韓國／泰國／",
         "url": ""
       },
       {
@@ -2511,7 +2511,7 @@
         "name": "玉山熊本熊卡",
         "issuer": "bank-esun",
         "summary": "玉山熊本熊卡",
-        "search": "esun-kumamon bank-esun 玉山熊本熊卡 credit jcb JCB 晶緻卡 cashback japan https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Copy-of-e-card/A020_eA_1144x720px.jpg 2026-10-20 國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。 cash 現金回饋 1 國內一般消費回饋於當期帳單直接折抵。 當期折抵。 src-esun-kumamon 0 3000 True 正卡 3,000 元、附卡免年費；首年免年費，次年起前一年度有使用帳單 e 化、玉山帳戶自動扣繳卡費或任刷一筆，就免年費（每年重新計算）。 official_only src-esun-kumamon kumamon-cart-2026q4 新戶首刷禮：熊本熊折疊推車及保冷袋 2026-10-01 2026-12-31 1 核卡後 30 天內新增國內一般消費滿 3,999 元 3999 30 首次申辦玉山熊本熊卡正卡的新戶（核卡日前 6 個月內沒有任何玉山流通正卡），且沒持有過熊本熊卡；2026/12/31 前申辦並核卡。 依完成資格先後，送完會在官網公告，可能改送等值商品。 src-esun-kumamon esun_autopay 帳單 e 化 + 玉山帳戶自動扣繳 同時申請電子帳單並用玉山帳戶自動扣繳卡費。 once esun-kumamon@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 指定日本商店加碼 6%（每歸戶每期上限 500 元，需登錄、活動期間登錄 1 次、2026 年需重新登錄）已依官網指定商店清單建為日本商店；帳單名稱須含該店名，設在百貨公司、飯店、車站、美食街等而帳單名稱無法辨識的不算，本站無法判斷。用玉山 Wallet 付 PayPay 3.5%（每季上限 100 元、免 1.5% 服務費）沒有對應的支付頁，未計入試算。日",
+        "search": "esun-kumamon bank-esun 玉山熊本熊卡 credit jcb JCB 晶緻卡 cashback japan https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Copy-of-e-card/A020_eA_1144x720px.jpg 2026-10-20 國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。 cash 現金回饋 1 國內一般消費回饋於當期帳單直接折抵。 當期折抵。 src-esun-kumamon 0 3000 True 正卡 3,000 元、附卡免年費；首年免年費，次年起前一年度有使用帳單 e 化、玉山帳戶自動扣繳卡費或任刷一筆，就免年費（每年重新計算）。 official_only src-esun-kumamon kumamon-cart-2026q4 新戶首刷禮：熊本熊折疊推車及保冷袋 2026-10-01 2026-12-31 1 核卡後 30 天內新增國內一般消費滿 3,999 元 3999 30 首次申辦玉山熊本熊卡正卡的新戶（核卡日前 6 個月內沒有任何玉山流通正卡），且沒持有過熊本熊卡；2026/12/31 前申辦並核卡。 依完成資格先後，送完會在官網公告，可能改送等值商品。 src-esun-kumamon esun_autopay 帳單 e 化 + 玉山帳戶自動扣繳 同時申請電子帳單並用玉山帳戶自動扣繳卡費。 once esun-kumamon@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 指定日本商店加碼 6%（每歸戶每期上限 500 元，需登錄、活動期間登錄 1 次、2026 年需重新登錄）已依官網指定商店清單建為日本商店；帳單名稱須含該店名，設在百貨公司、飯店、車站、美食街等而帳單名稱無法辨識的不算，本站無法判斷。用玉山 Wallet 付 PayPay 3.5%（每季上限 100 元、免 1.5% 服務費）沒有對應的支付頁，未計入試算。日 esun-kumamon@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 515467806d693c81 official_only 2026-12-23 官網卡片頁公告 2027 年方案：日本一般消費 2.5%、台灣一般消費 0.5% 到 6/30；指定商店加碼 6% 只公告到 3/31，上限由每期 500 元降為 400 元，日本、韓國、台灣指定商店合併計算。4/1 起的指定商店加碼還沒公告。3/31 前另有韓國實體消費累積滿 6,666 元、登錄享 2.5%。官網新增的指定商店（PA",
         "url": ""
       },
       {
@@ -2607,7 +2607,7 @@
         "name": "玉山 Unicard",
         "issuer": "bank-esun",
         "summary": "玉山 Unicard",
-        "search": "esun-unicard bank-esun 玉山 Unicard credit visa Visa 御璽卡 cashback plan_switch https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Unicard/460x288_vw__ll.jpg 2026-10-20 百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。 points 玉山 e point 1 e point 1 點折抵 1 元，出處是玉山官網卡片頁的回饋說明。 一般消費逐筆計算；百大指定消費加碼於次月 17 日起回饋。 未在官網卡片頁查到 e point 效期，請以玉山公告為準。 src-esun-unicard 0 3000 True 御璽卡正卡 3,000 元、附卡免年費；首年免年費，之後每年有消費就免，使用玉山帳戶自動扣繳卡費或帳單 e 化的期間也免。 official_only src-esun-unicard simple 簡單選 核卡後預設方案；百大指定消費加 2%，每月加碼上限 1,000 點。 any8 任意選 在百大指定消費中自選 8 家，加 2.5%，每月加碼上限 1,000 點。 up UP選 百大指定消費加 3.5%，每月加碼上限 5,000 點；要達成任務或用 149 點訂閱。 ebill 帳單 e 化 申辦 Email 電子帳單或簡訊帳單，一般消費才有 0.3%；沒申辦帳單 e 化，一般消費沒有回饋。 once esun_autopay 帳單 e 化 + 玉山帳戶自動扣繳 同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。 once up_task UP選 訂閱條件 上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 149 點 e point 訂閱。 recurring esun-unicard@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 96b9d090895363cc official_only 本站只收錄百大指定消費中有對應商店頁的通路；完整名單以玉山官網為準。方案每月最多切換 30 次。UNIQLO 限街邊獨立店。2026-10-31 對過官網：一般消費 0.3% 要先申辦帳單 e 化；英國與歐盟國家實體店、全聯（含刷實體卡）依玉山公告不算一般消費；任意選可以把國外實體國別選進 8 家。法國、德國、義大利、英國同時列在百大國外實體名單，與「一般消",
+        "search": "esun-unicard bank-esun 玉山 Unicard credit visa Visa 御璽卡 cashback plan_switch https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Unicard/460x288_vw__ll.jpg 2026-10-20 百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。 points 玉山 e point 1 e point 1 點折抵 1 元，出處是玉山官網卡片頁的回饋說明。 一般消費逐筆計算；百大指定消費加碼於次月 17 日起回饋。 未在官網卡片頁查到 e point 效期，請以玉山公告為準。 src-esun-unicard 0 3000 True 御璽卡正卡 3,000 元、附卡免年費；首年免年費，之後每年有消費就免，使用玉山帳戶自動扣繳卡費或帳單 e 化的期間也免。 official_only src-esun-unicard simple 簡單選 核卡後預設方案；百大指定消費加 2%，每月加碼上限 1,000 點。 any8 任意選 在百大指定消費中自選 8 家，加 2.5%，每月加碼上限 1,000 點。 up UP選 百大指定消費加 3.5%，每月加碼上限 5,000 點；要達成任務或用 149 點訂閱（2027/1/1 起 199 點）。 ebill 帳單 e 化 申辦 Email 電子帳單或簡訊帳單，一般消費才有 0.3%；沒申辦帳單 e 化，一般消費沒有回饋。 once esun_autopay 帳單 e 化 + 玉山帳戶自動扣繳 同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。 once up_task UP選 訂閱條件 上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 149 點 e point 訂閱（2027/1/1 起 199 點）。 recurring esun-unicard@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 96b9d090895363cc official_only 本站只收錄百大指定消費中有對應商店頁的通路；完整名單以玉山官網為準。方案每月最多切換 30 次。UNIQLO 限街邊獨立店。2026-10-31 對過官網：一般消費 0.3% 要先申辦帳單 e 化；英國與歐盟國家實體店、全聯（含刷實體卡）依玉山公告不算一般消費；任意選可以把國外實體國別選進 8 家。法國、德國、義大利、英國同時列在百大國外實體名單，與「一般消 esun-unicard@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 09bedd5a89fcb376 official_only 2026-12-23 官網卡片頁公告活動延長至 2027/6/30，百大指定消費名單換新：拿掉街口支付、昇恆昌、屈臣氏，新增美廉社、秀泰影城、好樂迪KTV；UP選 訂閱點數由 149 點改 199 點。回饋率與上限不變。本站只收錄有對應商店頁的通路，完整名單以玉山官網為準。歐盟實體交易的處理沿用 2026 下半年版本（保守：只拿掉一般消費回饋，法、德、義、英",
         "url": ""
       },
       {
@@ -2623,7 +2623,7 @@
         "name": "遠東 C'est Moi 我的卡",
         "issuer": "bank-feib",
         "summary": "遠東 C'est Moi 我的卡",
-        "search": "feib-cestmoi bank-feib 遠東 C'est Moi 我的卡 credit visa mastercard 御璽卡／白金卡 points department https://www.feib.com.tw/upload/creditcard/CestMOI/index.html https://www.feib.com.tw/upload/creditcard/CestMOI/index.html https://www.feib.com.tw/upload/creditcard/CestMOI/images/public/card01.png 2026-10-30 官方有御璽卡／白金卡卡面，這裡顯示 VISA 御璽卡 partner_points HAPPY GO 點數 卡片頁沒寫 HAPPY GO 點數值多少元，本站只顯示點數、不排名。 True 正附卡合併，次月帳單結帳日撥到正卡人 HAPPY GO 帳戶。 當年度回饋的快樂購卡點數可用到次年 12 月 31 日。 src-feib-cestmoi-page 存檔頁面沒讀到年費金額與減免條件，本站未填。 official_only src-feib-cestmoi-page feib-cestmoi@2026H2 half_year 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 單筆一般消費每滿 100 元 1 點（未滿 100 元的部分不計），快樂購特約商店最高 2 點。當期帳單新增一般消費滿 5,000 元時，指定百貨、旅遊類（台鐵、高鐵、旅行社、飯店、航空）與海外消費最高 3 倍，遠東集團（SOGO、遠東百貨、巨城、遠企、friDay購物）最高 4 倍（都含原 1 倍，不含超市、美食街、電影院、3C、禮券）。月刷滿 10 萬元",
+        "search": "feib-cestmoi bank-feib 遠東 C'est Moi 我的卡 credit visa mastercard 御璽卡／白金卡 points department https://www.feib.com.tw/upload/creditcard/CestMOI/index.html https://www.feib.com.tw/upload/creditcard/CestMOI/index.html https://www.feib.com.tw/upload/creditcard/CestMOI/images/public/card01.png 2026-10-30 官方有御璽卡／白金卡卡面，這裡顯示 VISA 御璽卡 partner_points HAPPY GO 點數 卡片頁沒寫 HAPPY GO 點數值多少元，本站只顯示點數、不排名。 True 正附卡合併，次月帳單結帳日撥到正卡人 HAPPY GO 帳戶。 當年度回饋的快樂購卡點數可用到次年 12 月 31 日。 src-feib-cestmoi-page 存檔頁面沒讀到年費金額與減免條件，本站未填。 official_only src-feib-cestmoi-page feib-cestmoi@2026H2 half_year 2026/7/1–12/31 2026-07-01 2026-12-31 True active 2026-10-22 2026-10-31 official_only 單筆一般消費每滿 100 元 1 點（未滿 100 元的部分不計），快樂購特約商店最高 2 點。當期帳單新增一般消費滿 5,000 元時，指定百貨、旅遊類（台鐵、高鐵、旅行社、飯店、航空）與海外消費最高 3 倍，遠東集團（SOGO、遠東百貨、巨城、遠企、friDay購物）最高 4 倍（都含原 1 倍，不含超市、美食街、電影院、3C、禮券）。月刷滿 10 萬元 feib-cestmoi@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 單筆一般消費每滿 100 元 1 點（未滿 100 元的部分不計），快樂購特約商店最高 2 點。當期帳單新增一般消費滿 5,000 元時，指定百貨、旅遊類（台鐵、高鐵、旅行社、飯店、航空）與海外消費最高 3 倍，遠東集團（SOGO、遠東Garden City、遠東百貨、巨城、遠企、friDay購物）最高 4 倍（都含原 1 倍，不含超市、美食街、電影院、3C",
         "url": ""
       },
       {
@@ -2631,7 +2631,7 @@
         "name": "遠東快樂無限卡／快樂世界商務卡",
         "issuer": "bank-feib",
         "summary": "遠東快樂無限卡／快樂世界商務卡",
-        "search": "feib-happy-premium bank-feib 遠東快樂無限卡／快樂世界商務卡 credit visa mastercard Visa 無限卡／世界商務卡 cashback overseas premium https://www.feib.com.tw/upload/creditcard/HappyPremium/index.html https://www.feib.com.tw/upload/creditcard/HappyPremium/index.html https://www.feib.com.tw/upload/creditcard/HappyPremium/images/og.jpg 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-feib-happy-premium-page 0 10000 True 正卡 10,000 元（首年免年費）、附卡免年費；年刷滿 30 萬元，或遠銀星等貴賓維持 6 星等以上且綁定遠銀帳戶自扣卡費，免次年年費 official_only src-feib-happy-premium-page feib-premium-first-2026 首刷禮 新戶迎賓：行李箱或刷卡金 1,000 元（2 選 1） 2026-10-22 2026-12-31 1 核卡後 60 天內一般消費刷滿 12,000 元（含）以上 12000 60 新戶定義：自核卡當月（不含）前起算6個月內未持有任一遠銀卡正卡者，核卡日期以本行系統為準；即日起–2026/12/31 申辦遠東快樂無限卡／快樂世界商務卡且 2027/1/24 前核卡。 官網寫「即日起」，起日以本站擷取日（2026-10-22）記錄。另有「新戶大禮包」最高再享 350 元刷卡金（任務制）與「卡友升級」滿 80,000 元二件組，本站未收錄。 src-feib-happy-premium-page autodebit_line 遠銀帳戶自扣卡費＋綁定 HAPPY+ LINE 個人化服務 未完成時台幣滿額回饋為每 2 萬 200 元。 once feib-happy-premium@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 bed7935f615b5513 official_only 外幣消費 2.5% 是原權益、不限金額；日韓新泰美單月滿 6 萬元加贈 600 元與 Visa 快樂無限卡 6 星等加碼 1.5% 需登錄，未建。台幣滿額回饋擇優給一種、次期帳單入帳。申辦條件：年收入 150 萬元以上或等同財力。2026/10/31 重抓卡片頁：遠銀自扣戶（自扣＋綁 HAPPY+ LINE）每月上限是 1,500 元（一般戶 1,000 元",
+        "search": "feib-happy-premium bank-feib 遠東快樂無限卡／快樂世界商務卡 credit visa mastercard Visa 無限卡／世界商務卡 cashback overseas premium https://www.feib.com.tw/upload/creditcard/HappyPremium/index.html https://www.feib.com.tw/upload/creditcard/HappyPremium/index.html https://www.feib.com.tw/upload/creditcard/HappyPremium/images/og.jpg 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-feib-happy-premium-page 0 10000 True 正卡 10,000 元（首年免年費）、附卡免年費；年刷滿 30 萬元，或遠銀星等貴賓維持 6 星等以上且綁定遠銀帳戶自扣卡費，免次年年費 official_only src-feib-happy-premium-page feib-premium-first-2026 首刷禮 新戶迎賓：行李箱或刷卡金 1,000 元（2 選 1） 2026-10-22 2026-12-31 1 核卡後 60 天內一般消費刷滿 12,000 元（含）以上 12000 60 新戶定義：自核卡當月（不含）前起算6個月內未持有任一遠銀卡正卡者，核卡日期以本行系統為準；即日起–2026/12/31 申辦遠東快樂無限卡／快樂世界商務卡且 2027/1/24 前核卡。 官網寫「即日起」，起日以本站擷取日（2026-10-22）記錄。另有「新戶大禮包」最高再享 350 元刷卡金（任務制）與「卡友升級」滿 80,000 元二件組，本站未收錄。 src-feib-happy-premium-page feib-premium-first-2027h1 首刷禮 新戶迎賓：行李箱或免費機場接送 2 次（2 選 1） 2027-01-01 2027-06-30 1 核卡後 60 天內一般消費刷滿 12,000 元（含）以上 12000 60 新戶定義：自核卡當月（不含）前起算6個月內未持有任一遠銀卡正卡者，核卡日期以本行系統為準；2027/1/1–6/30 申辦且 2027/7/24 前核卡。 另有「新戶大禮包」最高再享 350 元刷卡金（任務制）、60 天內刷滿 120,000 元的行李箱二件組，以及 2027/1/1–3/31 世界商務卡加贈 300 元即享券，本站未收錄。 src-feib-happy-premium-page-20261223 autodebit_line 遠銀帳戶自扣卡費＋綁定 HAPPY+ LINE 個人化服務 未完成時台幣滿額回饋為每 2 萬 200 元。 once feib-happy-premium@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 bed7935f615b5513 official_only 外幣消費 2.5% 是原權益、不限金額；日韓新泰美單月滿 6 萬元加贈 600 元與 Visa 快樂無限卡 6 星等加碼 1.5% 需登錄，未建。台幣滿額回饋擇優給一種、次期帳單入帳。申辦條件：年收入 150 萬元以上或等同財力。2026/10/31 重抓卡片頁：遠銀自扣戶（自扣＋綁 HAPPY+ LINE）每月上限是 1,500 元（一般戶 1,000 元 feib-happy-premium@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 2026-12-23 官網公告 2027/1/1–6/30：台幣滿額回饋（每滿 2 萬元 200／300 元、每月上限 1,000／1,500 元）與外幣 2.5% 不變。Visa 快樂無限卡外幣加碼 1.5% 的門檻從 6 星降到 5 星，日韓新泰美單月滿 6 萬元加贈 600 元，都要登錄，本站未建，所以外幣只算 2.5%。",
         "url": ""
       },
       {
@@ -2639,7 +2639,7 @@
         "name": "遠東快樂信用卡",
         "issuer": "bank-feib",
         "summary": "遠東快樂信用卡",
-        "search": "feib-happy bank-feib 遠東快樂信用卡 credit mastercard jcb 依卡等 card_credit department https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html https://www.feib.com.tw/upload/creditcard/HappyCardRed/img/default/fb.jpg 2026-10-20 card_credit 刷卡金 1 依遠銀活動辦法。 依遠銀活動辦法。 src-feib-happy 官網活動頁未查到年費，暫不填。 official_only src-feib-happy feib-happy@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 卡片本身的基本回饋是 HAPPY GO 點數：一般消費單筆每滿 100 元 1 點（快樂購特約商店最高 2 點），官網沒寫點數值多少元，本站建成只顯示點數、不換算的規則。指定通路「最高 5%」官網沒有拆解基本與加碼，本站整筆以 5% 計並套用每月 300 元上限。外幣消費單月每滿 3 萬元回饋 600 元（每月上限 9,000 元），是累積型回饋，未計入單筆",
+        "search": "feib-happy bank-feib 遠東快樂信用卡 credit mastercard jcb 依卡等 card_credit department https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html https://www.feib.com.tw/upload/creditcard/HappyCardRed/img/default/fb.jpg 2026-10-20 card_credit 刷卡金 1 依遠銀活動辦法。 依遠銀活動辦法。 src-feib-happy 官網活動頁未查到年費，暫不填。 official_only src-feib-happy feib-happy@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 卡片本身的基本回饋是 HAPPY GO 點數：一般消費單筆每滿 100 元 1 點（快樂購特約商店最高 2 點），官網沒寫點數值多少元，本站建成只顯示點數、不換算的規則。指定通路「最高 5%」官網沒有拆解基本與加碼，本站整筆以 5% 計並套用每月 300 元上限。外幣消費單月每滿 3 萬元回饋 600 元（每月上限 9,000 元），是累積型回饋，未計入單筆 feib-happy@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 2027/1/1–6/30 指定通路與 LINE Pay 改成當月刷滿 5,000 元回饋 300 元（最高 6%），每月限登錄 15,000 名；藥妝（屈臣氏、康是美、寶雅）不在名單，遠企本站沒有對應商店。每月高鐵／台鐵刷滿 3,000 元 3%（上限 200 元）、悠遊卡自動加值最高 5%（上限 50 元），都要當月登錄，未建。5,000 元門檻是指定通",
         "url": ""
       },
       {
@@ -2703,7 +2703,7 @@
         "name": "第一銀行一卡通聯名卡",
         "issuer": "bank-firstbank",
         "summary": "第一銀行一卡通聯名卡",
-        "search": "firstbank-ipass bank-firstbank 第一銀行一卡通聯名卡 credit visa Visa 御璽卡（一卡通） cashback ipass https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542 https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542 https://card.firstbank.com.tw/sites/card/image/1565691714780 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-ipass-page 0 300 True 正卡 300 元、首年免年費；第 2 年起申請電子帳單成功或不限金額任消費 1 筆即免次年年費 official_only src-firstbank-ipass-page src-firstbank-ipass-card-20261022 ebill_autodebit 申請電子帳單＋第一銀行帳戶自動扣繳卡費 要同時設定電子帳單（紙本併行不算）與第一銀行帳戶自動扣繳卡費（他行帳戶不算）；沒完成時日韓消費只有一般 1%。 once firstbank-ipass@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 3ec63678a7bca000 official_only 2026-10-22 讀了活動子頁：1% 是「新增一般消費」都算（官方試算含國外消費），補上國外一般消費 1%；日韓 3.5% 含原本 1%，限實體店面對面、當地幣別（實體卡或 Apple Pay／Google Pay／Samsung Pay），網購、條碼支付、第三方支付不算。指定早餐店最高 5%（每月上限 300 元）、生日月份週末 2%、美食外送 5%（",
+        "search": "firstbank-ipass bank-firstbank 第一銀行一卡通聯名卡 credit visa Visa 御璽卡（一卡通） cashback ipass https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542 https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542 https://card.firstbank.com.tw/sites/card/image/1565691714780 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-ipass-page 0 300 True 正卡 300 元、首年免年費；第 2 年起申請電子帳單成功或不限金額任消費 1 筆即免次年年費 official_only src-firstbank-ipass-page src-firstbank-ipass-card-20261022 ebill_autodebit 申請電子帳單＋第一銀行帳戶自動扣繳卡費 要同時設定電子帳單（紙本併行不算）與第一銀行帳戶自動扣繳卡費（他行帳戶不算）；沒完成時日韓消費只有一般 1%。 once firstbank-ipass@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 3ec63678a7bca000 official_only 2026-10-22 讀了活動子頁：1% 是「新增一般消費」都算（官方試算含國外消費），補上國外一般消費 1%；日韓 3.5% 含原本 1%，限實體店面對面、當地幣別（實體卡或 Apple Pay／Google Pay／Samsung Pay），網購、條碼支付、第三方支付不算。指定早餐店最高 5%（每月上限 300 元）、生日月份週末 2%、美食外送 5%（ firstbank-ipass@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 2026-12-23 一銀官網公告：日本、韓國海外實體消費 3.5%（含原權益 1%）期間 2027/1/1–6/30；台灣Pay 掃碼 1.5% 到 2027/12/31。其他國內外一般消費 1% 的活動頁只寫到 2026/12/31，2027 年還沒公告，本版不算。指定早餐店與生日回饋本站沒建。",
         "url": ""
       },
       {
@@ -2719,7 +2719,7 @@
         "name": "第一銀行 Living Green 綠活卡",
         "issuer": "bank-firstbank",
         "summary": "第一銀行 Living Green 綠活卡",
-        "search": "firstbank-living-green bank-firstbank 第一銀行 Living Green 綠活卡 credit visa 御璽卡（悠遊卡版／一卡通版） cashback green https://card.firstbank.com.tw/sites/card/zh_TW/1565690685690 https://card.firstbank.com.tw/sites/card/zh_TW/1565690685690 cash 現金回饋（指定通路）／第一銀行紅利點數（一般消費） 1 樂活通路回饋是現金；一般消費給紅利點數，官方沒公布點數價值，本站不換算。 樂活通路回饋依當月帳單計算（依官方條款）。 依官方條款（未查證）。 src-firstbank-livinggreen-5pct src-firstbank-livinggreen-browser 0 1200 True 御璽卡正卡 1,200 元、附卡免年費；首年免年費；第 2 年起正卡申請電子帳單成功，或不限金額任刷 1 筆，就免次年年費。 official_only src-firstbank-livinggreen-browser firstbank-living-green@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 official_only 一般消費每 15 元 1 點紅利（點數價值官方未公布，不排名）。登錄後當月單筆滿 1,000 元的一般消費，在五大樂活通路（節能共享、大眾運輸、健身運動、有機綠活、健康保健）享 5% 現金回饋，五大通路合計每戶每月上限 200 元；日本 SUICA 儲值、臺鐵、高鐵與自動加值也算。生活代扣 2%、職棒購票 20% 等活動本站未計入。銀行另提撥國內消費 2‰ ",
+        "search": "firstbank-living-green bank-firstbank 第一銀行 Living Green 綠活卡 credit visa 御璽卡（悠遊卡版／一卡通版） cashback green https://card.firstbank.com.tw/sites/card/zh_TW/1565690685690 https://card.firstbank.com.tw/sites/card/zh_TW/1565690685690 cash 現金回饋（指定通路）／第一銀行紅利點數（一般消費） 1 樂活通路回饋是現金；一般消費給紅利點數，官方沒公布點數價值，本站不換算。 樂活通路回饋依當月帳單計算（依官方條款）。 依官方條款（未查證）。 src-firstbank-livinggreen-5pct src-firstbank-livinggreen-browser 0 1200 True 御璽卡正卡 1,200 元、附卡免年費；首年免年費；第 2 年起正卡申請電子帳單成功，或不限金額任刷 1 筆，就免次年年費。 official_only src-firstbank-livinggreen-browser firstbank-living-green@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-22 2026-10-31 official_only 一般消費每 15 元 1 點紅利（點數價值官方未公布，不排名）。登錄後當月單筆滿 1,000 元的一般消費，在五大樂活通路（節能共享、大眾運輸、健身運動、有機綠活、健康保健）享 5% 現金回饋，五大通路合計每戶每月上限 200 元；日本 SUICA 儲值、臺鐵、高鐵與自動加值也算。生活代扣 2%、職棒購票 20% 等活動本站未計入。銀行另提撥國內消費 2‰  firstbank-living-green@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 2026-12-23 一銀官網公告：樂活通路 5% 期間 2027/1/1–6/30，單筆滿 1,000 元、每戶每月上限 200 元沒變；通路有調整，新增全臺捷運（信用卡感應）、特爾電力、蔬食餐廳等，拿掉捷安特、LES MILLS、永豐餘生技、安永鮮物、無毒農、天和鮮物。一般消費每 15 元 1 點紅利是卡片頁沒寫期限的固定權益。",
         "url": ""
       },
       {
@@ -2751,7 +2751,7 @@
         "name": "第一銀行 Wonderful 星璨卡",
         "issuer": "bank-firstbank",
         "summary": "第一銀行 Wonderful 星璨卡",
-        "search": "firstbank-wonderful bank-firstbank 第一銀行 Wonderful 星璨卡 credit visa Visa 御璽卡 cashback department overseas https://card.firstbank.com.tw/sites/card/zh_TW/1565690686302 https://card.firstbank.com.tw/sites/card/zh_TW/1565690686302 https://card.firstbank.com.tw/sites/card/image/1565690679393 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-wonderful-page 0 1200 True 正卡 1,200 元、附卡免年費，首年免年費；第 2 年起正卡申請電子帳單成功，或不限金額任消費 1 筆，即免次年年費 official_x2 src-firstbank-wonderful-page src-firstbank-fee-2026-08 fb_ebill_or_autodebit 電子帳單或第一銀行帳戶扣繳卡費 完成申請電子帳單或本行帳戶扣繳信用卡款，並登錄活動（限量 2 萬名），精選通路加碼 3% 才算。 firstbank-wonderful@2026q4 half_year 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-23 9254d6b1bc4c0edc official_only 官網原文「2026 精選通路加碼 3% 現金回饋 每月回饋上限 300 元」、一般消費 0.5% 無上限；2026-10-22 用瀏覽器讀活動子頁：3% 要登錄（限量 2 萬名）並申請電子帳單或本行帳戶扣繳，百貨名單含台北101、漢神、中友、廣三SOGO、大江、LaLaport、巨城、台茂、CITYLINK、比漾等購物中心（原本誤排除，已改回），海外實體限實",
+        "search": "firstbank-wonderful bank-firstbank 第一銀行 Wonderful 星璨卡 credit visa Visa 御璽卡 cashback department overseas https://card.firstbank.com.tw/sites/card/zh_TW/1565690686302 https://card.firstbank.com.tw/sites/card/zh_TW/1565690686302 https://card.firstbank.com.tw/sites/card/image/1565690679393 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-wonderful-page 0 1200 True 正卡 1,200 元、附卡免年費，首年免年費；第 2 年起正卡申請電子帳單成功，或不限金額任消費 1 筆，即免次年年費 official_x2 src-firstbank-wonderful-page src-firstbank-fee-2026-08 fb_ebill_or_autodebit 電子帳單或第一銀行帳戶扣繳卡費 完成申請電子帳單或本行帳戶扣繳信用卡款，並登錄活動（限量 2 萬名），精選通路加碼 3% 才算。 firstbank-wonderful@2026q4 half_year 2026/7/1–12/31 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-23 9254d6b1bc4c0edc official_only 官網原文「2026 精選通路加碼 3% 現金回饋 每月回饋上限 300 元」、一般消費 0.5% 無上限；2026-10-22 用瀏覽器讀活動子頁：3% 要登錄（限量 2 萬名）並申請電子帳單或本行帳戶扣繳，百貨名單含台北101、漢神、中友、廣三SOGO、大江、LaLaport、巨城、台茂、CITYLINK、比漾等購物中心（原本誤排除，已改回），海外實體限實 firstbank-wonderful@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 official_only 2026-12-23 一銀官網公告：精選通路加碼 3%（百貨購物及餐飲、海外實體）期間 2027/1/1–6/30，要登錄（限量 2 萬名）；指定通路加碼 1% 期間 2027 全年，名單和 2026 年相同；台灣Pay 掃碼 1.5% 到 2027/12/31。一般消費 0.5% 寫在兩個 2027 活動頁裡（指定通路頁的試算是全部消費都算 0.5%），所",
         "url": ""
       },
       {
@@ -2759,7 +2759,7 @@
         "name": "第一銀行 義享天地聯名卡",
         "issuer": "bank-firstbank",
         "summary": "第一銀行 義享天地聯名卡",
-        "search": "firstbank-yixiang bank-firstbank 第一銀行 義享天地聯名卡 credit visa mastercard 世界卡／鈦金卡 cobrand points https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988 https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988 cash 刷卡金（精選通路）／第一銀行紅利點數（一般消費） 1 官網海外加倍活動寫世界卡 6 倍＝最高 2.4%、鈦金卡 5 倍＝最高 2.0%，本站據此把 1 倍紅利換算為約 0.4%。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-yixiang-select3 src-firstbank-yixiang-ovs 0 10000 True 世界卡正卡 10,000 元、附卡 5,000 元：年度一般消費加特店分期滿 30 萬元或義享時尚廣場消費滿 20 萬元免次年正附卡年費，未達者每滿 3 萬元折正卡年費 1,000 元。鈦金卡正卡 1,200 元、附卡免年費：第 2 年起申請電子帳單或任刷 1 筆就免。兩者都首年免年費。 official_only src-firstbank-yixiang-browser world 世界卡 申辦世界卡等級。 titanium 鈦金卡 申辦鈦金卡等級。 ebill 申請電子帳單 完成申請電子帳單並登錄活動，精選通路 3% 才算。 firstbank-yixiang@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 official_x2 一般消費給一銀紅利點數，官網沒寫累積比例，只在海外加倍活動寫 6 倍＝2.4%、5 倍＝2.0%，本站以 1 倍約 0.4% 換算。海外外幣消費（含國外網站）世界卡 6 倍、鈦金卡 5 倍。國內精選通路（加油、高鐵、全台餐廳與速食、ibon／KKTIX／拓元／寬宏／Ticket Plus 等售票網站）單筆滿 500 元、申請電子帳單並登錄，3% 刷卡金，每月",
+        "search": "firstbank-yixiang bank-firstbank 第一銀行 義享天地聯名卡 credit visa mastercard 世界卡／鈦金卡 cobrand points https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988 https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988 cash 刷卡金（精選通路）／第一銀行紅利點數（一般消費） 1 官網海外加倍活動寫世界卡 6 倍＝最高 2.4%、鈦金卡 5 倍＝最高 2.0%，本站據此把 1 倍紅利換算為約 0.4%。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-firstbank-yixiang-select3 src-firstbank-yixiang-ovs 0 10000 True 世界卡正卡 10,000 元、附卡 5,000 元：年度一般消費加特店分期滿 30 萬元或義享時尚廣場消費滿 20 萬元免次年正附卡年費，未達者每滿 3 萬元折正卡年費 1,000 元。鈦金卡正卡 1,200 元、附卡免年費：第 2 年起申請電子帳單或任刷 1 筆就免。兩者都首年免年費。 official_only src-firstbank-yixiang-browser world 世界卡 申辦世界卡等級。 titanium 鈦金卡 申辦鈦金卡等級。 ebill 申請電子帳單 完成申請電子帳單並登錄活動，精選通路 3% 才算。 firstbank-yixiang@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-22 2026-10-31 official_x2 一般消費給一銀紅利點數，官網沒寫累積比例，只在海外加倍活動寫 6 倍＝2.4%、5 倍＝2.0%，本站以 1 倍約 0.4% 換算。海外外幣消費（含國外網站）世界卡 6 倍、鈦金卡 5 倍。國內精選通路（加油、高鐵、全台餐廳與速食、ibon／KKTIX／拓元／寬宏／Ticket Plus 等售票網站）單筆滿 500 元、申請電子帳單並登錄，3% 刷卡金，每月 firstbank-yixiang@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 a0c91ee387e5b0da official_only 2026-12-23 一銀官網公告 2027/1/1–6/30：國內精選通路 3% 刷卡金（條件、通路、每月上限 300 元和 2026 下半年相同）；海外外幣消費世界卡紅利 6 倍、鈦金卡 5 倍，世界卡海外實體再加 1% 現金回饋（每月上限 5,000 元）。一般消費每 15 元 1 點沒變；1 倍紅利本站依官網 6 倍＝2.4% 換算約 0.4%。義享",
         "url": ""
       },
       {
@@ -2767,7 +2767,7 @@
         "name": "富邦 Angel 天使公益認同卡",
         "issuer": "bank-fubon",
         "summary": "富邦 Angel 天使公益認同卡",
-        "search": "fubon-angel bank-fubon 富邦 Angel 天使公益認同卡 credit mastercard 認同卡 points charity https://www.fubon.com/banking/personal/credit_card/all_card/angel/angel.htm https://www.fubon.com/banking/personal/credit_card/all_card/angel/angel.htm https://www.fubon.com/banking/images/personal/credit_card/TW/angelcard_2021cardface.jpg 2026-10-20 points 富邦紅利點數 0.03 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-angel-page src-fubon-bonus-rate 0 1500 True 普卡正卡 800、金卡 1,200、白金卡 1,500 元，附卡免年費；首年免年費；2026/12/31 前只申請電子帳單、綁定富邦 LINE 官方帳號或用富邦帳戶自扣卡費，任一項即免年費 official_only src-fubon-angel-page src-fubon-angel-page-b fubon-angel@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 富邦紅利 1 點＝0.03 元（富邦紅利兌換刷卡金折算標準）。富邦另提撥一般消費 0.32% 給公益團體（不是持卡人回饋）。2026-10-31 依官網卡片頁把一般消費定義（不含便利商店、全聯／大全聯、Costco、水電電信與路邊停車、稅費、醫療、指定網路平台、歐洲經濟區實體店等）建成排除。",
+        "search": "fubon-angel bank-fubon 富邦 Angel 天使公益認同卡 credit mastercard 認同卡 points charity https://www.fubon.com/banking/personal/credit_card/all_card/angel/angel.htm https://www.fubon.com/banking/personal/credit_card/all_card/angel/angel.htm https://www.fubon.com/banking/images/personal/credit_card/TW/angelcard_2021cardface.jpg 2026-10-20 points 富邦紅利點數 0.03 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-angel-page src-fubon-bonus-rate 0 1500 True 普卡正卡 800、金卡 1,200、白金卡 1,500 元，附卡免年費；首年免年費；2026/12/31 前只申請電子帳單、綁定富邦 LINE 官方帳號或用富邦帳戶自扣卡費，任一項即免年費 official_only src-fubon-angel-page src-fubon-angel-page-b fubon-angel@2026q4 custom 2026–2027 2026-01-01 2027-12-31 False active 2026-10-19 2026-10-31 official_only 富邦紅利 1 點＝0.03 元（富邦紅利兌換刷卡金折算標準）。富邦另提撥一般消費 0.32% 給公益團體（不是持卡人回饋）。2026-10-31 依官網卡片頁把一般消費定義（不含便利商店、全聯／大全聯、Costco、水電電信與路邊停車、稅費、醫療、指定網路平台、歐洲經濟區實體店等）建成排除。2026-12-23：富邦紅利積點辦法寫到 2027/12/31，2",
         "url": ""
       },
       {
@@ -2783,7 +2783,7 @@
         "name": "富邦 悍將勇士聯名卡",
         "issuer": "bank-fubon",
         "summary": "富邦 悍將勇士聯名卡",
-        "search": "fubon-guardians-braves bank-fubon 富邦 悍將勇士聯名卡 credit mastercard Mastercard 卡 delivery sports https://www.fubon.com/banking/personal/credit_card/all_card/Guardians_Braves/Guardians_Braves.htm https://www.fubon.com/banking/personal/credit_card/all_card/Guardians_Braves/Guardians_Braves.htm https://www.fubon.com/banking/images/personal/credit_card/TW/%E6%82%8D%E5%8B%87%E8%81%AF%E5%90%8D%E5%8D%A1_MT.png 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-guardians-braves-page 0 1800 True 首年免年費；次年起正附卡合併消費滿 6 萬元或 12 筆，或綁定電子帳單、LINE 官方帳號、設定自動扣繳可免年費（2026/12/31 前的電子帳單、LINE、自扣條件）；正卡 1,800 元、附卡免年費 official_only src-fubon-guardians-braves-page fubon-guardians-braves@2026q4 half_year 2026/7/2–12/31 2026-07-02 2026-12-31 False active 2026-10-19 2026-10-31 official_only 主打悍將主場門票平日 5 折、假日 9 折與周邊 95 折（不是回饋，未建）。2026-10-31 依官網核對：外送 5% 每月 22 日起登錄、每月限量 5,000 名（每季 15,000 名），Uber Eats 優饗方案不適用；2026/10/10–12/31 同一活動加開精選通路（全台餐飲、KKday、Klook、運動品牌、賽事報名）同享 5%，和外",
+        "search": "fubon-guardians-braves bank-fubon 富邦 悍將勇士聯名卡 credit mastercard Mastercard 卡 delivery sports https://www.fubon.com/banking/personal/credit_card/all_card/Guardians_Braves/Guardians_Braves.htm https://www.fubon.com/banking/personal/credit_card/all_card/Guardians_Braves/Guardians_Braves.htm https://www.fubon.com/banking/images/personal/credit_card/TW/%E6%82%8D%E5%8B%87%E8%81%AF%E5%90%8D%E5%8D%A1_MT.png 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-guardians-braves-page 0 1800 True 首年免年費；次年起正附卡合併消費滿 6 萬元或 12 筆，或綁定電子帳單、LINE 官方帳號、設定自動扣繳可免年費（2026/12/31 前的電子帳單、LINE、自扣條件）；正卡 1,800 元、附卡免年費 official_only src-fubon-guardians-braves-page fubon-guardians-braves@2026q4 half_year 2026/7/2–12/31 2026-07-02 2026-12-31 True active 2026-10-19 2026-10-31 official_only 主打悍將主場門票平日 5 折、假日 9 折與周邊 95 折（不是回饋，未建）。2026-10-31 依官網核對：外送 5% 每月 22 日起登錄、每月限量 5,000 名（每季 15,000 名），Uber Eats 優饗方案不適用；2026/10/10–12/31 同一活動加開精選通路（全台餐飲、KKday、Klook、運動品牌、賽事報名）同享 5%，和外 fubon-guardians-braves@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 外送、餐飲、旅遊與運動品牌的 5% 刷卡金 2027 年還沒公告，本版只算富邦紅利積點辦法寫到 2027/12/31 的一般回饋。",
         "url": ""
       },
       {
@@ -2823,7 +2823,7 @@
         "name": "富邦 富利生活卡",
         "issuer": "bank-fubon",
         "summary": "富邦 富利生活卡",
-        "search": "fubon-lifestyle bank-fubon 富邦 富利生活卡 credit visa mastercard jcb 鈦金卡／御璽卡／晶緻卡 points department supermarket dining https://www.fubon.com/banking/personal/credit_card/all_card/lifestyle/lifestyle.htm https://www.fubon.com/banking/personal/credit_card/all_card/lifestyle/lifestyle.htm https://www.fubon.com/banking/images/personal/credit_card/TW/Lifestyle.jpg 2026-10-20 points 富邦紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-lifestyle-page 0 1800 True 首年免年費；次年正附卡合併消費滿 6 萬元或 12 次免年費；2026/12/31 前申請電子帳單、綁定銀行 LINE 官方帳號或本行存戶自扣，三者任一也免年費；鈦金／御璽／晶緻卡正卡 1,800 元、附卡免年費 official_only src-fubon-lifestyle-page fubon-lifestyle@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 富邦紅利官方沒有公布 1 點值多少元，本站只用點數表示、不排名。當期帳單符合紅利回饋的消費要滿 NT$3,000 才累積紅利（申請電子帳單或設定自扣者不受此限，依富邦紅利條款）。不含全聯、大全聯與台灣 Costco。2026/7 起不再發行附 icash 的新卡。2026-10-31 依官網卡片頁把一般消費定義（不含便利商店、全聯／大全聯、Costco、水電",
+        "search": "fubon-lifestyle bank-fubon 富邦 富利生活卡 credit visa mastercard jcb 鈦金卡／御璽卡／晶緻卡 points department supermarket dining https://www.fubon.com/banking/personal/credit_card/all_card/lifestyle/lifestyle.htm https://www.fubon.com/banking/personal/credit_card/all_card/lifestyle/lifestyle.htm https://www.fubon.com/banking/images/personal/credit_card/TW/Lifestyle.jpg 2026-10-20 points 富邦紅利點數 True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-lifestyle-page 0 1800 True 首年免年費；次年正附卡合併消費滿 6 萬元或 12 次免年費；2026/12/31 前申請電子帳單、綁定銀行 LINE 官方帳號或本行存戶自扣，三者任一也免年費；鈦金／御璽／晶緻卡正卡 1,800 元、附卡免年費 official_only src-fubon-lifestyle-page fubon-lifestyle@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 富邦紅利官方沒有公布 1 點值多少元，本站只用點數表示、不排名。當期帳單符合紅利回饋的消費要滿 NT$3,000 才累積紅利（申請電子帳單或設定自扣者不受此限，依富邦紅利條款）。不含全聯、大全聯與台灣 Costco。2026/7 起不再發行附 icash 的新卡。2026-10-31 依官網卡片頁把一般消費定義（不含便利商店、全聯／大全聯、Costco、水電 fubon-lifestyle@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 8 大生活消費 5 倍紅利 2027 年還沒公告（現行活動期間到 2026/12/31），本版只算富邦紅利積點辦法寫到 2027/12/31 的一般回饋。當期帳單符合紅利回饋的消費要滿 NT$3,000 才累積（申請電子帳單且不寄實體帳單，或已設自動扣繳者不受此限）。",
         "url": ""
       },
       {
@@ -2847,7 +2847,7 @@
         "name": "富邦台茂聯名卡",
         "issuer": "bank-fubon",
         "summary": "富邦台茂聯名卡",
-        "search": "fubon-taimall bank-fubon 富邦台茂聯名卡 credit mastercard Mastercard 鈦金卡（另有普／金／白金卡） points department https://www.fubon.com/banking/personal/credit_card/all_card/taimall/taimall.htm https://www.fubon.com/banking/personal/credit_card/all_card/taimall/taimall.htm https://www.fubon.com/banking/images/personal/credit_card/TW/%E5%8F%B0%E8%8C%82.png 2026-10-20 points 富邦紅利點數 0.03 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-taimall-page 0 1800 True 鈦金卡正卡 1,800 元（普卡 800、金卡 1,200、白金卡 1,500），首年免年費；次年正附卡合併消費達 6 萬元或 12 次免年費；2026/12/31 前申請電子帳單、綁定 LINE 官方帳號或本行帳戶自扣卡費也免年費 official_only src-fubon-taimall-page taimall-first-t1-2026h2 台茂新戶好禮 任務一：台茂電子商品券 700 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內新增 3 筆一般消費 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 持卡人須為台茂 MORE 利卡會員；每歸戶 ID 限回饋乙次。 src-fubon-taimall-r11 taimall-first-t2-2026h2 台茂新戶好禮 任務二：台茂電子商品券 100 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內完成任務一，且申辦電子帳單（不得同時申辦紙本帳單） 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 需先完成任務一。 src-fubon-taimall-r11 taimall-first-t3-2026h2 台茂新戶好禮 任務三：台茂電子商品券 200 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內完成任務一，且於台茂購物中心消費滿 $1,000 1000 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 需先完成任務一。 src-fubon-taimall-r11 fubon-taimall@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 當期帳單符合回饋金額達 NT$3,000 才累點；申請電子帳單（不寄實體帳單）或已辦自動扣繳就不受此門檻限制（本站未建門檻）。點數價值依富邦官方公告的紅利兌換刷卡金折算標準（1,000 點折 30 元，src-fubon-bonus-rate）。台茂購物中心停車與店內優惠未建。2026-10-31 依官網卡片頁核對紅利不回饋項目：原本把整個影音串流類別都排除",
+        "search": "fubon-taimall bank-fubon 富邦台茂聯名卡 credit mastercard Mastercard 鈦金卡（另有普／金／白金卡） points department https://www.fubon.com/banking/personal/credit_card/all_card/taimall/taimall.htm https://www.fubon.com/banking/personal/credit_card/all_card/taimall/taimall.htm https://www.fubon.com/banking/images/personal/credit_card/TW/%E5%8F%B0%E8%8C%82.png 2026-10-20 points 富邦紅利點數 0.03 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-fubon-taimall-page 0 1800 True 鈦金卡正卡 1,800 元（普卡 800、金卡 1,200、白金卡 1,500），首年免年費；次年正附卡合併消費達 6 萬元或 12 次免年費；2026/12/31 前申請電子帳單、綁定 LINE 官方帳號或本行帳戶自扣卡費也免年費 official_only src-fubon-taimall-page taimall-first-t1-2026h2 台茂新戶好禮 任務一：台茂電子商品券 700 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內新增 3 筆一般消費 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 持卡人須為台茂 MORE 利卡會員；每歸戶 ID 限回饋乙次。 src-fubon-taimall-r11 taimall-first-t2-2026h2 台茂新戶好禮 任務二：台茂電子商品券 100 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內完成任務一，且申辦電子帳單（不得同時申辦紙本帳單） 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 需先完成任務一。 src-fubon-taimall-r11 taimall-first-t3-2026h2 台茂新戶好禮 任務三：台茂電子商品券 200 元 2026-07-01 2026-12-31 1 核卡後 30 天（含）內完成任務一，且於台茂購物中心消費滿 $1,000 1000 30 新戶申辦台茂聯名卡正卡；新戶定義：自申辦日起前6個月未持有任一張富邦信用卡正卡者；須於 2026/7/1–2026/12/31（含）前申請進件（以郵戳為憑）且 2027/1/31（含）前核卡。 需先完成任務一。 src-fubon-taimall-r11 fubon-taimall@2026q4 custom 2026–2027 2026-01-01 2027-12-31 False active 2026-10-19 2026-10-31 official_only 當期帳單符合回饋金額達 NT$3,000 才累點；申請電子帳單（不寄實體帳單）或已辦自動扣繳就不受此門檻限制（本站未建門檻）。點數價值依富邦官方公告的紅利兌換刷卡金折算標準（1,000 點折 30 元，src-fubon-bonus-rate）。台茂購物中心停車與店內優惠未建。2026-10-31 依官網卡片頁核對紅利不回饋項目：原本把整個影音串流類別都排除",
         "url": ""
       },
       {
@@ -3079,7 +3079,7 @@
         "name": "渣打 現金回饋御璽卡",
         "issuer": "bank-sc",
         "summary": "渣打 現金回饋御璽卡",
-        "search": "scb-cashback bank-sc 渣打 現金回饋御璽卡 credit visa VISA 御璽卡 cashback https://www.sc.com/tw/credit-cards/signature-card/ https://www.sc.com/tw/credit-cards/signature-card/ cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-scb-cashback-page 官網卡片頁沒公布年費金額與免年費辦法；但年費確實存在（年費列為不回饋項目，現金回饋每滿 200 元可折抵年費） official_only src-scb-cashback-page scb-cashback@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 1% 無上限；保費與學費不回饋。2026/10/31 重抓官網：2026/7/1–12/31 均享 1%（消費日與入帳日都要在期間內），另補建注意事項列的代扣繳費用（公用事業、eTag 儲值、路邊停車費、罰款、基金、繳費平台）與稅捐排除。優先理財／優先私人理財貴賓（往來資產 300 萬元以上）另享保險費 1%，本站沒建這個資產等級，未計入。",
+        "search": "scb-cashback bank-sc 渣打 現金回饋御璽卡 credit visa VISA 御璽卡 cashback https://www.sc.com/tw/credit-cards/signature-card/ https://www.sc.com/tw/credit-cards/signature-card/ cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-scb-cashback-page 官網卡片頁沒公布年費金額與免年費辦法；但年費確實存在（年費列為不回饋項目，現金回饋每滿 200 元可折抵年費） official_only src-scb-cashback-page scb-cashback@2026q4 custom 2026/7/1–2027/6/30 2026-07-01 2027-06-30 False active 2026-10-19 2026-10-31 official_only 1% 無上限；保費與學費不回饋。2026/10/31 重抓官網：2026/7/1–12/31 均享 1%（消費日與入帳日都要在期間內），另補建注意事項列的代扣繳費用（公用事業、eTag 儲值、路邊停車費、罰款、基金、繳費平台）與稅捐排除。優先理財／優先私人理財貴賓（往來資產 300 萬元以上）另享保險費 1%，本站沒建這個資產等級，未計入。2026-12-2",
         "url": ""
       },
       {
@@ -3119,7 +3119,7 @@
         "name": "永豐 現金回饋 JCB 卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 現金回饋 JCB 卡",
-        "search": "sino-cashcard-jcb bank-sinopac 永豐 現金回饋 JCB 卡 credit jcb JCB 卡 cashback overseas https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html https://bank.sinopac.com/upload/sinopac/picture/16c98d0bff700000bd35.jpg 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sino-cashcard-jcb-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子或行動帳單並取消實體帳單期間正附卡免年費；第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sino-cashcard-jcb-page sino_jcb_ebill_autopay 電子／行動帳單＋永豐或京城帳戶自動扣繳 帳單寄送方式設成電子或行動帳單，並在帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款且扣款成功。 once sino-cashcard-jcb@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 5cfbe587a58066a5 official_only 特選通路加碼 3%（官網活動 2026/7/1–2027/3/31，本版本只記到 2026/12/31；電子或行動帳單＋永豐／京城帳戶自動扣繳，每卡戶每期加碼上限 300 元）2026-10-31 依官網建成規則；已分期的交易不回饋。國內當期滿 1 萬元送 50 元刷卡金未建；新申辦指定支付加碼 6% 已列為新戶優惠。官網也有日韓泰實體消費每季滿 2 萬元 ",
+        "search": "sino-cashcard-jcb bank-sinopac 永豐 現金回饋 JCB 卡 credit jcb JCB 卡 cashback overseas https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html https://bank.sinopac.com/upload/sinopac/picture/16c98d0bff700000bd35.jpg 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sino-cashcard-jcb-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子或行動帳單並取消實體帳單期間正附卡免年費；第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sino-cashcard-jcb-page sino_jcb_ebill_autopay 電子／行動帳單＋永豐或京城帳戶自動扣繳 帳單寄送方式設成電子或行動帳單，並在帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款且扣款成功。 once sino-cashcard-jcb@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 5cfbe587a58066a5 official_only 特選通路加碼 3%（官網活動 2026/7/1–2027/3/31，本版本只記到 2026/12/31；電子或行動帳單＋永豐／京城帳戶自動扣繳，每卡戶每期加碼上限 300 元）2026-10-31 依官網建成規則；已分期的交易不回饋。國內當期滿 1 萬元送 50 元刷卡金未建；新申辦指定支付加碼 6% 已列為新戶優惠。官網也有日韓泰實體消費每季滿 2 萬元  sino-cashcard-jcb@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 f2d74f0abb12ea0b official_only 官網已公告 2027/1/1–6/30：國內 1%、國外 2%，特選通路加碼 3%（每卡戶每期帳單上限 300 元），通路名單和 2026 下半年一樣。任務改寫為設定永豐帳戶自動扣繳（任務欄沒再寫京城帳戶）。新戶指定支付加碼沒有公告 2027 年的申辦活動（2026 年申辦的人回饋到 2027/3/31）。日韓泰實體消費每季滿 2 萬元 5%（限量登錄）和新",
         "url": ""
       },
       {
@@ -3127,7 +3127,7 @@
         "name": "永豐 現金回饋 Green 卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 現金回饋 Green 卡",
-        "search": "sino-green bank-sinopac 永豐 現金回饋 Green 卡 credit visa mastercard 白金／御璽卡 cashback overseas green https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html https://bank.sinopac.com/upload/sinopac/picture/1a031c109150000039fd.png 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sino-green-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子或行動帳單並取消實體帳單期間正附卡免年費；第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sino-green-page sino-green-welcome-3pick-2026h2 新戶首刷禮：好禮 3 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sino-green-page sino-green-welcome-miffy-2026q4 新申辦完成任務贈 miffy 小香風編織吊飾 2026-10-29 2026-12-31 1 線上登錄後，核卡後 30 日內以該卡累積一般消費達 5,000 元 5000 30 新申辦＝從未持有永豐現金回饋 Green 卡正卡，或停卡已滿 6 個月（含）以上的客戶；2026/10/29–12/31 送件、2027/1/15 前核卡。 限量 4,000 份（登錄也限 4,000 名），贈完為止。 src-sino-green-r10 green_task 電子帳單＋永豐或京城自扣 帳單設成電子或行動帳單，並在帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款且扣款成功。 once sino-green@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 db0a7c5994f0f06c official_only 2026/7/1–12/31 精選國內綠色通路加碼 4%（含基本 1% 最高 5%，每期帳單上限 300 元，需電子帳單＋永豐／京城自扣）已建成規則（2026-10-31 依官網、悠遊卡公司與 GREEN & SAFE 核對）。官網名單中本站沒有對應商店的（例如義美、馬可先生、承億／煙波／翰品／圓山／城市商旅等旅店、ChargeSPOT、DAZN、暴雪、ST",
+        "search": "sino-green bank-sinopac 永豐 現金回饋 Green 卡 credit visa mastercard 白金／御璽卡 cashback overseas green https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcard.html https://bank.sinopac.com/upload/sinopac/picture/1a031c109150000039fd.png 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sino-green-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子或行動帳單並取消實體帳單期間正附卡免年費；第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sino-green-page sino-green-welcome-3pick-2026h2 新戶首刷禮：好禮 3 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sino-green-page sino-green-welcome-miffy-2026q4 新申辦完成任務贈 miffy 小香風編織吊飾 2026-10-29 2026-12-31 1 線上登錄後，核卡後 30 日內以該卡累積一般消費達 5,000 元 5000 30 新申辦＝從未持有永豐現金回饋 Green 卡正卡，或停卡已滿 6 個月（含）以上的客戶；2026/10/29–12/31 送件、2027/1/15 前核卡。 限量 4,000 份（登錄也限 4,000 名），贈完為止。 src-sino-green-r10 sino-green-welcome-4pick-2027h1 新戶首刷禮：好禮 4 選 1 2027-01-01 2027-06-30 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2027/1/1–6/30 送件、2027/7/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sino-green-r10-20261223 green_task 電子帳單＋永豐或京城自扣 帳單設成電子或行動帳單，並在帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款且扣款成功（2027/1/1 起官網只寫永豐帳戶）。 once sino-green@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 db0a7c5994f0f06c official_only 2026/7/1–12/31 精選國內綠色通路加碼 4%（含基本 1% 最高 5%，每期帳單上限 300 元，需電子帳單＋永豐／京城自扣）已建成規則（2026-10-31 依官網、悠遊卡公司與 GREEN & SAFE 核對）。官網名單中本站沒有對應商店的（例如義美、馬可先生、承億／煙波／翰品／圓山／城市商旅等旅店、ChargeSPOT、DAZN、暴雪、ST sino-green@2027h1 half_year 2027 上半年 2027-01-01",
         "url": ""
       },
       {
@@ -3135,7 +3135,7 @@
         "name": "永豐 55688 聯名卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 55688 聯名卡",
-        "search": "sinopac-55688 bank-sinopac 永豐 55688 聯名卡 credit visa mastercard 聯名卡 points taxi https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/taxicard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/taxicard.html https://bank.sinopac.com/upload/sinopac/picture/17ce8940cfc000005319.png 2026-10-20 contain partner_points T Points 官網未寫 T Points 換算價值；本站以 1 點＝1 元估算，並標示 ⚠️。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-55688-page 0 3000 True 首年免年費；申請電子帳單並取消實體帳單期間免年費；或前 12 個月正卡消費滿 15 萬元或 12 次免次年年費 official_only src-sinopac-55688-page sinopac-55688-welcome-3pick-2026h2 新戶首刷禮：好禮 3 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sinopac-55688-page sinopac-55688-welcome-7eleven-2026h2 首辦加碼送：新戶 300 元 7-ELEVEN 購物金（MasterCard 卡限定） 2026-07-01 2026-12-31 1 核卡 30 天內，綁定特選行動支付一般消費累積刷 688 元，並完成線上登錄 688 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶（新卡＝非新戶但從未持有 55688 聯名卡者，只有 100 元）；限 MasterCard 卡。 新戶限量 3,000 名，需登錄，額滿為止。 src-sinopac-55688-page app_bind 55688 App 即時綁定本卡 在 55688 App「我的→支付設定→新增綁定支付→綁定永豐55688聯名卡」用即時綁卡綁到本人帳號；手動輸入卡號綁卡、實體卡刷卡或用 Apple Pay／LINE Pay 等行動支付付 55688 App 交易都不算。 once sino_autopay 永豐或京城帳戶自動扣繳 帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功。 once sinopac-55688@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026/7/1–12/31（官網卡片頁與活動網站，2026-10-31 查核）：55688 App 即時綁卡交易 8% T Points（總回饋，不另給一般消費 1%；每卡每月上限 200 點，需完成 App 綁卡任務）；精選通路加碼 3%（含基本 1% 最高 4%，加碼每月上限 200 點，需永豐／京城帳戶自扣），已建成規則。台亞加油站、裕電、特爾電力、",
+        "search": "sinopac-55688 bank-sinopac 永豐 55688 聯名卡 credit visa mastercard 聯名卡 points taxi https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/taxicard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/taxicard.html https://bank.sinopac.com/upload/sinopac/picture/17ce8940cfc000005319.png 2026-10-20 contain partner_points T Points 官網未寫 T Points 換算價值；本站以 1 點＝1 元估算，並標示 ⚠️。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-55688-page 0 3000 True 首年免年費；申請電子帳單並取消實體帳單期間免年費；或前 12 個月正卡消費滿 15 萬元或 12 次免次年年費 official_only src-sinopac-55688-page sinopac-55688-welcome-3pick-2026h2 新戶首刷禮：好禮 3 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sinopac-55688-page sinopac-55688-welcome-7eleven-2026h2 首辦加碼送：新戶 300 元 7-ELEVEN 購物金（MasterCard 卡限定） 2026-07-01 2026-12-31 1 核卡 30 天內，綁定特選行動支付一般消費累積刷 688 元，並完成線上登錄 688 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶（新卡＝非新戶但從未持有 55688 聯名卡者，只有 100 元）；限 MasterCard 卡。 新戶限量 3,000 名，需登錄，額滿為止。 src-sinopac-55688-page sinopac-55688-welcome-4pick-2027h1 新戶首刷禮：好禮 4 選 1 2027-01-01 2027-06-30 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2027/1/1–6/30 送件、2027/7/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sino-green-r10-20261223 app_bind 55688 App 即時綁定本卡 在 55688 App「我的→支付設定→新增綁定支付→綁定永豐55688聯名卡」用即時綁卡綁到本人帳號；手動輸入卡號綁卡、實體卡刷卡或用 Apple Pay／LINE Pay 等行動支付付 55688 App 交易都不算。 once sino_autopay 永豐或京城帳戶自動扣繳 帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功（2027/1/1 起官網只寫永豐帳戶）。 once sinopac-55688@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 2026/7/1–12/31（官網卡片頁與活動網站，2026-10-31 查核）：55688 App 即時綁卡交易 8% T Points（總回饋，不另給一般消費 1%；每卡每月上限 200 點，需完成 App 綁卡任務）；精選通路加碼 3%（含基本 1% 最高 4%，加碼每月上限 200 點，需永豐／京城帳戶自扣），已建成規則。台亞加油站、裕電、特爾電力、 sinopac-55688@2027h1 half_year 2027 上半年",
         "url": ""
       },
       {
@@ -3159,7 +3159,7 @@
         "name": "永豐 DAWHO 現金回饋 Debit 卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 DAWHO 現金回饋 Debit 卡",
-        "search": "sinopac-dawho-debit bank-sinopac 永豐 DAWHO 現金回饋 Debit 卡 debit mastercard 多幣簽帳金融卡（12 種外幣；附悠遊卡功能） cashback debit digital_account overseas https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/debit/dawhodebit.html https://dawho.tw/about/debitcard/ https://bank.sinopac.com/upload/sinopac/picture/1a031c1c62e000003559.png 2026-10-20 contain 須有永豐 DAWHO 數位存款帳戶；多幣別功能須在開戶申請時開啟（2021/9/1 起新申辦者）。 cash 現金（存入 Debit 卡連結的存款帳戶；外幣消費回饋存入對應外幣帳戶） 1 當月交易次月回饋，每月 6 日（遇假日順延）存入連結帳戶；帳戶狀態異常導致存入失敗時喪失該次回饋。 現金，無效期。 src-sinopac-dawho-debit 0 0 True 官網寫「終身免年費」。 official_x2 src-sinopac-dawho-debit src-dawho-debit general 一般 預設。 new_member 新會員（當月為大戶或大戶 Plus） 2026/7/1–12/31 期間成為 DAWHO 網銀會員，且當月分級為大戶或大戶 Plus。 duo 開啟多幣別功能 用 12 種指定外幣刷卡並從同幣別外幣帳戶扣款成功，外幣消費合計最高 2.5%。 twd 只用新臺幣帳戶扣款 國外消費 1.5%，並依公告收國外交易服務費。 sinopac-dawho-debit@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 a24978f9cf121ba1 official_only 國外消費只算「商店國別非臺灣且幣別非新臺幣」的交易，不含動態貨幣轉換、國別空白的網路交易、機上消費。外幣帳戶扣款成功時，官網沒有寫會另收國外交易服務費；本站仍以一般估算扣除，實際可能更好。2026-10-31 對官網：國內 0.6%、保費代繳 1.1%、國外 1.5%、多幣卡外幣扣款再加 1%，都無上限，和本站一致；新會員 10% 是新會員限定，本站不計入排",
+        "search": "sinopac-dawho-debit bank-sinopac 永豐 DAWHO 現金回饋 Debit 卡 debit mastercard 多幣簽帳金融卡（12 種外幣；附悠遊卡功能） cashback debit digital_account overseas https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/debit/dawhodebit.html https://dawho.tw/about/debitcard/ https://bank.sinopac.com/upload/sinopac/picture/1a031c1c62e000003559.png 2026-10-20 contain 須有永豐 DAWHO 數位存款帳戶；多幣別功能須在開戶申請時開啟（2021/9/1 起新申辦者）。 cash 現金（存入 Debit 卡連結的存款帳戶；外幣消費回饋存入對應外幣帳戶） 1 當月交易次月回饋，每月 6 日（遇假日順延）存入連結帳戶；帳戶狀態異常導致存入失敗時喪失該次回饋。 現金，無效期。 src-sinopac-dawho-debit 0 0 True 官網寫「終身免年費」。 official_x2 src-sinopac-dawho-debit src-dawho-debit general 一般 預設。 new_member 新會員（當月為大戶或大戶 Plus） 2026/7/1–12/31（或 2027/1/1–6/30）期間成為 DAWHO 網銀會員，且當月分級為大戶或大戶 Plus。 duo 開啟多幣別功能 用 12 種指定外幣刷卡並從同幣別外幣帳戶扣款成功，外幣消費合計最高 2.5%。 twd 只用新臺幣帳戶扣款 國外消費 1.5%，並依公告收國外交易服務費。 sinopac-dawho-debit@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-12-23 e8aa420228c36f63 official_only 國外消費只算「商店國別非臺灣且幣別非新臺幣」的交易，不含動態貨幣轉換、國別空白的網路交易、機上消費。外幣帳戶扣款成功時，官網沒有寫會另收國外交易服務費；本站仍以一般估算扣除，實際可能更好。2026-10-31 對官網：國內 0.6%、保費代繳 1.1%、國外 1.5%、多幣卡外幣扣款再加 1%，都無上限，和本站一致；新會員 10% 是新會員限定，本站不計入排 sinopac-dawho-debit@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 6f52555e791e454b official_only 官網已公告 2027/1/1–6/30：國外外幣消費 1.5%、多幣卡指定外幣再加 1%。國內 0.6% 依 DAWHO 官網卡片介紹頁 2027 年版本。保費代繳 1.1% 2027 年還沒公告（銀行頁面那一段仍只寫到 2026/12/31），先不算。新會員 10% 限 2027/1/1–6/30 成為 DAWHO 網銀會員者。",
         "url": ""
       },
       {
@@ -3167,7 +3167,7 @@
         "name": "永豐 DAWHO 現金回饋信用卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 DAWHO 現金回饋信用卡",
-        "search": "sinopac-dawho bank-sinopac 永豐 DAWHO 現金回饋信用卡 credit visa VISA 商務御璽（附悠遊卡功能） cashback tiered digital_account https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html https://bank.sinopac.com/upload/sinopac/picture/1a031bf3e0700000aa0f.png 2026-10-20 contain 須先有永豐 DAWHO 數位存款帳戶；不提供附卡。 cash 現金（存入 DAWHO 帳戶） 1 依前期帳單已入帳的消費計算，結帳日次月第一個營業日存入 DAWHO 新臺幣帳戶。 現金，無效期。 src-sinopac-dawho-card 0 3000 True 首年免年費；使用電子或行動帳單（取消實體帳單）期間免年費；或前 12 個月累計消費滿 NT$150,000 或消費 12 次，免次年年費。 official_only src-sinopac-dawho-card dada 大大 預設等級。 dahu 大戶 當月平均財富 30 萬元以上；或單筆台幣換外幣 5,000 元以上；或以 DAWHO 帳戶作為信貸扣款帳戶（任一，次月生效）。下半年新成為 DAWHO 網銀會員者，到次月底前享大戶等級。 plus 大戶Plus 當月平均財富 100 萬元以上，且（單筆台幣換外幣 5,000 元以上，或以永豐金證券交割帳戶完成台股交易）。 dawho_task 指定任務 設定 DAWHO 帳戶自動扣繳信用卡款並扣款成功，且使用電子或行動帳單並取消實體帳單；兩項都要達成。 once sinopac-dawho@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 分期交易不給基本回饋與加碼。海外回饋限交易國別不在台澎金馬且以外幣結帳；國外刷新臺幣（DCC）、國外訂房網站刷新臺幣、機上消費、國別空白的交易都不算。2026-10-31 對官網：國內 1%／國外 2% 無上限；指定任務加碼大戶Plus 4%（每期上限 1,000 元）、大戶 2.5%（每期上限 400 元），不含保費、限一般消費；悠遊卡自動加值大戶Plus",
+        "search": "sinopac-dawho bank-sinopac 永豐 DAWHO 現金回饋信用卡 credit visa VISA 商務御璽（附悠遊卡功能） cashback tiered digital_account https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html https://bank.sinopac.com/upload/sinopac/picture/1a031bf3e0700000aa0f.png 2026-10-20 contain 須先有永豐 DAWHO 數位存款帳戶；不提供附卡。 cash 現金（存入 DAWHO 帳戶） 1 依前期帳單已入帳的消費計算，結帳日次月第一個營業日存入 DAWHO 新臺幣帳戶。 現金，無效期。 src-sinopac-dawho-card 0 3000 True 首年免年費；使用電子或行動帳單（取消實體帳單）期間免年費；或前 12 個月累計消費滿 NT$150,000 或消費 12 次，免次年年費。 official_only src-sinopac-dawho-card dada 大大 預設等級。 dahu 大戶 當月平均財富 30 萬元以上；或單筆台幣換外幣 5,000 元以上；或以 DAWHO 帳戶作為信貸扣款帳戶（任一，次月生效）。下半年新成為 DAWHO 網銀會員者，到次月底前享大戶等級。 plus 大戶Plus 當月平均財富 100 萬元以上，且（單筆台幣換外幣 5,000 元以上，或以永豐金證券交割帳戶完成台股交易）。 dawho_task 指定任務 設定 DAWHO 帳戶自動扣繳信用卡款並扣款成功，且使用電子或行動帳單並取消實體帳單；兩項都要達成。 once sinopac-dawho@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 分期交易不給基本回饋與加碼。海外回饋限交易國別不在台澎金馬且以外幣結帳；國外刷新臺幣（DCC）、國外訂房網站刷新臺幣、機上消費、國別空白的交易都不算。2026-10-31 對官網：國內 1%／國外 2% 無上限；指定任務加碼大戶Plus 4%（每期上限 1,000 元）、大戶 2.5%（每期上限 400 元），不含保費、限一般消費；悠遊卡自動加值大戶Plus sinopac-dawho@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 352a8abf4c97da58 official_only 官網已公告 2027/1/1–6/30：國內 1%、國外 2%，指定任務大戶加碼 2.5%（每期上限 400 元）、大戶Plus 加碼 4%（每期上限 1,000 元），悠遊卡自動加值大戶 3%、大戶Plus 5%，數字和 2026 下半年一樣。新戶指定行動支付 20% 刷卡金延續（限量 DAWHO 6,500 戶）。大戶等級條件以官網分級制度為準，2027",
         "url": ""
       },
       {
@@ -3175,7 +3175,7 @@
         "name": "永豐夢行卡（商務御璽／商務鈦金）",
         "issuer": "bank-sinopac",
         "summary": "永豐夢行卡（商務御璽／商務鈦金）",
-        "search": "sinopac-dream bank-sinopac 永豐夢行卡（商務御璽／商務鈦金） credit 商務御璽卡／商務鈦金卡 cashback overseas https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card.html https://bank.sinopac.com/upload/sinopac/picture/15feca02e2a00000b7e4.png 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-dream-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間正附卡免年費；商務御璽卡第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sinopac-dream-page titanium 商務鈦金卡 2026 下半年一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。 signature 商務御璽卡 2026 下半年一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。 ebill 設定電子或行動帳單 未設定時一般消費只有 0.3%。 once dream_task 電子帳單＋永豐或京城自扣＋登錄 同時完成：帳單設成電子或行動帳單；帳單結帳日前一個工作日設定正卡人本人的永豐或京城帳戶自動扣繳並扣款成功；完成「2026H2夢行卡生活特選通路加碼活動」登錄（不限名額）。 sinopac-dream@2026q4 custom 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026 下半年規則從 8 月帳單（9 月回饋）開始適用；7 月帳單仍是上半年國內 1%／國外 2%。生活特選通路加碼 3%（2026/7/1–12/31，每卡戶每期帳單上限 300 元，需電子帳單＋永豐／京城自扣＋登錄）已建成規則（2026-10-31 依官網核對）；台亞加油站本站沒有對應商店，未建。保費代扣繳 1% 未建。目錄名稱是「卓越御璽卡」，卡片頁",
+        "search": "sinopac-dream bank-sinopac 永豐夢行卡（商務御璽／商務鈦金） credit 商務御璽卡／商務鈦金卡 cashback overseas https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card.html https://bank.sinopac.com/upload/sinopac/picture/15feca02e2a00000b7e4.png 2026-10-20 contain 2027-01-01 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-dream-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間正附卡免年費；商務御璽卡第 2 年起前 12 個月消費滿 15 萬元或 12 次，免次年年費。 official_only src-sinopac-dream-page titanium 商務鈦金卡 一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。 signature 商務御璽卡 一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。 ebill 設定電子或行動帳單 未設定時一般消費只有 0.3%。 once dream_task 電子帳單＋永豐或京城自扣＋登錄 同時完成：帳單設成電子或行動帳單；帳單結帳日前一個工作日設定正卡人本人的永豐或京城帳戶自動扣繳並扣款成功；完成「2026H2夢行卡生活特選通路加碼活動」登錄（不限名額）。2027/1/1 起官網只寫永豐帳戶，並要另外登錄新一期活動。 sinopac-dream@2026q4 custom 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 2026 下半年規則從 8 月帳單（9 月回饋）開始適用；7 月帳單仍是上半年國內 1%／國外 2%。生活特選通路加碼 3%（2026/7/1–12/31，每卡戶每期帳單上限 300 元，需電子帳單＋永豐／京城自扣＋登錄）已建成規則（2026-10-31 依官網核對）；台亞加油站本站沒有對應商店，未建。保費代扣繳 1% 未建。目錄名稱是「卓越御璽卡」，卡片頁 sinopac-dream@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 3bc1d2c1ddcedddf official_only 官網公告 2027/1/1 起停止受理申辦新卡；既有卡友 2027/1/1–6/30：鈦金卡一般消費 0.3%（電子帳單再加 0.7%）、生活特選通路加碼 3%（每期上限 300 元，要登錄）、御璽卡國內 0.6%／國外 1.5%、保費代繳 1%，數字和 2026 下半年一樣。自扣任務改寫為永豐帳戶（沒再寫京城帳戶）。",
         "url": ""
       },
       {
@@ -3183,7 +3183,7 @@
         "name": "永豐 幣倍卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 幣倍卡",
-        "search": "sinopac-dual-currency bank-sinopac 永豐 幣倍卡 credit mastercard 雙幣卡 cashback overseas dual_currency https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html https://bank.sinopac.com/upload/sinopac/picture/1a031bf87bf00000132f.png 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-dual-currency-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間免年費；第 2 年起前 12 個月消費滿 3.6 萬元或 12 次，免次年年費。 official_only src-sinopac-dual-currency-page dual_task 臺外幣帳戶自扣＋電子帳單＋資產 10 萬或大戶 兩項都要：(1) 綁定永豐新臺幣及外幣帳戶自動扣繳並扣款成功，且設定電子或行動帳單、取消實體帳單；(2) 前月永豐往來資產月平均餘額 10 萬元以上，或當月是 DAWHO 大戶／大戶Plus。 recurring sinopac-dual-currency@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 國內外一般消費回饋無上限；國外回饋金存入永豐外幣帳戶。2026/7/1–12/31 精選通路加碼 4%（每帳單週期上限 800 元，需臺外幣帳戶自扣＋電子帳單，且前月資產 10 萬或大戶等級）已建成規則（2026-10-31 依官網卡片頁、活動網站與 Haca 核對）：國外實體、指定網購與旅遊通路。日本交通卡儲值、大國／Sugi 藥妝、Mercari、Sel",
+        "search": "sinopac-dual-currency bank-sinopac 永豐 幣倍卡 credit mastercard 雙幣卡 cashback overseas dual_currency https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html https://bank.sinopac.com/upload/sinopac/picture/1a031bf87bf00000132f.png 2026-10-20 contain cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-dual-currency-page 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間免年費；第 2 年起前 12 個月消費滿 3.6 萬元或 12 次，免次年年費。 official_only src-sinopac-dual-currency-page dual_task 臺外幣帳戶自扣＋電子帳單＋資產 10 萬或大戶 兩項都要：(1) 綁定永豐新臺幣及外幣帳戶自動扣繳並扣款成功，且設定電子或行動帳單、取消實體帳單；(2) 前月永豐往來資產月平均餘額 10 萬元以上，或當月是 DAWHO 大戶／大戶Plus。 recurring sinopac-dual-currency@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 國內外一般消費回饋無上限；國外回饋金存入永豐外幣帳戶。2026/7/1–12/31 精選通路加碼 4%（每帳單週期上限 800 元，需臺外幣帳戶自扣＋電子帳單，且前月資產 10 萬或大戶等級）已建成規則（2026-10-31 依官網卡片頁、活動網站與 Haca 核對）：國外實體、指定網購與旅遊通路。日本交通卡儲值、大國／Sugi 藥妝、Mercari、Sel sinopac-dual-currency@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 85df4bea93c2af81 official_only 2027 上半年：國內 1%、國外 2% 沒有上限；精選通路加碼 4%（每帳單週期上限 800 元，需完成任務）；新申辦用 Apple Pay／Google Pay 加碼 2%（每月上限 200 元）。2027 年的國外消費詳細定義還沒公告，用新臺幣扣款的國外商店先照國內回饋算。日本交通卡儲值、大國／Sugi 藥妝、Mercari、Selfridges、Gm",
         "url": ""
       },
       {
@@ -3207,7 +3207,7 @@
         "name": "永豐 SEA 萬事達卡（限外籍人士）",
         "issuer": "bank-sinopac",
         "summary": "永豐 SEA 萬事達卡（限外籍人士）",
-        "search": "sinopac-sea-mastercard bank-sinopac 永豐 SEA 萬事達卡（限外籍人士） credit mastercard 萬事達卡 cashback overseas telecom https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card-only-foreigner.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card-only-foreigner.html https://bank.sinopac.com/upload/sinopac/picture/16b92d9eb5b000007b4c.png 2026-10-20 contain 限外籍人士（需居留證與工作證明） cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-sea-mastercard-page 0 3000 True 正卡 3,000 元；首年免年費；申請電子或行動帳單並取消實體帳單期間免年費；第 2 年起前 12 個月正附卡消費滿 3.6 萬元或 12 次，免次年年費。 official_only src-sinopac-sea-mastercard-page ebill 申辦電子／行動帳單 電信 2.4% 需要；一般消費不需要。 once sinopac-sea-mastercard@2026q4 custom 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 434a4bef097929e6 official_x2 限外籍人士申辦，核發的卡沒有預借現金與分期功能。國外消費限外幣交易，不含動態貨幣轉換（國外商店刷新台幣）、國外訂房網刷新台幣與飛機上消費。2026-10-31 依官網卡片頁核對：電信加碼 2.4% 是另加在國內 0.6% 之上（英文版標題寫 3%，印尼文版寫 2.4% 不含國內 0.6%），合計 3%，已改成加碼；每月加碼上限 100 元。2026-11-1",
+        "search": "sinopac-sea-mastercard bank-sinopac 永豐 SEA 萬事達卡（限外籍人士） credit mastercard 萬事達卡 cashback overseas telecom https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card-only-foreigner.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/excellence-business-card-only-foreigner.html https://bank.sinopac.com/upload/sinopac/picture/16b92d9eb5b000007b4c.png 2026-10-20 contain 限外籍人士（需居留證與工作證明） cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sinopac-sea-mastercard-page 0 3000 True 正卡 3,000 元；首年免年費；申請電子或行動帳單並取消實體帳單期間免年費；第 2 年起前 12 個月正附卡消費滿 3.6 萬元或 12 次，免次年年費。 official_only src-sinopac-sea-mastercard-page ebill 申辦電子／行動帳單 電信 2.4% 需要；一般消費不需要。 once sinopac-sea-mastercard@2026q4 custom 2026/7/1–2027/6/30 2026-07-01 2027-06-30 False active 2026-10-19 2026-10-31 2026-12-23 7593e2dd2261b6ab official_x2 2026-12-23：官網把同樣的內容延長到 2027/6/30。限外籍人士申辦，核發的卡沒有預借現金與分期功能。國外消費限外幣交易，不含動態貨幣轉換（國外商店刷新台幣）、國外訂房網刷新台幣與飛機上消費。2026-10-31 依官網卡片頁核對：電信加碼 2.4% 是另加在國內 0.6% 之上（英文版標題寫 3%，印尼文版寫 2.4% 不含國內 0.6%），合",
         "url": ""
       },
       {
@@ -3215,7 +3215,7 @@
         "name": "永豐 SPORT 卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 SPORT 卡",
-        "search": "sinopac-sport bank-sinopac 永豐 SPORT 卡 credit 依卡等 points fitness https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html https://bank.sinopac.com/upload/sinopac/picture/1a031c14a5d000001bcd.png 2026-10-20 contain 運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。 points 豐點 本站以 1 豐點 = 1 元估算，標示 ⚠️。 每月 1 日算到月底，次次月初回饋。 依永豐豐點規定。 src-sinopac-sport 0 3000 True 正卡 3,000 元、附卡 1,500 元（6 張內免）；首年免年費，其他減免見官網。 official_only src-sinopac-sport ebill 電子或行動帳單 當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。 once sport_task 運動目標 + 自動扣繳 當月在大咖 DACARD App 累積 10,000 大卡或 Apple Watch 圓滿畫圈 10 次，並在回饋前設定永豐或京城帳戶自動扣繳。 recurring sinopac-sport@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 官網卡片頁沒有寫運動加碼與指定通路加碼的上限，本站未設上限，請以永豐活動辦法為準。分期交易不享任何回饋。運動健身、醫藥保健的完整名單見官網，本站只對應到有商店頁的通路。2026-10-31 對官網：指定支付／通路是同一個 +3%（官網寫最高 5%＝基本 1%＋運動 1%＋指定支付／通路 3%），在指定通路用 Apple Pay 等也只加一次 3%；指定通路補",
+        "search": "sinopac-sport bank-sinopac 永豐 SPORT 卡 credit 依卡等 points fitness https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html https://bank.sinopac.com/upload/sinopac/picture/1a031c14a5d000001bcd.png 2026-10-20 contain 運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。 2027-01-01 points 豐點 本站以 1 豐點 = 1 元估算，標示 ⚠️。 每月 1 日算到月底，次次月初回饋。 依永豐豐點規定。 src-sinopac-sport 0 3000 True 正卡 3,000 元、附卡 1,500 元（6 張內免）；首年免年費，其他減免見官網。 official_only src-sinopac-sport dacard_app 大咖 DACARD App 先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。 once ebill 電子或行動帳單 當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。 once sport_task 運動目標 + 自動扣繳 當月在大咖 DACARD App 累積 10,000 大卡或 Apple Watch 圓滿畫圈 10 次，並在回饋前設定永豐或京城帳戶自動扣繳。 recurring sinopac-sport@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 官網卡片頁沒有寫運動加碼與指定通路加碼的上限，本站未設上限，請以永豐活動辦法為準。分期交易不享任何回饋。運動健身、醫藥保健的完整名單見官網，本站只對應到有商店頁的通路。2026-10-31 對官網：指定支付／通路是同一個 +3%（官網寫最高 5%＝基本 1%＋運動 1%＋指定支付／通路 3%），在指定通路用 Apple Pay 等也只加一次 3%；指定通路補 sinopac-sport@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-23 2026-12-23 2026-12-23 f219b90b63b35884 official_only 官網公告 2027/1/1 起停止受理申辦新卡；既有卡友 2027/1/1–6/30 回饋結構和 2026 下半年一樣（基本 0.3%／電子帳單 1%、運動獎勵 1%、指定支付或通路 3%）。新戶行動支付 20% 沒有 2027 年的版本。分期交易不享任何回饋。",
         "url": ""
       },
       {
@@ -3231,7 +3231,7 @@
         "name": "新光 新光三越聯名卡",
         "issuer": "bank-skbank",
         "summary": "新光 新光三越聯名卡",
-        "search": "skbank-skm bank-skbank 新光 新光三越聯名卡 credit visa VISA 御璽卡 points department https://www.skbank.com.tw/credit_card/credit_card/104 https://www.skbank.com.tw/credit_card/credit_card/104 https://www.skbank.com.tw/assets/images/meta-logo.jpg 2026-10-20 2026-10-30 points 新光紅利點數 0.06 官方只公布館內折抵比率：每 1,000 點折 60 元（每點 0.06 元）；館外兌換價值未公布。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-skbank-skm-page 0 2000 True 核卡起前三年免年費；第四年起正卡 2,000、附卡 1,000 元，前一年度正附卡合計消費滿 2 萬元抵免次年年費 official_only src-skbank-skm-page src-skbank-skm-page-20261102 skbank-skm@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-11-02 2026-11-13 6e5f2564ecb88227 official_x2 點數價值：官網寫正卡人在新光三越館內可用紅利現場折抵，每 1,000 點折 60 元（＝每點 0.06 元，2026 全年），本站用這個官方換算；館外兌換的價值官網沒寫。新光銀行信用卡一覽頁標注本卡 2026/10/30 起停止申辦及進件（2026-10-30 核對）。館內單筆滿 3,000 元 2／3 倍紅利（每月加碼上限 10,000 點）：2026-1",
+        "search": "skbank-skm bank-skbank 新光 新光三越聯名卡 credit visa VISA 御璽卡 points department https://www.skbank.com.tw/credit_card/credit_card/104 https://www.skbank.com.tw/credit_card/credit_card/104 https://www.skbank.com.tw/assets/images/meta-logo.jpg 2026-10-20 2026-10-30 points 新光紅利點數 0.06 官方只公布館內折抵比率：每 1,000 點折 60 元（每點 0.06 元）；館外兌換價值未公布。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-skbank-skm-page 0 2000 True 核卡起前三年免年費；第四年起正卡 2,000、附卡 1,000 元，前一年度正附卡合計消費滿 2 萬元抵免次年年費 official_only src-skbank-skm-page src-skbank-skm-page-20261102 skbank-skm@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-11-02 2026-11-13 6e5f2564ecb88227 official_x2 新光銀行併入台新銀行：2027/1/1 起這張卡改用台新新光三越御璽卡的權益（點數改為台新Point），請看本站「台新 新光三越」御璽卡的頁面；新卡預計 2027 年 4 到 5 月寄發，之前舊卡可繼續用。點數價值：官網寫正卡人在新光三越館內可用紅利現場折抵，每 1,000 點折 60 元（＝每點 0.06 元，2026 全年），本站用這個官方換算；館外兌換",
         "url": ""
       },
       {
@@ -3239,7 +3239,7 @@
         "name": "陽信 JCB 晶緻卡（原哆啦A夢晶緻卡）",
         "issuer": "bank-sunny",
         "summary": "陽信 JCB 晶緻卡（原哆啦A夢晶緻卡）",
-        "search": "sunny-jcb-precious bank-sunny 陽信 JCB 晶緻卡（原哆啦A夢晶緻卡） credit jcb JCB 晶緻卡 points overseas https://www.sunnybank.com.tw/net/Page/Tmenu/500 https://www.sunnybank.com.tw/net/Page/Tmenu/500 https://www.sunnybank.com.tw/public/share/20231226163815841.png 2026-10-20 points 現金紅利點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-jcb-precious-page 0 1800 True 正卡 1,800 元、附卡 900 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-jcb-precious-page sunny-jcb-precious@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 1f1e8cdf1328b203 official_only 現金紅利 1 點＝1 元、無使用期限。官網（2026-10-31 重抓）：LINE Pay／街口／台灣Pay／悠遊付四大行動支付與 foodpanda／Uber Eats 外送加碼 4%（最高 5%，限國內新臺幣交易，兩者合併每月上限 300 點），已建成規則；便利商店與小額支付不列入一般消費。115/10/1–12/31 日本唐吉訶德／大國藥妝實體店刷實體",
+        "search": "sunny-jcb-precious bank-sunny 陽信 JCB 晶緻卡（原哆啦A夢晶緻卡） credit jcb JCB 晶緻卡 points overseas https://www.sunnybank.com.tw/net/Page/Tmenu/500 https://www.sunnybank.com.tw/net/Page/Tmenu/500 https://www.sunnybank.com.tw/public/share/20231226163815841.png 2026-10-20 points 現金紅利點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-jcb-precious-page 0 1800 True 正卡 1,800 元、附卡 900 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-jcb-precious-page sunny-jcb-precious@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 1f1e8cdf1328b203 official_only 現金紅利 1 點＝1 元、無使用期限。官網（2026-10-31 重抓）：LINE Pay／街口／台灣Pay／悠遊付四大行動支付與 foodpanda／Uber Eats 外送加碼 4%（最高 5%，限國內新臺幣交易，兩者合併每月上限 300 點），已建成規則；便利商店與小額支付不列入一般消費。115/10/1–12/31 日本唐吉訶德／大國藥妝實體店刷實體 sunny-jcb-precious@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 2026-12-23 a01c34bcb859d4da official_only 2027 年只建權益手冊寫的基本回饋：國內、海外一般消費 1% 現金紅利。依據是陽信 115/10/30 的「信用卡權益提前公告」：只列出保險、道路救援、停車等調整，「除調整之內容外，其餘權益維持不變」，期限改到 116/12/31。回饋率取自權益手冊（115.01.01 起適用版）。卡片頁的四大行動支付與外送平台加碼 4%、日韓泰加碼 2%、日本指定藥妝加",
         "url": ""
       },
       {
@@ -3247,7 +3247,7 @@
         "name": "陽信彭大家族聯名晶緻卡",
         "issuer": "bank-sunny",
         "summary": "陽信彭大家族聯名晶緻卡",
-        "search": "sunny-penguin-jcb bank-sunny 陽信彭大家族聯名晶緻卡 credit jcb JCB 晶緻卡 points overseas https://www.sunnybank.com.tw/net/Page/Tmenu/498 https://www.sunnybank.com.tw/net/Page/Tmenu/498 https://www.sunnybank.com.tw/public/share/20211209173132237.png 2026-10-20 points 現金紅利點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-penguin-jcb-page 0 1800 True 正卡 1,800 元、附卡 900 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-penguin-jcb-page sunny-penguin-jcb@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 26306957bd3b41c0 official_only 現金紅利 1 點＝1 元、無使用期限。彭大家族旅行社／購物商城加碼 2%（每月上限 300 點）未建。2026-10-31 重新核對官網：補建四大行動支付（LINE Pay、街口、台灣Pay、悠遊付）與 foodpanda／Uber Eats 加碼 4%（限國內新臺幣交易，合併每月上限 300 點）；日本唐吉訶德／大國藥妝登錄加碼 7%（不限名額、活動上限 ",
+        "search": "sunny-penguin-jcb bank-sunny 陽信彭大家族聯名晶緻卡 credit jcb JCB 晶緻卡 points overseas https://www.sunnybank.com.tw/net/Page/Tmenu/498 https://www.sunnybank.com.tw/net/Page/Tmenu/498 https://www.sunnybank.com.tw/public/share/20211209173132237.png 2026-10-20 points 現金紅利點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-penguin-jcb-page 0 1800 True 正卡 1,800 元、附卡 900 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-penguin-jcb-page sunny-penguin-jcb@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 26306957bd3b41c0 official_only 現金紅利 1 點＝1 元、無使用期限。彭大家族旅行社／購物商城加碼 2%（每月上限 300 點）未建。2026-10-31 重新核對官網：補建四大行動支付（LINE Pay、街口、台灣Pay、悠遊付）與 foodpanda／Uber Eats 加碼 4%（限國內新臺幣交易，合併每月上限 300 點）；日本唐吉訶德／大國藥妝登錄加碼 7%（不限名額、活動上限  sunny-penguin-jcb@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 2027 年只建權益手冊寫的基本回饋：國內、海外一般消費 1% 現金紅利。依據是陽信 115/10/30 的「信用卡權益提前公告」：只列出保險、道路救援、停車等調整，「除調整之內容外，其餘權益維持不變」，期限改到 116/12/31。回饋率取自權益手冊（115.01.01 起適用版）。卡片頁的四大行動支付與外送平台加碼 4%、日韓泰加碼 2%、日本指定藥妝加",
         "url": ""
       },
       {
@@ -3255,7 +3255,7 @@
         "name": "陽信 VISA 曜晶卡",
         "issuer": "bank-sunny",
         "summary": "陽信 VISA 曜晶卡",
-        "search": "sunny-shine bank-sunny 陽信 VISA 曜晶卡 credit visa Visa 商務御璽卡 points overseas insurance https://www.sunnybank.com.tw/net/Page/Tmenu/503 https://www.sunnybank.com.tw/net/Page/Tmenu/503 https://www.sunnybank.com.tw/public/share/20211213144457528.png 2026-10-20 points 曜晶紅利 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-shine-page 0 2400 True 正卡 2,400 元、附卡 1,200 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-shine-page sunny-shine@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 5bb573c325ceada8 official_only 曜晶紅利 1 點＝1 元，次期帳單直接折抵消費款，點數效期 6 個月。2026-10-31 重新核對官網：國外 3.1% 是國內基本 0.6%＋國外加碼 2.5%（原標籤寫反，回饋率不變）；保費 1.3% 官網寫行動支付不適用，已限實體卡；一般消費定義另有便利商店消費，已補成排除、電信只排除代繳電信費帳單。停車整類排除：官網除了路邊停車費，也把聯信小額支付平",
+        "search": "sunny-shine bank-sunny 陽信 VISA 曜晶卡 credit visa Visa 商務御璽卡 points overseas insurance https://www.sunnybank.com.tw/net/Page/Tmenu/503 https://www.sunnybank.com.tw/net/Page/Tmenu/503 https://www.sunnybank.com.tw/public/share/20211213144457528.png 2026-10-20 points 曜晶紅利 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-sunny-shine-page 0 2400 True 正卡 2,400 元、附卡 1,200 元；首年免年費，申辦電子帳單或當年度不限金額刷卡一次即免次年年費 official_only src-sunny-shine-page sunny-shine@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 5bb573c325ceada8 official_only 曜晶紅利 1 點＝1 元，次期帳單直接折抵消費款，點數效期 6 個月。2026-10-31 重新核對官網：國外 3.1% 是國內基本 0.6%＋國外加碼 2.5%（原標籤寫反，回饋率不變）；保費 1.3% 官網寫行動支付不適用，已限實體卡；一般消費定義另有便利商店消費，已補成排除、電信只排除代繳電信費帳單。停車整類排除：官網除了路邊停車費，也把聯信小額支付平 sunny-shine@2027 annual 2027 全年 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 2027 年只建權益手冊寫的曜晶紅利：國內一般消費 0.6%、海外消費 2.5%。依據是陽信 115/10/30 的「信用卡權益提前公告」：只列出保險、道路救援、停車等調整，「除調整之內容外，其餘權益維持不變」，期限改到 116/12/31。回饋率取自權益手冊（115.01.01 起適用版）。手冊沒寫「國內 0.6% 再加海外 2.5%」，2026 年卡片頁",
         "url": ""
       },
       {
@@ -3263,7 +3263,7 @@
         "name": "台新 Mercedes-Benz 無限卡",
         "issuer": "bank-taishin",
         "summary": "台新 Mercedes-Benz 無限卡",
-        "search": "taishin-benz-infinite bank-taishin 台新 Mercedes-Benz 無限卡 credit visa 無限卡 points car fuel overseas premium https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg006/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg006/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/BENZ_I_s.png 2026-10-20 限 Mercedes-Benz 車主申辦 points 點亮心意點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-benz-infinite-page 0 10000 正卡 NT$10,000、附卡免年費；點亮心意點數每 3,000 點可折抵正卡年費 5,000 元 official_only src-taishin-benz-infinite-page taishin-benz-infinite@2026q4 custom 2025/5–2027/1 結帳帳單 2025-05-01 2027-01-31 False active 2026-10-19 2026-10-31 2026-11-13 2325ced15715523a official_only 點亮心意點數 1 點＝NT$1（卡片頁）。適用 2025/5/1–2027/1/31 結帳帳單。賓士店內、指定旅遊 3% 本站沒有對應商店，未建。2026-10-31 依官網核對：回饋率與期間正確；指定百貨補上台北101、漢神百貨（麗晶精品本站沒有對應商店），指定旅遊補上雄獅；台新共用不回饋項目建成結構化排除，本卡官網另寫 eTag 自動儲值、汽燃費、牌照稅",
+        "search": "taishin-benz-infinite bank-taishin 台新 Mercedes-Benz 無限卡 credit visa 無限卡 points car fuel overseas premium https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg006/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg006/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/BENZ_I_s.png 2026-10-20 限 Mercedes-Benz 車主申辦 points 點亮心意點數 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-benz-infinite-page 0 10000 正卡 NT$10,000、附卡免年費；點亮心意點數每 3,000 點可折抵正卡年費 5,000 元 official_only src-taishin-benz-infinite-page taishin-benz-infinite@2026q4 custom 2025/5–2028/1 結帳帳單 2025-05-01 2028-01-31 False active 2026-10-19 2026-10-31 2026-12-23 93c011571ae93fcc official_only 點亮心意點數 1 點＝NT$1（卡片頁）。適用 2025/5/1–2027/1/31 結帳帳單。賓士店內、指定旅遊 3% 本站沒有對應商店，未建。2026-10-31 依官網核對：回饋率與期間正確；指定百貨補上台北101、漢神百貨（麗晶精品本站沒有對應商店），指定旅遊補上雄獅；台新共用不回饋項目建成結構化排除，本卡官網另寫 eTag 自動儲值、汽燃費、牌照稅",
         "url": ""
       },
       {
@@ -3279,7 +3279,7 @@
         "name": "台新雙幣信用卡（美元／日圓／歐元）",
         "issuer": "bank-taishin",
         "summary": "台新雙幣信用卡（美元／日圓／歐元）",
-        "search": "taishin-dual-currency bank-taishin 台新雙幣信用卡（美元／日圓／歐元） credit visa 雙幣卡 overseas cashback dual_currency https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg039/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg039/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-052.gif 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-dual-currency-page 0 4500 True 正卡、附卡各 4,500 元；2026/1/1–12/31 新申辦首年免年費；前一持卡年度國內外累計消費每滿 NT$60,000 可折抵 1 卡年費（正附卡合併） official_only src-taishin-dual-currency-page taishin-dual-currency@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 3d8639bbf5b45433 official_only 國外回饋以外幣入帳（美元／日圓／歐元依卡別），本站以新臺幣等值估算；本站國外手續費 1.5% 仍照算（雙幣卡實際以外幣結付，手續費規定以官方為準）。2026-10-31 依官網核對：國內累積 1%（含保險）、國外 2.5% 正確；全聯、大全聯、超商等台新共用不回饋項目原本沒排除，已建成結構化排除；本卡是歐洲實體交易的例外卡別。",
+        "search": "taishin-dual-currency bank-taishin 台新雙幣信用卡（美元／日圓／歐元） credit visa 雙幣卡 overseas cashback dual_currency https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg039/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg039/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-052.gif 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-dual-currency-page 0 4500 True 正卡、附卡各 4,500 元；2026/1/1–12/31 新申辦首年免年費；前一持卡年度國內外累計消費每滿 NT$60,000 可折抵 1 卡年費（正附卡合併） official_only src-taishin-dual-currency-page taishin-dual-currency@2026q4 custom 2026/1/1–2027/12/31 2026-01-01 2027-12-31 False active 2026-10-19 2026-10-31 2026-12-23 c168b1dd476811c8 official_only 國外回饋以外幣入帳（美元／日圓／歐元依卡別），本站以新臺幣等值估算；本站國外手續費 1.5% 仍照算（雙幣卡實際以外幣結付，手續費規定以官方為準）。2026-10-31 依官網核對：國內累積 1%（含保險）、國外 2.5% 正確；全聯、大全聯、超商等台新共用不回饋項目原本沒排除，已建成結構化排除；本卡是歐洲實體交易的例外卡別。2026-12-23：官網公告國",
         "url": ""
       },
       {
@@ -3287,7 +3287,7 @@
         "name": "台新昇恆昌無限卡",
         "issuer": "bank-taishin",
         "summary": "台新昇恆昌無限卡",
-        "search": "taishin-everrich-infinite bank-taishin 台新昇恆昌無限卡 credit visa 無限卡 cashback overseas airline travel premium duty_free https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-cg007.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-everrich-infinite-page 0 25000 False 年費預收：2026/4/1–12/31 下帳者優惠年費正卡 NT$25,000、附卡免年費（限兩張） official_only src-taishin-everrich-infinite-page taishin-everrich-infinite@2026q4 custom 2026/2–12 結帳帳單 2026-02-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 dd91558ef80fe600 official_x2 適用 2026/2/1–12/31 結帳帳單。昇恆昌指定市區店（內湖旗艦店、金湖廣場、澎坊）3% 本站沒有對應商店，未建。部分歐洲國家實體交易仍有回饋。2026-10-31 依官網核對：回饋率正確；航空／旅行社 3% 的上限是「單期帳單」回饋 25,000 元，已從每月改成每期；不回饋項目改照台新共用公告（電信只排除代扣繳、停車只排除路邊停車）；官網寫保費最",
+        "search": "taishin-everrich-infinite bank-taishin 台新昇恆昌無限卡 credit visa 無限卡 cashback overseas airline travel premium duty_free https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-cg007.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-everrich-infinite-page 0 25000 False 年費預收：2026/4/1–2028/12/31 下帳者優惠年費正卡 NT$25,000、附卡免年費（限兩張） official_only src-taishin-everrich-infinite-page taishin-everrich-infinite@2026q4 custom 2026/2/1–2027/3/31 結帳帳單 2026-02-01 2027-03-31 False active 2026-10-19 2026-10-31 2026-12-23 7a0d7b0ce6f8ca3d official_x2 適用 2026/2/1–12/31 結帳帳單。昇恆昌指定市區店（內湖旗艦店、金湖廣場、澎坊）3% 本站沒有對應商店，未建。部分歐洲國家實體交易仍有回饋。2026-10-31 依官網核對：回饋率正確；航空／旅行社 3% 的上限是「單期帳單」回饋 25,000 元，已從每月改成每期；不回饋項目改照台新共用公告（電信只排除代扣繳、停車只排除路邊停車）；官網寫保費最",
         "url": ""
       },
       {
@@ -3295,7 +3295,7 @@
         "name": "台新昇恆昌聯名卡（御璽／白金／普卡）",
         "issuer": "bank-taishin",
         "summary": "台新昇恆昌聯名卡（御璽／白金／普卡）",
-        "search": "taishin-everrich bank-taishin 台新昇恆昌聯名卡（御璽／白金／普卡） credit visa mastercard 御璽卡／白金卡／普卡 cashback overseas travel duty_free https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg009/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg009/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-cg009.png 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-everrich-page 0 3000 True 御璽卡正卡 3,000／附卡 1,500 元；白金卡 1,500／750 元；普卡 300／300 元。2026/1/1–12/31 申辦首年免年費；第 2 年起持卡年度任刷一筆或綁定台新 LINE 官方帳號個人化服務即免次年年費 official_only src-taishin-everrich-page taishin-everrich@2026q4 custom 2026/2/1–12/31 結帳帳單 2026-02-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 以 2026/2/1–12/31 結帳帳單計。各類回饋每期帳單合計上限 2,500 元（正附卡合併）。保費 0.5%（併入上限）本站未另建。昇恆昌指定市區店（內湖旗艦店、金湖廣場、澎坊購物休閒廣場）實體刷卡 2% 本站沒有對應商店，未建成規則。2026-10-31 依官網核對：0.5%／1.5%／2%、每期合計上限 2,500 元正確（現行卡片頁沒寫保費回饋",
+        "search": "taishin-everrich bank-taishin 台新昇恆昌聯名卡（御璽／白金／普卡） credit visa mastercard 御璽卡／白金卡／普卡 cashback overseas travel duty_free https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg009/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg009/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-cg009.png 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-everrich-page 0 3000 True 御璽卡正卡 3,000／附卡 1,500 元；白金卡 1,500／750 元；普卡 300／300 元。2026/1/1–2027/12/31 申辦首年免年費；第 2 年起持卡年度任刷一筆或綁定台新 LINE 官方帳號個人化服務即免次年年費 official_only src-taishin-everrich-page taishin-everrich@2026q4 custom 2026/2/1–2027/3/31 結帳帳單 2026-02-01 2027-03-31 False active 2026-10-19 2026-10-31 official_only 以 2026/2/1–12/31 結帳帳單計。各類回饋每期帳單合計上限 2,500 元（正附卡合併）。保費 0.5%（併入上限）本站未另建。昇恆昌指定市區店（內湖旗艦店、金湖廣場、澎坊購物休閒廣場）實體刷卡 2% 本站沒有對應商店，未建成規則。2026-10-31 依官網核對：0.5%／1.5%／2%、每期合計上限 2,500 元正確（現行卡片頁沒寫保費回饋",
         "url": ""
       },
       {
@@ -3319,7 +3319,7 @@
         "name": "台新 Gogoro Rewards 聯名卡",
         "issuer": "bank-taishin",
         "summary": "台新 Gogoro Rewards 聯名卡",
-        "search": "taishin-gogoro bank-taishin 台新 Gogoro Rewards 聯名卡 credit visa VISA 卡 points ev https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg042/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg042/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/personal/credit/intro/overview/cg042/Gogoro_Reward_Credit_Card_Metal_RGB.png 2026-10-20 partner_points Gogoro Smart Points True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-gogoro-page 0 4500 True 正附卡年費各 4,500 元；2026/12/31 前申辦首年免年費，使用電子／行動帳單免年費；次年起三擇一（數位帳單、台新帳戶自扣、年消費滿 6 萬元） official_only src-taishin-gogoro-page gogoro_task 指定任務 當期帳單同時設定台新帳戶自動扣繳卡費並使用數位帳單，且在結帳日 3 個工作天前設定完成。 once taishin-gogoro@2026q4 half_year 2026/7/1–12/31 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付）。該公告列此卡為歐洲實體商店的例外回饋卡別，故不排除。Gogoro Smart Points 官方沒有公布 1 點值多少元，本站只用點數表示、不排名。電池資費最高 4%、GoShare 15%（每月上限 500 點）",
+        "search": "taishin-gogoro bank-taishin 台新 Gogoro Rewards 聯名卡 credit visa VISA 卡 points ev https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg042/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg042/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/personal/credit/intro/overview/cg042/Gogoro_Reward_Credit_Card_Metal_RGB.png 2026-10-20 partner_points Gogoro Smart Points True 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-gogoro-page 0 4500 True 正附卡年費各 4,500 元；2026/12/31 前申辦首年免年費，使用電子／行動帳單免年費；次年起三擇一（數位帳單、台新帳戶自扣、年消費滿 6 萬元） official_only src-taishin-gogoro-page gogoro_task 指定任務 當期帳單同時設定台新帳戶自動扣繳卡費並使用數位帳單，且在結帳日 3 個工作天前設定完成。 once taishin-gogoro@2026q4 custom 2026/7/1–2027/6/30 2026-07-01 2027-06-30 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付）。該公告列此卡為歐洲實體商店的例外回饋卡別，故不排除。Gogoro Smart Points 官方沒有公布 1 點值多少元，本站只用點數表示、不排名。電池資費最高 4%、GoShare 15%（每月上限 500 點）",
         "url": ""
       },
       {
@@ -3343,7 +3343,7 @@
         "name": "台新玫瑰卡（指定套餐）",
         "issuer": "bank-taishin",
         "summary": "台新玫瑰卡（指定套餐）",
-        "search": "taishin-rose bank-taishin 台新玫瑰卡（指定套餐） credit visa mastercard jcb 御璽卡／鈦金卡／晶緻卡等 points insurance dining telecom https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg013/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg013/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2018/createCard/NEW20221102_a-216x130-043.gif 2026-10-20 points 台新Point（信用卡） 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-rose-page 0 3000 御璽卡／鈦金卡正卡 3,000、附卡 1,500 元；晶緻卡／白金卡正卡 1,500、附卡 750 元；金卡／普卡 300 元。2026 年任刷一筆或完成台新 LINE 官方帳號個人化綁定即免 2026 年年費 official_only src-taishin-rose-page taishin-rose@2026q4 custom 2026/2–2027/1 結帳帳單 2026-02-01 2027-01-31 False active 2026-10-19 2026-10-31 official_only 本頁是「指定套餐」方案（2021/8/31 後申辦都是這個方案）；「自由選」方案只適用 2021/8/31 前申辦並選擇自由選的卡友，本站未建。台新Point 1 點＝1 元（卡片頁）。保費不列入一般消費、也不併入 1,500 點上限。2026-10-31 依官網核對：回饋率、1,500 點上限、期間正確。加碼門檻是當期「指定加碼類別」新增消費滿 3 萬（不",
+        "search": "taishin-rose bank-taishin 台新玫瑰卡（指定套餐） credit visa mastercard jcb 御璽卡／鈦金卡／晶緻卡等 points insurance dining telecom https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg013/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg013/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2018/createCard/NEW20221102_a-216x130-043.gif 2026-10-20 points 台新Point（信用卡） 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-rose-page 0 3000 御璽卡／鈦金卡正卡 3,000、附卡 1,500 元；晶緻卡／白金卡正卡 1,500、附卡 750 元；金卡／普卡 300 元。2026 年任刷一筆或完成台新 LINE 官方帳號個人化綁定即免 2026 年年費 official_only src-taishin-rose-page taishin-rose@2026q4 custom 2026/2–2028/1 結帳帳單 2026-02-01 2028-01-31 False active 2026-10-19 2026-10-31 official_only 本頁是「指定套餐」方案（2021/8/31 後申辦都是這個方案）；「自由選」方案只適用 2021/8/31 前申辦並選擇自由選的卡友，本站未建。台新Point 1 點＝1 元（卡片頁）。保費不列入一般消費、也不併入 1,500 點上限。2026-10-31 依官網核對：回饋率、1,500 點上限、期間正確。加碼門檻是當期「指定加碼類別」新增消費滿 3 萬（不",
         "url": ""
       },
       {
@@ -3351,7 +3351,7 @@
         "name": "台新 SKM Park Outlets 聯名卡",
         "issuer": "bank-taishin",
         "summary": "台新 SKM Park Outlets 聯名卡",
-        "search": "taishin-skm-park bank-taishin 台新 SKM Park Outlets 聯名卡 credit visa jcb 御璽卡／晶緻卡 cashback outlet rail https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg043/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg043/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/043_639x1011_20221130.gif 2026-10-20 contain 官方卡面為直式，整張置中顯示 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-park-page 0 3000 True 御璽卡／晶緻卡正卡 3,000、附卡 1,500 元；新卡首年免年費，2026 年任刷一筆或申請電子／行動簡訊帳單免年費 official_only src-taishin-skm-park-page taishin-skm-park@2026q4 custom 2026/7–12 結帳帳單 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。適用 2026/7–12 信用卡結帳帳單。第二份官方文件＝台新「信用卡權益不回饋項目」公告。",
+        "search": "taishin-skm-park bank-taishin 台新 SKM Park Outlets 聯名卡 credit visa jcb 御璽卡／晶緻卡 cashback outlet rail https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg043/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg043/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/043_639x1011_20221130.gif 2026-10-20 contain 官方卡面為直式，整張置中顯示 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-park-page 0 3000 True 御璽卡／晶緻卡正卡 3,000、附卡 1,500 元；新卡首年免年費，2026、2027 年任刷一筆或申請電子／行動簡訊帳單免年費 official_only src-taishin-skm-park-page taishin-skm-park@2026q4 custom 2026/7–2027/6 結帳帳單 2026-07-01 2027-06-30 False active 2026-10-19 2026-10-31 official_x2 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。適用 2026/7–12 信用卡結帳帳單。第二份官方文件＝台新「信用卡權益不回饋項目」公告。2026-12-23：官網公告回饋期間延到 2027/6/30，回饋率、門檻與上限不變。",
         "url": ""
       },
       {
@@ -3359,7 +3359,7 @@
         "name": "台新新光三越聯名卡",
         "issuer": "bank-taishin",
         "summary": "台新新光三越聯名卡",
-        "search": "taishin-skm-std bank-taishin 台新新光三越聯名卡 credit visa mastercard 御璽／鈦金／白金／金／普卡 department points https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg008/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg008/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-010.gif 2026-10-20 points 台新Point(信用卡) 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-std-page 0 3000 鈦金／御璽正卡 3,000、附卡 1,500 元；白金 1,500／750 元；金卡 300／300 元；2026 年持卡任刷一筆或綁定台新 LINE 官方帳號即免 2026 年年費 official_only src-taishin-skm-std-page taishin-skm-std@2026q4 annual 2026 結帳帳單 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。台新Point 1 點＝1 元（台新權益頁）。週五～日在新光三越百貨店內（不含 SKM Park Outlets、台北車站店）御璽／鈦金卡加碼 0.7%（每期上限 1,000 點）、白金／金／普卡加碼 0",
+        "search": "taishin-skm-std bank-taishin 台新新光三越聯名卡 credit visa mastercard 御璽／鈦金／白金／金／普卡 department points https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg008/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg008/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-010.gif 2026-10-20 points 台新Point(信用卡) 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-std-page 0 3000 鈦金／御璽正卡 3,000、附卡 1,500 元；白金 1,500／750 元；金卡 300／300 元；2026、2027 年持卡任刷一筆或綁定台新 LINE 官方帳號即免當年年費 official_only src-taishin-skm-std-page taishin-skm-std@2026q4 custom 2026/1/1–2027/6/30 結帳帳單 2026-01-01 2027-06-30 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。台新Point 1 點＝1 元（台新權益頁）。週五～日在新光三越百貨店內（不含 SKM Park Outlets、台北車站店）御璽／鈦金卡加碼 0.7%（每期上限 1,000 點）、白金／金／普卡加碼 0",
         "url": ""
       },
       {
@@ -3367,7 +3367,7 @@
         "name": "台新 新光三越聯名卡（無限／世界卡）",
         "issuer": "bank-taishin",
         "summary": "台新 新光三越聯名卡（無限／世界卡）",
-        "search": "taishin-skm bank-taishin 台新 新光三越聯名卡（無限／世界卡） credit visa mastercard 無限卡／世界卡 department points https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-009.gif 2026-10-20 points 台新Point（信用卡） 本頁未寫台新Point 折抵價值；本站以 1 點＝1 元估算，標示 ⚠️。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-page 0 4500 True 無限／世界卡正卡、附卡各 4,500 元；2026/12/31 前首次申辦首年免年費，次年起持卡年度消費滿 30 萬元可減免一張正卡年費（正附卡合併，每 30 萬減免一張） official_only src-taishin-skm-page taishin-skm@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。官網目前只列無限／世界卡；舊的御璽／鈦金／白金卡權益另頁。台新Point 折抵價值官網沒在本頁寫明，本站以 1 點＝1 元估算。週年慶加碼（最高 21%）未建。",
+        "search": "taishin-skm bank-taishin 台新 新光三越聯名卡（無限／世界卡） credit visa mastercard 無限卡／世界卡 department points https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/c-250x190-009.gif 2026-10-20 points 台新Point（信用卡） 本頁未寫台新Point 折抵價值；本站以 1 點＝1 元估算，標示 ⚠️。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-skm-page 0 4500 True 無限／世界卡正卡、附卡各 4,500 元；2027/12/31 前首次申辦首年免年費，次年起持卡年度消費滿 30 萬元可減免一張正卡年費（正附卡合併，每 30 萬減免一張） official_only src-taishin-skm-page taishin-skm@2026q4 custom 2026/1/1–2027/12/31 結帳帳單 2026-01-01 2027-12-31 False active 2026-10-19 2026-10-31 official_only 2026-10-31 依台新「信用卡權益不回饋項目」公告補建一般消費排除（媒體服務、全聯／大全聯、超商、代扣繳、稅費、儲值、路邊停車、小額支付、歐洲實體）。官網目前只列無限／世界卡；舊的御璽／鈦金／白金卡權益另頁。台新Point 折抵價值官網沒在本頁寫明，本站以 1 點＝1 元估算。週年慶加碼（最高 21%）未建。2026-12-23：官網公告一般消費 0.",
         "url": ""
       },
       {
@@ -3375,7 +3375,7 @@
         "name": "台新太陽卡（指定套餐）",
         "issuer": "bank-taishin",
         "summary": "台新太陽卡（指定套餐）",
-        "search": "taishin-sun bank-taishin 台新太陽卡（指定套餐） credit visa mastercard jcb 御璽卡／鈦金卡／晶緻卡等 points insurance dining telecom https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg012/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg012/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/freegifmaker.me_2hyiN.gif 2026-10-20 points 台新Point（信用卡） 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-sun-page 0 3000 御璽卡／鈦金卡正卡 3,000、附卡 1,500 元；晶緻卡／白金卡正卡 1,500、附卡 750 元；金卡／普卡 300 元。2026 年任刷一筆或完成台新 LINE 官方帳號個人化綁定即免 2026 年年費 official_only src-taishin-sun-page taishin-sun@2026q4 custom 2026/2–2027/1 結帳帳單 2026-02-01 2027-01-31 False active 2026-10-19 2026-10-31 official_only 本頁是「指定套餐」方案（2021/8/31 後申辦都是這個方案）；「自由選」方案只適用 2021/8/31 前申辦並選擇自由選的卡友，本站未建。台新Point 1 點＝1 元（卡片頁）。保費不列入一般消費、也不併入 1,500 點上限。2026-10-31 依官網核對：回饋率、1,500 點上限、期間正確。加碼門檻是當期「指定加碼類別」新增消費滿 3 萬（不",
+        "search": "taishin-sun bank-taishin 台新太陽卡（指定套餐） credit visa mastercard jcb 御璽卡／鈦金卡／晶緻卡等 points insurance dining telecom https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg012/card0001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg012/card0001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/freegifmaker.me_2hyiN.gif 2026-10-20 points 台新Point（信用卡） 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-sun-page 0 3000 御璽卡／鈦金卡正卡 3,000、附卡 1,500 元；晶緻卡／白金卡正卡 1,500、附卡 750 元；金卡／普卡 300 元。2026 年任刷一筆或完成台新 LINE 官方帳號個人化綁定即免 2026 年年費 official_only src-taishin-sun-page taishin-sun@2026q4 custom 2026/2–2028/1 結帳帳單 2026-02-01 2028-01-31 False active 2026-10-19 2026-10-31 official_only 本頁是「指定套餐」方案（2021/8/31 後申辦都是這個方案）；「自由選」方案只適用 2021/8/31 前申辦並選擇自由選的卡友，本站未建。台新Point 1 點＝1 元（卡片頁）。保費不列入一般消費、也不併入 1,500 點上限。2026-10-31 依官網核對：回饋率、1,500 點上限、期間正確。加碼門檻是當期「指定加碼類別」新增消費滿 3 萬（不",
         "url": ""
       },
       {
@@ -3383,7 +3383,7 @@
         "name": "台新財富無限卡",
         "issuer": "bank-taishin",
         "summary": "台新財富無限卡",
-        "search": "taishin-wealth-infinite bank-taishin 台新財富無限卡 credit visa 無限卡 cashback overseas insurance premium https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg004/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg004/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/c-250x190-003.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-wealth-infinite-page 0 10000 正卡 NT$10,000、附卡免年費（2026 年收費標準） official_only src-taishin-wealth-infinite-page wm 財管會員（翡翠以上） 中小企業私人銀行／私人銀行／翡翠／金鑽／千萬會員。 std 其他持卡人 非財管會員或尊爵、富裕、樂活雲、幸福雲。 taishin-wealth-infinite@2026q4 custom 2025/1–2027/1 結帳帳單 2025-01-01 2027-01-31 False active 2026-10-19 2026-10-31 2026-11-13 f3728e5f0c3a596f official_x2 適用 2025/1/1–2027/1/31 結帳帳單，當期帳單直接折抵。部分歐洲國家實體交易仍有回饋（台新不回饋項目公告的例外卡別）。2026-10-31 依官網核對：國內 0.3%、國外 1.8%、保費 1.3%／1.2% 正確；不回饋項目改照台新共用公告（電信只排除代扣繳、停車只排除路邊停車、三商美邦保費不回饋）。",
+        "search": "taishin-wealth-infinite bank-taishin 台新財富無限卡 credit visa 無限卡 cashback overseas insurance premium https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg004/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg004/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/c-250x190-003.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-taishin-wealth-infinite-page 0 10000 正卡 NT$10,000、附卡免年費（2026、2027 年收費標準相同） official_only src-taishin-wealth-infinite-page wm 財管會員（翡翠以上） 中小企業私人銀行／私人銀行／翡翠／金鑽／千萬會員。 std 其他持卡人 非財管會員或尊爵、富裕、樂活雲、幸福雲。 taishin-wealth-infinite@2026q4 custom 2025/1–2027/1 結帳帳單 2025-01-01 2027-01-31 True active 2026-10-19 2026-10-31 2026-11-13 f3728e5f0c3a596f official_x2 適用 2025/1/1–2027/1/31 結帳帳單，當期帳單直接折抵。部分歐洲國家實體交易仍有回饋（台新不回饋項目公告的例外卡別）。2026-10-31 依官網核對：國內 0.3%、國外 1.8%、保費 1.3%／1.2% 正確；不回饋項目改照台新共用公告（電信只排除代扣繳、停車只排除路邊停車、三商美邦保費不回饋）。 taishin-wealth-infinite@2027 custom 2027/2–2028/1 結帳帳單 2027-02-01 2028-01-31 False announced 2026-12-23 2026-12-23 official_only 官網公告 2027/1/1–2028/1/31 結帳帳單：國內 0.3%、國外 1.8%、保費 1.3%／1.2%，和前一期相同；2027 年 1 月的帳單仍算在前一期。保費 1.3% 的會員名單少了中小企業私人銀行，樂活雲、幸福雲也不再列。部分歐洲國家實體交易仍有回饋。",
         "url": ""
       },
       {
@@ -3399,7 +3399,7 @@
         "name": "臺企 北港朝天宮認同卡",
         "issuer": "bank-tbb",
         "summary": "臺企 北港朝天宮認同卡",
-        "search": "tbb-chaotiangong bank-tbb 臺企 北港朝天宮認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/chaotiangong-creditcard-ipass-standard3x.png?sc_lang=zh-tw&hash=75B2D5FB95966B4A8E90C1E6D057C 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-chaotiangong-page 卡片頁與現金回饋頁都沒寫年費金額（「信用卡費用說明」連結讀不到），本站留空 official_only src-tbb-chaotiangong-page tbb-chaotiangong@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.275% 給北港朝天宮（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列",
+        "search": "tbb-chaotiangong bank-tbb 臺企 北港朝天宮認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/chaotiangong-creditcard-ipass-standard3x.png?sc_lang=zh-tw&hash=75B2D5FB95966B4A8E90C1E6D057C 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-chaotiangong-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元，第一年免年費，次年起有消費紀錄即免年費；普卡享免年費優惠；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-chaotiangong-page src-tbb-rates-fees tbb-chaotiangong@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.275% 給北港朝天宮（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列",
         "url": ""
       },
       {
@@ -3415,7 +3415,7 @@
         "name": "臺企 永續生活悠遊卡",
         "issuer": "bank-tbb",
         "summary": "臺企 永續生活悠遊卡",
-        "search": "tbb-greenlife-easy bank-tbb 臺企 永續生活悠遊卡 credit 悠遊聯名卡 cashback easycard green https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-easy-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-easy-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/artfun-easy-creditcard3x.png?iar=0&hash=74F03D89BAF2E2DA26B97AFEB5553CD0 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-greenlife-easy-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-greenlife-easy-page src-tbb-rates-fees tbb_hokii_autopay Hokii 數位會員＋臺企數位帳戶自動扣繳 加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。 once tbb-greenlife-easy@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 fda781139dc0ce54 official_x2 綠色通路 10%（2026/10/16–11/25 需登錄、上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官",
+        "search": "tbb-greenlife-easy bank-tbb 臺企 永續生活悠遊卡 credit 悠遊聯名卡 cashback easycard green https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-easy-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-easy-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/artfun-easy-creditcard3x.png?iar=0&hash=74F03D89BAF2E2DA26B97AFEB5553CD0 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-greenlife-easy-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-greenlife-easy-page src-tbb-rates-fees tbb_hokii_autopay Hokii 數位會員＋臺企數位帳戶自動扣繳 加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。 once tbb-greenlife-easy@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-12-23 d819c33e0d45d96d official_x2 綠色通路 10%（2026/10/16–11/25 需登錄、上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官 tbb-greenlife-easy@2027 annual 2027/1/1–12/31 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 官網 Hokii 數位會員活動期間 2026/7/1–2027/12/31，活動內容寫原卡片權益國外 1.5%、國內 0.5% 無上限，加上 Hokii 加碼最高 1%。同一頁「一般消費回饋」段落只寫到 2026/12/31，本版的基本回饋依 Hokii 活動段落。台灣Pay 掃碼加碼、綠色通路、新戶行動支付加碼、高鐵購票優惠 2027 年還沒公告（Hoki",
         "url": ""
       },
       {
@@ -3423,7 +3423,7 @@
         "name": "臺企 永續生活一卡通卡",
         "issuer": "bank-tbb",
         "summary": "臺企 永續生活一卡通卡",
-        "search": "tbb-greenlife-ipass bank-tbb 臺企 永續生活一卡通卡 credit 一卡通聯名卡 cashback ipass green https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard.png?sc_lang=zh-tw&hash=A5CF7EE84A8294AD18BEDFF4DF222F57 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-greenlife-ipass-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元，第一年免年費，次年起有消費紀錄即免年費；普卡享免年費優惠；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-greenlife-ipass-page src-tbb-rates-fees tbb_hokii_autopay Hokii 數位會員＋臺企數位帳戶自動扣繳 加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。 once tbb-greenlife-ipass@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 fda781139dc0ce54 official_x2 綠色交通 10%（每戶每月加碼上限 300 元）、綠色通路 10%（需登錄）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網",
+        "search": "tbb-greenlife-ipass bank-tbb 臺企 永續生活一卡通卡 credit 一卡通聯名卡 cashback ipass green https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/greenlife-ipass-creditcard.png?sc_lang=zh-tw&hash=A5CF7EE84A8294AD18BEDFF4DF222F57 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-greenlife-ipass-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元，第一年免年費，次年起有消費紀錄即免年費；普卡享免年費優惠；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-greenlife-ipass-page src-tbb-rates-fees tbb_hokii_autopay Hokii 數位會員＋臺企數位帳戶自動扣繳 加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。 once tbb-greenlife-ipass@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-12-23 d819c33e0d45d96d official_x2 綠色交通 10%（每戶每月加碼上限 300 元）、綠色通路 10%（需登錄）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網 tbb-greenlife-ipass@2027 annual 2027/1/1–12/31 2027-01-01 2027-12-31 False announced 2026-12-23 2026-12-23 official_only 官網 Hokii 數位會員活動期間 2026/7/1–2027/12/31，活動內容寫原卡片權益國外 1.5%、國內 0.5% 無上限，加上 Hokii 加碼最高 1%。同一頁「一般消費回饋」段落只寫到 2026/12/31，本版的基本回饋依 Hokii 活動段落。台灣Pay 掃碼加碼、綠色通路、新戶行動支付加碼、高鐵購票優惠 2027 年還沒公告（Hoki",
         "url": ""
       },
       {
@@ -3447,7 +3447,7 @@
         "name": "臺企 宮廟認同卡",
         "issuer": "bank-tbb",
         "summary": "臺企 宮廟認同卡",
-        "search": "tbb-temple bank-tbb 臺企 宮廟認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-temple-page 卡片頁與現金回饋頁都沒寫年費金額（「信用卡費用說明」連結讀不到），本站留空 official_only src-tbb-temple-page tbb-temple@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.25% 給宮廟（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消",
+        "search": "tbb-temple bank-tbb 臺企 宮廟認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-temple-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-temple-page src-tbb-rates-fees tbb-temple@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.25% 給宮廟（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消",
         "url": ""
       },
       {
@@ -3583,7 +3583,7 @@
         "name": "合庫 臺北商業大學認同卡",
         "issuer": "bank-tcb",
         "summary": "合庫 臺北商業大學認同卡",
-        "search": "tcb-ntub bank-tcb 合庫 臺北商業大學認同卡 credit mastercard 鈦金卡／鈦金悠遊卡 cashback insurance fuel supermarket https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/cooperative07 https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/cooperative07 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tcb-ntub-page 0 0 免年費（卡片頁） official_only src-tcb-ntub-page tcb-ntub@2026q4 custom 常態權益（官網未寫期限） 2026-10-19 False active 2026-10-19 2026-10-31 official_x2 依當月一般消費總額決定 0.3% 或 0.5%，每月回饋上限 1,000 元；卡片頁沒寫國外，本站只建國內。各加碼的上限依卡片頁。第二份官方文件＝現金回饋說明頁（排除項目）。 2026-10-31 依合庫現金回饋說明頁補建不回饋項目：停車費、各類醫療費用、聯信小額支付平台、icash Pay 超商消費（以及稅費、代扣繳、儲值）。",
+        "search": "tcb-ntub bank-tcb 合庫 臺北商業大學認同卡 credit mastercard 鈦金卡／鈦金悠遊卡 cashback insurance fuel supermarket https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/cooperative07 https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/cooperative07 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tcb-ntub-page 0 0 免年費（卡片頁） official_only src-tcb-ntub-page tcb-ntub@2026q4 custom 常態權益（官網未寫期限） 2026-10-19 False active 2026-10-19 2026-10-31 2026-12-23 41d7358e9114d3c0 official_x2 依當月一般消費總額決定 0.3% 或 0.5%，每月回饋上限 1,000 元；卡片頁沒寫國外，本站只建國內。各加碼的上限依卡片頁。第二份官方文件＝現金回饋說明頁（排除項目）。 2026-10-31 依合庫現金回饋說明頁補建不回饋項目：停車費、各類醫療費用、聯信小額支付平台、icash Pay 超商消費（以及稅費、代扣繳、儲值）。",
         "url": ""
       },
       {
@@ -3687,7 +3687,7 @@
         "name": "聯邦 吉鶴卡",
         "issuer": "bank-ubot",
         "summary": "聯邦 吉鶴卡",
-        "search": "ubot-jiho bank-ubot 聯邦 吉鶴卡 credit jcb JCB 卡 japan overseas https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/JST59.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-jiho-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 1 萬元或 10 次免年費。 official_only src-ubot-jiho-page ubot-jiho@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 2f9ff32d1c477643 official_only 官方卡片頁注意事項寫明原權益：國內一般消費 1%（新臺幣請款）、日幣請款的一般消費 2.5%、其他外幣 1%，都沒有上限。嚴選日系名店（DAISO、日藥本舖、松本清、UNIQLO、GU 等）加碼 4%（每月上限 500 元，限實體卡與感應交易）已建成規則（QA r10）；UNIQLO／GU 只限官網列出的門市與網路商店，日藥本舖百貨店、DAISO 線上與店中",
+        "search": "ubot-jiho bank-ubot 聯邦 吉鶴卡 credit jcb JCB 卡 japan overseas https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/JST59.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-jiho-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 1 萬元或 10 次免年費。 official_only src-ubot-jiho-page ubot-jiho-welcome-2026q4 新戶首刷好禮：刷卡金最高 650 元 2026-10-01 2027-03-31 1 核卡後 30 日內國內消費滿 5,000 元送 650 元（滿 1,288 元送 300 元），擇優回饋一次 5000 30 限新戶。卡片頁這一段沒寫新戶定義，以聯邦活動辦法為準。 src-ubot-jiho-page ubot-jiho@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 2f9ff32d1c477643 official_only 官方卡片頁注意事項寫明原權益：國內一般消費 1%（新臺幣請款）、日幣請款的一般消費 2.5%、其他外幣 1%，都沒有上限。嚴選日系名店（DAISO、日藥本舖、松本清、UNIQLO、GU 等）加碼 4%（每月上限 500 元，限實體卡與感應交易）已建成規則（QA r10）；UNIQLO／GU 只限官網列出的門市與網路商店，日藥本舖百貨店、DAISO 線上與店中",
         "url": ""
       },
       {
@@ -4709,7 +4709,7 @@
         "name": "永豐 55688 聯名卡 新戶加碼禮：連續 6 個月 55688 APP 綁卡交易加碼 10% T Points（未計入排名）",
         "issuer": "",
         "summary": "永豐 55688 聯名卡新戶在 55688 APP 綁卡付款，連續 6 個月加碼 10% T Points（每月上限 100 點）；只列為新戶優惠，不計入排名。",
-        "search": "sinopac-55688-new-app10-2026h2 永豐 55688 聯名卡 新戶加碼禮：連續 6 個月 55688 APP 綁卡交易加碼 10% T Points（未計入排名） new_customer bank-sinopac sinopac-55688 credit 活動期間申辦 55688 聯名卡的新戶；需用 55688 APP 即時綁卡功能綁定本人帳號。 custom 2026/7/1–12/31 申辦（連續 6 個月） 2026-07-01 2026-12-31 active False 每卡戶每月回饋上限 100 T Points，連續 6 個月；實際回饋期間會延續到 2026/12/31 之後，本站只列活動期間。 unknown 這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。 app10 新戶 55688 APP 綁卡交易 連續 6 個月加碼 10% T Points merchant new_customer 1000 True 100 month 限 55688 APP 內即時綁卡交易，非 APP 綁卡交易不回饋；T Points 以 1 點約 1 元估算。 100 1000 T Points，每月消費於次次月回饋。 永豐 55688 聯名卡新戶在 55688 APP 綁卡付款，連續 6 個月加碼 10% T Points（每月上限 100 點）；只列為新戶優惠，不計入排名。 src-sinopac-55688-page official_only 2026-11-04 2026-11-04",
+        "search": "sinopac-55688-new-app10-2026h2 永豐 55688 聯名卡 新戶加碼禮：連續 6 個月 55688 APP 綁卡交易加碼 10% T Points（未計入排名） new_customer bank-sinopac sinopac-55688 credit 活動期間申辦 55688 聯名卡的新戶；需用 55688 APP 即時綁卡功能綁定本人帳號。 custom 2026/7/1–2027/6/30 申辦（連續 6 個月） 2026-07-01 2027-06-30 active False 每卡戶每月回饋上限 100 T Points，連續 6 個月；實際回饋期間會延續到活動期間之後，本站只列活動期間。 unknown 這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。 app10 新戶 55688 APP 綁卡交易 連續 6 個月加碼 10% T Points merchant new_customer 1000 True 100 month 限 55688 APP 內即時綁卡交易，非 APP 綁卡交易不回饋；T Points 以 1 點約 1 元估算。 100 1000 T Points，每月消費於次次月回饋。 永豐 55688 聯名卡新戶在 55688 APP 綁卡付款，連續 6 個月加碼 10% T Points（每月上限 100 點）；只列為新戶優惠，不計入排名。 src-sinopac-55688-page src-sinopac-55688-r10-20261223 official_only 2026-11-04 2026-11-04",
         "url": ""
       },
       {
@@ -4862,6 +4862,30 @@
         "issuer": "",
         "summary": "2026 年第四季登錄後，用聯邦信用卡付 Netflix、Spotify、ChatGPT、Claude 等指定訂閱，不限金額 5% 刷卡金，每月最多 100 元；當月一般消費滿 8,000 元升級 10%，每月最多 200 元。",
         "search": "ubot-subscriptions-2026q4 聯邦信用卡 指定影音串流、遊戲、AI 訂閱 登錄享 5%（達標 10%） bonus bank-ubot credit 聯邦銀行信用卡持卡人登錄即可，正附卡合併計算。 quarter 2026Q4 2026-10-01 2026-12-31 active True 2026-10-20T15:00+08:00 2026-10-31T23:59+08:00 5000 10 月開放 5,000 名 2026-11-20T15:00+08:00 2026-11-30T23:59+08:00 3000 11 月開放 3,000 名 2026-12-20T15:00+08:00 2026-12-31T23:59+08:00 2000 12 月開放 2,000 名 總限量 1 萬名；從登錄當月起都有資格，不用每月登錄。 stacks 刷卡金另外發，和卡片本身的回饋分開。 sub5 指定數位訂閱 加碼 5% merchant 500 True 100 month 指定通路：Netflix、Disney+、愛奇藝、YouTube、Spotify、KKBOX、LINE TV（含 KKTV）、Steam、PlayStation Plus、Nintendo Switch Online、ChatGPT、Canva、Claude、Perplexity、Gemini、Gamma、Notion、Speak AI，帳單上要能看出通路名 100 2000 sub10-upgrade 當月一般消費滿 8,000 元：指定數位訂閱再加 5%（合計 10%） merchant 500 adds 當月一般消費累積滿8,000元 指定數位訂閱消費 回饋升級至 10% 刷卡金 （每戶最高贈200元/月） src-ubot-sub-2026q4 True 8000 100 month 升級後合計 10%，每月最多 200 元（基本 5% 的 100 元加上這條的 100 元）。 100 2000 刷卡金，消費月的次月底前回饋到正卡人帳戶。 2026 年第四季登錄後，用聯邦信用卡付 Netflix、Spotify、ChatGPT、Claude 等指定訂閱，不限金額 5% 刷卡金，每月最多 100 元；當月一般消費滿 8,000 元升級 10%，每月最多 200 元。 src-ubot-sub-2026q4 official_only 2026-10-22 2026-10-31",
+        "url": ""
+      },
+      {
+        "id": "cathay-cube-dining-2027",
+        "name": "國泰 CUBE 卡 月月美食家 5% 券、大美食家 1,000 點",
+        "issuer": "",
+        "summary": "2027 全年，Level 2、Level 3 正卡人單月國內餐廳刷滿 1 萬元，會拿到一張 5% 加碼券（上限 150 點）。累計 3 個月達標，指定 20 家餐廳單筆刷滿 5,000 元再回 1,000 點一次。不含百貨、飯店、商場內的餐廳。券是之後消費才用得到，本站不計入排名。",
+        "search": "cathay-cube-dining-2027 國泰 CUBE 卡 月月美食家 5% 券、大美食家 1,000 點 perk bank-cathay cathay-cube credit annual 2027 2027-01-01 2027-12-31 announced False stacks 月月美食家：國內餐廳（不含外送）加碼 5% 券 1 張，回饋上限 150 點小樹點；另可兌換專場體驗 限 Level 2／3；單月國內餐廳消費累積滿 1 萬元，次月取得 大美食家：指定 20 家餐廳單筆滿 5,000 元回饋 1,000 點小樹點，活動期間限一次 限 Level 2／3；累計 3 個月達成月月美食家（不用連續） 2027 全年，Level 2、Level 3 正卡人單月國內餐廳刷滿 1 萬元，會拿到一張 5% 加碼券（上限 150 點）。累計 3 個月達標，指定 20 家餐廳單筆刷滿 5,000 元再回 1,000 點一次。不含百貨、飯店、商場內的餐廳。券是之後消費才用得到，本站不計入排名。 src-cathay-cube-dining2027-20261223 src-cathay-cube-list-model-r11-20261223 official_only 2026-12-23 2026-12-23",
+        "url": ""
+      },
+      {
+        "id": "sinopac-dual-currency-newcard-pay-2pct-2027h1",
+        "name": "永豐幣倍卡 新申辦優惠：Apple Pay／Google Pay 月月加碼 2%（未計入排名）",
+        "issuer": "",
+        "summary": "2027 上半年新申辦幣倍卡，用 Apple Pay／Google Pay 付款每月加碼 2%（每月上限 200 元）；只列為新申辦優惠，不計入排名。",
+        "search": "sinopac-dual-currency-newcard-pay-2pct-2027h1 永豐幣倍卡 新申辦優惠：Apple Pay／Google Pay 月月加碼 2%（未計入排名） new_customer bank-sinopac sinopac-dual-currency credit 2027/1/1–6/30 申辦幣倍卡者都算新申辦（含永豐信用卡新戶、既有卡友，及既有幣倍卡友加辦不同幣別）。 custom 2027/1/1–6/30 2027-01-01 2027-06-30 announced False 每正卡持卡人（三種幣別合併）每消費月份回饋上限 200 元，於次次月第一個營業日發放。 unknown 這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。 pay2 新申辦 Apple Pay／Google Pay 一般消費加碼 2% wallet new_customer 200 True 200 month 詳細注意事項請看永豐銀行官網公告。 200 10000 現金回饋，次次月第一個營業日發放。 2027 上半年新申辦幣倍卡，用 Apple Pay／Google Pay 付款每月加碼 2%（每月上限 200 元）；只列為新申辦優惠，不計入排名。 src-sinopac-dual-currency-dawho-20261223b official_only 2026-12-23 2026-12-23",
+        "url": ""
+      },
+      {
+        "id": "sinopac-new-mobilepay-20pct-2027h1",
+        "name": "永豐 DAWHO／幣倍 新戶優惠：核卡後 30 日綁定行動支付最高 20% 刷卡金（未計入排名）",
+        "issuer": "",
+        "summary": "2027 上半年永豐 DAWHO、幣倍卡新戶在核卡後 30 日內用行動支付付款，最高 20% 刷卡金（上限 500 元、限量）。",
+        "search": "sinopac-new-mobilepay-20pct-2027h1 永豐 DAWHO／幣倍 新戶優惠：核卡後 30 日綁定行動支付最高 20% 刷卡金（未計入排名） new_customer bank-sinopac sinopac-dawho sinopac-dual-currency credit 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2027/1/1–6/30 送件、2027/7/15 前核卡。 custom 2027/1/1–6/30 申辦（核卡後 30 日內） 2027-01-01 2027-06-30 announced False 回饋總限量 8,400 名（DAWHO 6,500、幣倍卡 1,900），額滿提前結束；每人刷卡金上限 500 元。 unknown 活動頁僅列出，不重複加總，也不計入任何排行分數。 new20 新戶核卡後 30 日 綁定行動支付一般消費 刷卡金最高 20% wallet new_customer 2000 True 500 campaign 另含 55688 APP、Mitsui Shopping Park Pay。帳單要明確顯示支付名稱。 500 2500 刷卡金，核卡 60 日之次月回饋。 2027 上半年永豐 DAWHO、幣倍卡新戶在核卡後 30 日內用行動支付付款，最高 20% 刷卡金（上限 500 元、限量）。 src-sinopac-dawho-card-r11-20261223 official_only 2026-12-23 2026-12-23",
         "url": ""
       }
     ],
@@ -5169,7 +5193,7 @@
         "name": "蝦皮",
         "issuer": "",
         "summary": "",
-        "search": "shopee 蝦皮 62",
+        "search": "shopee 蝦皮 63",
         "url": ""
       },
       {
@@ -5177,7 +5201,7 @@
         "name": "momo",
         "issuer": "",
         "summary": "",
-        "search": "momo momo 63",
+        "search": "momo momo 64",
         "url": ""
       },
       {
@@ -5201,7 +5225,7 @@
         "name": "淘寶",
         "issuer": "",
         "summary": "",
-        "search": "taobao 淘寶 61",
+        "search": "taobao 淘寶 62",
         "url": ""
       },
       {
@@ -5209,7 +5233,7 @@
         "name": "Amazon",
         "issuer": "",
         "summary": "",
-        "search": "amazon Amazon 67",
+        "search": "amazon Amazon 68",
         "url": ""
       },
       {
@@ -5217,7 +5241,7 @@
         "name": "超商（7-11、全家、萊爾富、OK）",
         "issuer": "",
         "summary": "",
-        "search": "convenience 超商（7-11、全家、萊爾富、OK） 88",
+        "search": "convenience 超商（7-11、全家、萊爾富、OK） 87",
         "url": ""
       },
       {
@@ -5233,7 +5257,7 @@
         "name": "全家",
         "issuer": "",
         "summary": "",
-        "search": "familymart 全家 32",
+        "search": "familymart 全家 31",
         "url": ""
       },
       {
@@ -5241,7 +5265,7 @@
         "name": "量販（全聯、大全聯、家樂福、Costco、愛買）",
         "issuer": "",
         "summary": "",
-        "search": "supermarket 量販（全聯、大全聯、家樂福、Costco、愛買） 75",
+        "search": "supermarket 量販（全聯、大全聯、家樂福、Costco、愛買） 76",
         "url": ""
       },
       {
@@ -5249,7 +5273,7 @@
         "name": "全聯",
         "issuer": "",
         "summary": "",
-        "search": "pxmart 全聯 6",
+        "search": "pxmart 全聯 5",
         "url": ""
       },
       {
@@ -5273,7 +5297,7 @@
         "name": "外送（Uber Eats、foodpanda）",
         "issuer": "",
         "summary": "",
-        "search": "delivery 外送（Uber Eats、foodpanda） 81",
+        "search": "delivery 外送（Uber Eats、foodpanda） 82",
         "url": ""
       },
       {
@@ -5305,7 +5329,7 @@
         "name": "手搖飲和咖啡",
         "issuer": "",
         "summary": "",
-        "search": "drinks-coffee 手搖飲和咖啡 73",
+        "search": "drinks-coffee 手搖飲和咖啡 74",
         "url": ""
       },
       {
@@ -5329,7 +5353,7 @@
         "name": "加油",
         "issuer": "",
         "summary": "",
-        "search": "fuel 加油 88",
+        "search": "fuel 加油 89",
         "url": ""
       },
       {
@@ -5369,7 +5393,7 @@
         "name": "台鐵",
         "issuer": "",
         "summary": "",
-        "search": "tra 台鐵 67",
+        "search": "tra 台鐵 68",
         "url": ""
       },
       {
@@ -5393,7 +5417,7 @@
         "name": "藥妝",
         "issuer": "",
         "summary": "",
-        "search": "drugstore 藥妝 62",
+        "search": "drugstore 藥妝 63",
         "url": ""
       },
       {
@@ -5497,7 +5521,7 @@
         "name": "免年費",
         "issuer": "",
         "summary": "",
-        "search": "annual-fee-free 免年費 128",
+        "search": "annual-fee-free 免年費 130",
         "url": ""
       },
       {
@@ -5521,7 +5545,7 @@
         "name": "現金回饋",
         "issuer": "",
         "summary": "",
-        "search": "cashback 現金回饋 61",
+        "search": "cashback 現金回饋 62",
         "url": ""
       },
       {
@@ -5673,7 +5697,7 @@
         "name": "各錢包綁哪張卡最好",
         "issuer": "",
         "summary": "",
-        "search": "wallet-best-card 各錢包綁哪張卡最好 70",
+        "search": "wallet-best-card 各錢包綁哪張卡最好 71",
         "url": ""
       },
       {
@@ -5721,7 +5745,7 @@
         "name": "新加坡",
         "issuer": "",
         "summary": "",
-        "search": "singapore 新加坡 62",
+        "search": "singapore 新加坡 63",
         "url": ""
       },
       {
@@ -5729,7 +5753,7 @@
         "name": "香港",
         "issuer": "",
         "summary": "",
-        "search": "hong-kong 香港 61",
+        "search": "hong-kong 香港 62",
         "url": ""
       },
       {
@@ -5737,7 +5761,7 @@
         "name": "澳門",
         "issuer": "",
         "summary": "",
-        "search": "macau 澳門 61",
+        "search": "macau 澳門 62",
         "url": ""
       },
       {
@@ -5745,7 +5769,7 @@
         "name": "中國",
         "issuer": "",
         "summary": "",
-        "search": "china 中國 61",
+        "search": "china 中國 62",
         "url": ""
       },
       {
@@ -5753,7 +5777,7 @@
         "name": "越南",
         "issuer": "",
         "summary": "",
-        "search": "vietnam 越南 61",
+        "search": "vietnam 越南 62",
         "url": ""
       },
       {
@@ -5761,7 +5785,7 @@
         "name": "馬來西亞",
         "issuer": "",
         "summary": "",
-        "search": "malaysia 馬來西亞 61",
+        "search": "malaysia 馬來西亞 62",
         "url": ""
       },
       {
@@ -5769,7 +5793,7 @@
         "name": "菲律賓",
         "issuer": "",
         "summary": "",
-        "search": "philippines 菲律賓 61",
+        "search": "philippines 菲律賓 62",
         "url": ""
       },
       {
@@ -5777,7 +5801,7 @@
         "name": "印尼",
         "issuer": "",
         "summary": "",
-        "search": "indonesia 印尼 62",
+        "search": "indonesia 印尼 63",
         "url": ""
       },
       {
@@ -5793,7 +5817,7 @@
         "name": "美國",
         "issuer": "",
         "summary": "",
-        "search": "usa 美國 62",
+        "search": "usa 美國 63",
         "url": ""
       },
       {
@@ -5801,7 +5825,7 @@
         "name": "加拿大",
         "issuer": "",
         "summary": "",
-        "search": "canada 加拿大 62",
+        "search": "canada 加拿大 63",
         "url": ""
       },
       {
@@ -5809,7 +5833,7 @@
         "name": "澳洲",
         "issuer": "",
         "summary": "",
-        "search": "australia 澳洲 61",
+        "search": "australia 澳洲 62",
         "url": ""
       },
       {
@@ -5817,7 +5841,7 @@
         "name": "紐西蘭",
         "issuer": "",
         "summary": "",
-        "search": "new-zealand 紐西蘭 61",
+        "search": "new-zealand 紐西蘭 62",
         "url": ""
       },
       {
@@ -5857,7 +5881,7 @@
         "name": "瑞士",
         "issuer": "",
         "summary": "",
-        "search": "switzerland 瑞士 62",
+        "search": "switzerland 瑞士 63",
         "url": ""
       },
       {
@@ -5977,7 +6001,7 @@
         "name": "2027 上半年優惠",
         "issuer": "",
         "summary": "",
-        "search": "half-2027h1 2027 上半年優惠 177",
+        "search": "half-2027h1 2027 上半年優惠 159",
         "url": ""
       },
       {

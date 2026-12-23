@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-22",
+  "data_date": "2026-12-23",
   "slug": "pi-wallet",
   "title_zh": "Pi 拍錢包",
   "amount_twd": 1000,
@@ -235,153 +235,6 @@
           450
         ]
       },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-ipass",
-      "card_name": "臺企 永續生活一卡通卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          75,
-          225,
-          450
-        ],
-        "once": [
-          75,
-          225,
-          450
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-easy",
-      "card_name": "臺企 永續生活悠遊卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pi_wallet",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          75,
-          225,
-          450
-        ],
-        "once": [
-          75,
-          225,
-          450
-        ]
-      },
-      "tie": true,
       "reviewed": true
     },
     {
@@ -617,6 +470,154 @@
           210
         ]
       },
+      "reviewed": true
+    },
+    {
+      "card_id": "tbb-greenlife-ipass",
+      "card_name": "臺企 永續生活一卡通卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          25,
+          225,
+          450
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "tbb-greenlife-easy",
+      "card_name": "臺企 永續生活悠遊卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "pi_wallet",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          25,
+          225,
+          450
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
       "reviewed": true
     }
   ],

@@ -3,16 +3,16 @@
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
   "api_version": 1,
-  "data_date": "2026-12-22",
-  "generated_at": "2026-12-22T03:13:03.094Z",
+  "data_date": "2026-12-23",
+  "generated_at": "2026-12-23T03:13:17.372Z",
   "site": "https://pay.elggum.com",
   "counts": {
     "issuers": 51,
     "cards": 200,
-    "promos": 57,
+    "promos": 60,
     "merchants": 473,
     "wallets": 23,
-    "sources": 1250
+    "sources": 1306
   },
   "endpoints": [
     "/api/v1/today.json",
@@ -51,8 +51,8 @@
       "label": "2027H1",
       "start": "2027-01-01",
       "end": "2027-06-30",
-      "versions": 42,
-      "promos": 4
+      "versions": 81,
+      "promos": 8
     },
     {
       "label": "2026Q4",

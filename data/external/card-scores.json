@@ -2,14 +2,14 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-22",
-  "generated_at": "2026-12-22T03:13:03.094Z",
+  "data_date": "2026-12-23",
+  "generated_at": "2026-12-23T03:13:17.372Z",
   "formula_version": "persona-v1",
   "method_zh": "每月淨回饋：把每月刷卡金額（小資 1 萬、一般 3 萬、重度 8 萬）依消費比重分到各商店，每家店用該類別的中間單筆金額算回饋，同一個上限跨商店合併，再扣海外手續費與年費的 1/12。lists[消費習慣][付款習慣] 依 monthly_once（做一次就好）由高到低排序；monthly_base 是不用做任何事的金額；tie＝true 表示和同組並列（差距小於每月消費的 0.05%）。詳見 https://pay.elggum.com/methodology/#score",
   "default_persona": "normal",
   "default_habit": "physical",
   "version": "persona-v1",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tie_ratio": 0.0005,
   "personas": [
     "light",
@@ -224,38 +224,6 @@
           "monthly_once": 123.35,
           "monthly_base": 42.4,
           "rate_bp": 123.35,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 115.42,
-          "monthly_base": 34.97,
-          "rate_bp": 115.42,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 115.42,
-          "monthly_base": 34.97,
-          "rate_bp": 115.42,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -632,10 +600,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -1011,7 +977,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 67.6,
-          "monthly_base": 11.6,
+          "monthly_base": -12.4,
           "rate_bp": 67.6,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -1019,6 +985,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -1137,21 +1104,6 @@
           "tie": true
         },
         {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 57.58,
-          "monthly_base": 57.58,
-          "rate_bp": 57.58,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "taishin-richart",
           "card_name": "台新 Richart 卡",
           "monthly_once": 57.47,
@@ -1243,6 +1195,21 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 52.7,
+          "monthly_base": 52.7,
+          "rate_bp": 52.7,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "firstbank-titanium-travel",
           "card_name": "第一銀行 鈦金商旅卡",
           "monthly_once": 49.98,
@@ -1299,10 +1266,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -1389,10 +1355,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -1406,7 +1370,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -1467,6 +1432,36 @@
           "fee_month_base": 0,
           "tags": [],
           "valid_to": "2027-04-30",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 34.97,
+          "monthly_base": 34.97,
+          "rate_bp": 34.97,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 34.97,
+          "monthly_base": 34.97,
+          "rate_bp": 34.97,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
           "tie": true
         },
         {
@@ -1733,6 +1728,36 @@
           "tie": true
         },
         {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 20.31,
+          "monthly_base": 20.31,
+          "rate_bp": 20.31,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 20.31,
+          "monthly_base": 20.31,
+          "rate_bp": 20.31,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "tcb-profit-visa",
           "card_name": "合庫 御璽商旅卡",
           "monthly_once": 20.18,
@@ -1869,10 +1894,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -1884,10 +1907,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -1899,10 +1920,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -1990,7 +2009,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -2003,7 +2022,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -2187,9 +2206,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 3.6,
-          "monthly_base": 3.6,
-          "rate_bp": 3.6,
+          "monthly_once": 3.66,
+          "monthly_base": 3.66,
+          "rate_bp": 3.66,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -2225,10 +2244,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -2240,10 +2257,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 125,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -2418,10 +2433,9 @@
           "fee_month_once": 375,
           "fee_month_base": 375,
           "tags": [
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": false
         },
         {
@@ -2642,7 +2656,7 @@
           "fee_month_once": 833.33,
           "fee_month_base": 833.33,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -2747,10 +2761,8 @@
           "fee_month": 2083.33,
           "fee_month_once": 2083.33,
           "fee_month_base": 2083.33,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": false
         },
         {
@@ -2894,40 +2906,6 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 140.93,
-          "monthly_base": 50.66,
-          "rate_bp": 140.93,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 140.93,
-          "monthly_base": 50.66,
-          "rate_bp": 140.93,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
             "wallet",
             "expiring"
           ],
@@ -3368,10 +3346,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -3751,7 +3728,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 67.6,
-          "monthly_base": 11.6,
+          "monthly_base": -12.4,
           "rate_bp": 67.6,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -3759,6 +3736,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -3860,21 +3838,6 @@
           "tie": true
         },
         {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 57.58,
-          "monthly_base": 57.58,
-          "rate_bp": 57.58,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "firstbank-titanium-travel",
           "card_name": "第一銀行 鈦金商旅卡",
           "monthly_once": 57.01,
@@ -3957,6 +3920,53 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 52.7,
+          "monthly_base": 52.7,
+          "rate_bp": 52.7,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 50.66,
+          "monthly_base": 50.66,
+          "rate_bp": 50.66,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 50.66,
+          "monthly_base": 50.66,
+          "rate_bp": 50.66,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "tbb-smeg",
           "card_name": "臺企 信保基金111關懷認同卡",
           "monthly_once": 48.91,
@@ -4014,10 +4024,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -4053,6 +4062,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 44.57,
+          "monthly_base": -205.43,
+          "rate_bp": 44.57,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "ubot-omamori",
           "card_name": "聯邦 幸福御守卡",
           "monthly_once": 44,
@@ -4081,23 +4108,6 @@
           "tie": true
         },
         {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 41.89,
-          "monthly_base": -208.11,
-          "rate_bp": 41.89,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "taishin-everrich",
           "card_name": "台新昇恆昌聯名卡（御璽／白金／普卡）",
           "monthly_once": 41.74,
@@ -4107,10 +4117,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -4124,7 +4133,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -4135,6 +4145,38 @@
           "monthly_once": 40.27,
           "monthly_base": 40.27,
           "rate_bp": 40.27,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 39.39,
+          "monthly_base": 39.39,
+          "rate_bp": 39.39,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 39.39,
+          "monthly_base": 39.39,
+          "rate_bp": 39.39,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -4587,10 +4629,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -4603,10 +4644,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -4619,10 +4659,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -4729,7 +4768,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -4744,7 +4783,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -4894,9 +4933,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 3.62,
-          "monthly_base": 3.62,
-          "rate_bp": 3.62,
+          "monthly_once": 3.68,
+          "monthly_base": 3.68,
+          "rate_bp": 3.68,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -4934,10 +4973,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -4950,10 +4988,9 @@
           "fee_month_once": 0,
           "fee_month_base": 125,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -5119,10 +5156,9 @@
           "fee_month_base": 375,
           "tags": [
             "wallet",
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": false
         },
         {
@@ -5355,7 +5391,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -5463,10 +5499,9 @@
           "fee_month_once": 2083.33,
           "fee_month_base": 2083.33,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": false
         },
         {
@@ -5531,38 +5566,6 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 354.75,
-          "monthly_base": 108.32,
-          "rate_bp": 118.25,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 354.75,
-          "monthly_base": 108.32,
-          "rate_bp": 118.25,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
             "expiring"
           ],
           "valid_to": "2026-12-31",
@@ -5919,10 +5922,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -6328,7 +6329,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 208.4,
-          "monthly_base": 36.94,
+          "monthly_base": -36.54,
           "rate_bp": 69.47,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -6336,6 +6337,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -6405,21 +6407,6 @@
           "monthly_once": 178.29,
           "monthly_base": 178.29,
           "rate_bp": 59.43,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 175.26,
-          "monthly_base": 175.26,
-          "rate_bp": 58.42,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -6555,6 +6542,21 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 163.19,
+          "monthly_base": 163.19,
+          "rate_bp": 54.4,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "kgi-more-buy",
           "card_name": "凱基魔BUY 卡",
           "monthly_once": 163.06,
@@ -6627,10 +6629,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -6719,10 +6720,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -6766,7 +6765,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -6822,6 +6822,36 @@
           "monthly_once": 112.85,
           "monthly_base": 112.85,
           "rate_bp": 37.62,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 108.32,
+          "monthly_base": 108.32,
+          "rate_bp": 36.11,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 108.32,
+          "monthly_base": 108.32,
+          "rate_bp": 36.11,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -7138,6 +7168,36 @@
           "tie": true
         },
         {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 63.36,
+          "monthly_base": 63.36,
+          "rate_bp": 21.12,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 63.36,
+          "monthly_base": 63.36,
+          "rate_bp": 21.12,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "tcb-profit-visa",
           "card_name": "合庫 御璽商旅卡",
           "monthly_once": 62.92,
@@ -7289,10 +7349,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -7305,10 +7363,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -7320,10 +7377,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -7335,10 +7390,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -7456,7 +7509,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -7469,7 +7522,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -7653,9 +7706,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 12.44,
-          "monthly_base": 12.44,
-          "rate_bp": 4.15,
+          "monthly_once": 12.62,
+          "monthly_base": 12.62,
+          "rate_bp": 4.21,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -7691,10 +7744,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -7706,10 +7757,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 125,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -7974,7 +8023,7 @@
           "fee_month_once": 833.33,
           "fee_month_base": 833.33,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -8049,10 +8098,8 @@
           "fee_month": 2083.33,
           "fee_month_once": 2083.33,
           "fee_month_base": 2083.33,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": false
         },
         {
@@ -8168,41 +8215,7 @@
             "expiring"
           ],
           "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 416.42,
-          "monthly_base": 148.1,
-          "rate_bp": 138.81,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 416.42,
-          "monthly_base": 148.1,
-          "rate_bp": 138.81,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
+          "tie": false
         },
         {
           "card_id": "rakuten-panda-j",
@@ -8668,10 +8681,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -9051,7 +9063,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 208.4,
-          "monthly_base": 36.94,
+          "monthly_base": -36.54,
           "rate_bp": 69.47,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -9059,6 +9071,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -9174,21 +9187,6 @@
           "tie": true
         },
         {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 175.26,
-          "monthly_base": 175.26,
-          "rate_bp": 58.42,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
           "card_id": "tbb-artfun",
           "card_name": "臺企 藝FUN悠遊御璽卡",
           "monthly_once": 173.11,
@@ -9285,6 +9283,21 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 163.19,
+          "monthly_base": 163.19,
+          "rate_bp": 54.4,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "mega-happy-combo",
           "card_name": "兆豐 e秒Happy金融信用卡",
           "monthly_once": 153.67,
@@ -9301,6 +9314,38 @@
           "tie": true
         },
         {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 148.1,
+          "monthly_base": 148.1,
+          "rate_bp": 49.37,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 148.1,
+          "monthly_base": 148.1,
+          "rate_bp": 49.37,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "sinopac-sea-mastercard",
           "card_name": "永豐 SEA 萬事達卡（限外籍人士）",
           "monthly_once": 144.18,
@@ -9310,10 +9355,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -9430,6 +9474,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 135.13,
+          "monthly_base": -114.87,
+          "rate_bp": 45.04,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "taishin-everrich",
           "card_name": "台新昇恆昌聯名卡（御璽／白金／普卡）",
           "monthly_once": 129.72,
@@ -9439,27 +9501,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 129.23,
-          "monthly_base": -120.77,
-          "rate_bp": 43.08,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
-          ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -9486,7 +9530,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -9513,6 +9558,38 @@
           "monthly_once": 121.89,
           "monthly_base": 121.89,
           "rate_bp": 40.63,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 113.04,
+          "monthly_base": 113.04,
+          "rate_bp": 37.68,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 113.04,
+          "monthly_base": 113.04,
+          "rate_bp": 37.68,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -10012,10 +10089,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -10029,10 +10105,9 @@
           "fee_month_base": 0,
           "tags": [
             "wallet",
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -10045,10 +10120,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -10061,10 +10135,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -10201,7 +10274,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -10216,7 +10289,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -10366,9 +10439,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 12.51,
-          "monthly_base": 12.51,
-          "rate_bp": 4.17,
+          "monthly_once": 12.69,
+          "monthly_base": 12.69,
+          "rate_bp": 4.23,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -10406,10 +10479,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -10422,10 +10494,9 @@
           "fee_month_once": 0,
           "fee_month_base": 125,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -10688,7 +10759,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -10765,10 +10836,9 @@
           "fee_month_once": 2083.33,
           "fee_month_base": 2083.33,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": false
         },
         {
@@ -11078,10 +11148,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -11263,10 +11331,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -11399,38 +11465,6 @@
           "monthly_once": 636.14,
           "monthly_base": 545.21,
           "rate_bp": 79.52,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 633.09,
-          "monthly_base": 283.09,
-          "rate_bp": 79.14,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 633.09,
-          "monthly_base": 283.09,
-          "rate_bp": 79.14,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -11750,7 +11784,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 534.66,
-          "monthly_base": 73.09,
+          "monthly_base": -124.73,
           "rate_bp": 66.83,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -11758,6 +11792,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -11805,21 +11840,6 @@
             "estimated"
           ],
           "valid_to": "2027-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 476.26,
-          "monthly_base": 476.26,
-          "rate_bp": 59.53,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
           "tie": true
         },
         {
@@ -11902,6 +11922,21 @@
           "monthly_once": 448.87,
           "monthly_base": 448.87,
           "rate_bp": 56.11,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 445.43,
+          "monthly_base": 445.43,
+          "rate_bp": 55.68,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -12047,10 +12082,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -12141,10 +12175,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -12246,7 +12278,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -12272,6 +12305,36 @@
           "monthly_once": 292.59,
           "monthly_base": 292.59,
           "rate_bp": 36.57,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 283.09,
+          "monthly_base": 283.09,
+          "rate_bp": 35.39,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 283.09,
+          "monthly_base": 283.09,
+          "rate_bp": 35.39,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -12603,6 +12666,36 @@
           "tie": true
         },
         {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 165.69,
+          "monthly_base": 165.69,
+          "rate_bp": 20.71,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 165.69,
+          "monthly_base": 165.69,
+          "rate_bp": 20.71,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "tcb-profit-visa",
           "card_name": "合庫 御璽商旅卡",
           "monthly_once": 164.56,
@@ -12799,10 +12892,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -12814,10 +12905,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -12830,10 +12919,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -12845,10 +12933,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -12966,7 +13052,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -12979,7 +13065,7 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -13163,9 +13249,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 7.15,
-          "monthly_base": 7.15,
-          "rate_bp": 0.89,
+          "monthly_once": 7.59,
+          "monthly_base": 7.59,
+          "rate_bp": 0.95,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -13216,10 +13302,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -13231,10 +13315,8 @@
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 125,
-          "tags": [
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
+          "tags": [],
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -13336,7 +13418,7 @@
           "fee_month_once": 833.33,
           "fee_month_base": 833.33,
           "tags": [],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -13800,10 +13882,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -13817,40 +13898,6 @@
           "fee_month_base": 0,
           "tags": [
             "register",
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-ipass",
-          "card_name": "臺企 永續生活一卡通卡",
-          "monthly_once": 724.23,
-          "monthly_base": 374.23,
-          "rate_bp": 90.53,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "tbb-greenlife-easy",
-          "card_name": "臺企 永續生活悠遊卡",
-          "monthly_once": 724.23,
-          "monthly_base": 374.23,
-          "rate_bp": 90.53,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
             "task",
             "wallet",
             "expiring"
@@ -13997,10 +14044,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -14458,7 +14504,7 @@
           "card_id": "sinopac-sport",
           "card_name": "永豐 SPORT 卡",
           "monthly_once": 534.66,
-          "monthly_base": 73.09,
+          "monthly_base": -124.73,
           "rate_bp": 66.83,
           "fee_month": 0,
           "fee_month_once": 0,
@@ -14466,6 +14512,7 @@
           "tags": [
             "task",
             "expiring",
+            "closing",
             "estimated"
           ],
           "valid_to": "2026-12-31",
@@ -14546,21 +14593,6 @@
             "register",
             "task",
             "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-dawho-debit",
-          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
-          "monthly_once": 476.26,
-          "monthly_base": 476.26,
-          "rate_bp": 59.53,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
             "expiring"
           ],
           "valid_to": "2026-12-31",
@@ -14662,6 +14694,21 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-dawho-debit",
+          "card_name": "永豐 DAWHO 現金回饋 Debit 卡",
+          "monthly_once": 445.43,
+          "monthly_base": 445.43,
+          "rate_bp": 55.68,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "kgi-more-buy",
           "card_name": "凱基魔BUY 卡",
           "monthly_once": 436.54,
@@ -14735,10 +14782,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
+            "task"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -14752,6 +14798,38 @@
           "fee_month_base": 0,
           "tags": [
             "task",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-ipass",
+          "card_name": "臺企 永續生活一卡通卡",
+          "monthly_once": 374.23,
+          "monthly_base": 374.23,
+          "rate_bp": 46.78,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-greenlife-easy",
+          "card_name": "臺企 永續生活悠遊卡",
+          "monthly_once": 374.23,
+          "monthly_base": 374.23,
+          "rate_bp": 46.78,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
             "expiring"
           ],
           "valid_to": "2026-12-31",
@@ -14806,6 +14884,24 @@
           "tie": true
         },
         {
+          "card_id": "sinopac-daway",
+          "card_name": "永豐 DAWAY 卡",
+          "monthly_once": 372.5,
+          "monthly_base": 122.5,
+          "rate_bp": 46.56,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 250,
+          "tags": [
+            "task",
+            "wallet",
+            "expiring",
+            "estimated"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "mega-young",
           "card_name": "兆豐 e秒刷 悠遊／一卡通聯名卡",
           "monthly_once": 371.89,
@@ -14817,23 +14913,6 @@
           "tags": [
             "task",
             "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "sinopac-daway",
-          "card_name": "永豐 DAWAY 卡",
-          "monthly_once": 357.41,
-          "monthly_base": 107.41,
-          "rate_bp": 44.68,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 250,
-          "tags": [
-            "task",
-            "expiring",
-            "estimated"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -14864,10 +14943,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-03-31",
           "tie": true
         },
         {
@@ -14973,7 +15051,8 @@
           "fee_month_base": 0,
           "tags": [
             "task",
-            "expiring"
+            "expiring",
+            "closing"
           ],
           "valid_to": "2026-12-31",
           "tie": true
@@ -15037,6 +15116,38 @@
             "wallet"
           ],
           "valid_to": null,
+          "tie": true
+        },
+        {
+          "card_id": "tbb-chaotiangong",
+          "card_name": "臺企 北港朝天宮認同卡",
+          "monthly_once": 282.12,
+          "monthly_base": 282.12,
+          "rate_bp": 35.27,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
+          "card_id": "tbb-temple",
+          "card_name": "臺企 宮廟認同卡",
+          "monthly_once": 282.12,
+          "monthly_base": 282.12,
+          "rate_bp": 35.27,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
           "tie": true
         },
         {
@@ -15499,10 +15610,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -15547,10 +15657,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -15564,10 +15673,9 @@
           "fee_month_base": 0,
           "tags": [
             "wallet",
-            "expiring",
             "estimated"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -15580,10 +15688,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-06-30",
           "tie": true
         },
         {
@@ -15720,7 +15827,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -15735,7 +15842,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": true
         },
         {
@@ -15885,9 +15992,9 @@
         {
           "card_id": "kgi-tintin",
           "card_name": "凱基 丁丁藥局悠遊鈦金卡",
-          "monthly_once": 7.32,
-          "monthly_base": 7.32,
-          "rate_bp": 0.92,
+          "monthly_once": 7.76,
+          "monthly_base": 7.76,
+          "rate_bp": 0.97,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -15940,10 +16047,9 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -15956,10 +16062,9 @@
           "fee_month_once": 0,
           "fee_month_base": 125,
           "tags": [
-            "wallet",
-            "expiring"
+            "wallet"
           ],
-          "valid_to": "2026-12-31",
+          "valid_to": "2027-12-31",
           "tie": true
         },
         {
@@ -16050,7 +16155,7 @@
           "tags": [
             "wallet"
           ],
-          "valid_to": "2027-01-31",
+          "valid_to": "2028-01-31",
           "tie": false
         },
         {
@@ -16293,20 +16398,6 @@
       "issuer_id": "bank-taishin",
       "reason": "points_unknown",
       "reason_zh": "點數價值未公布，不評分"
-    },
-    {
-      "card_id": "tbb-chaotiangong",
-      "card_name": "臺企 北港朝天宮認同卡",
-      "issuer_id": "bank-tbb",
-      "reason": "fee_unknown",
-      "reason_zh": "年費金額未公布，不排名"
-    },
-    {
-      "card_id": "tbb-temple",
-      "card_name": "臺企 宮廟認同卡",
-      "issuer_id": "bank-tbb",
-      "reason": "fee_unknown",
-      "reason_zh": "年費金額未公布，不排名"
     }
   ]
 }

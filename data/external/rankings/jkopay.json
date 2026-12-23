@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-22",
+  "data_date": "2026-12-23",
   "slug": "jkopay",
   "title_zh": "街口支付",
   "amount_twd": 1000,
@@ -64,7 +64,7 @@
         "cap_points_max": null,
         "requirements": [
           "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。",
-          "需完成「UP選 訂閱條件」：上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 149 點 e point 訂閱。",
+          "需完成「UP選 訂閱條件」：上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 149 點 e point 訂閱（2027/1/1 起 199 點）。",
           "今天切到「UP選」方案",
           "前提：百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。"
         ],

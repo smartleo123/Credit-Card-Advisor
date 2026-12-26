@@ -2,14 +2,14 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-25",
-  "generated_at": "2026-12-25T03:24:41.440Z",
+  "data_date": "2026-12-26",
+  "generated_at": "2026-12-26T00:51:48.528Z",
   "formula_version": "persona-v1",
   "method_zh": "每月淨回饋：把每月刷卡金額（小資 1 萬、一般 3 萬、重度 8 萬）依消費比重分到各商店，每家店用該類別的中間單筆金額算回饋，同一個上限跨商店合併，再扣海外手續費與年費的 1/12。lists[消費習慣][付款習慣] 依 monthly_once（做一次就好）由高到低排序；monthly_base 是不用做任何事的金額；tie＝true 表示和同組並列（差距小於每月消費的 0.05%）。詳見 https://pay.elggum.com/methodology/#score",
   "default_persona": "normal",
   "default_habit": "physical",
   "version": "persona-v1",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "tie_ratio": 0.0005,
   "personas": [
     "light",
@@ -248,6 +248,23 @@
           "tie": true
         },
         {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 111.67,
+          "monthly_base": 108.15,
+          "rate_bp": 111.67,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "esun-ubear",
           "card_name": "玉山 U Bear 信用卡",
           "monthly_once": 110.05,
@@ -274,23 +291,6 @@
           "tags": [
             "task",
             "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 106.58,
-          "monthly_base": 103.06,
-          "rate_bp": 106.58,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
-            "task",
             "expiring"
           ],
           "valid_to": "2026-12-31",
@@ -2979,6 +2979,24 @@
           "tie": true
         },
         {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 115.1,
+          "monthly_base": 111.58,
+          "rate_bp": 115.1,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "hsbc-travelone",
           "card_name": "滙豐 旅人輕旅卡",
           "monthly_once": 114.35,
@@ -3013,24 +3031,6 @@
           "monthly_once": 111.64,
           "monthly_base": 11.64,
           "rate_bp": 111.64,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
-            "task",
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 110.01,
-          "monthly_base": 106.49,
-          "rate_bp": 110.01,
           "fee_month": 0,
           "fee_month_once": 0,
           "fee_month_base": 0,
@@ -5601,6 +5601,23 @@
           "tie": true
         },
         {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 325.87,
+          "monthly_base": 314.24,
+          "rate_bp": 108.62,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "sino-green",
           "card_name": "永豐 現金回饋 Green 卡",
           "monthly_once": 320.43,
@@ -5610,23 +5627,6 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 314.65,
-          "monthly_base": 303.02,
-          "rate_bp": 104.88,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
             "task",
             "expiring"
           ],
@@ -8325,7 +8325,25 @@
             "expiring"
           ],
           "valid_to": "2026-12-31",
-          "tie": false
+          "tie": true
+        },
+        {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 333.42,
+          "monthly_base": 321.79,
+          "rate_bp": 111.14,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
         },
         {
           "card_id": "ctbc-allme",
@@ -8337,24 +8355,6 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 322.2,
-          "monthly_base": 310.57,
-          "rate_bp": 107.4,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
-            "task",
             "wallet",
             "expiring"
           ],
@@ -10935,6 +10935,23 @@
           "tie": false
         },
         {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 848.24,
+          "monthly_base": 818.53,
+          "rate_bp": 106.03,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "sino-green",
           "card_name": "永豐 現金回饋 Green 卡",
           "monthly_once": 841.71,
@@ -10961,23 +10978,6 @@
           "fee_month_base": 208.33,
           "tags": [],
           "valid_to": "2027-03-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 819.57,
-          "monthly_base": 789.87,
-          "rate_bp": 102.45,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
-            "task",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
           "tie": true
         },
         {
@@ -13629,6 +13629,24 @@
           "tie": true
         },
         {
+          "card_id": "chb-my-shopping",
+          "card_name": "彰銀鈦金商旅卡（My購卡）",
+          "monthly_once": 867.52,
+          "monthly_base": 837.82,
+          "rate_bp": 108.44,
+          "fee_month": 0,
+          "fee_month_once": 0,
+          "fee_month_base": 0,
+          "tags": [
+            "register",
+            "task",
+            "wallet",
+            "expiring"
+          ],
+          "valid_to": "2026-12-31",
+          "tie": true
+        },
+        {
           "card_id": "ctbc-allme",
           "card_name": "中信 ALL ME 卡",
           "monthly_once": 844.38,
@@ -13638,24 +13656,6 @@
           "fee_month_once": 0,
           "fee_month_base": 0,
           "tags": [
-            "wallet",
-            "expiring"
-          ],
-          "valid_to": "2026-12-31",
-          "tie": true
-        },
-        {
-          "card_id": "chb-my-shopping",
-          "card_name": "彰銀鈦金商旅卡（My購卡）",
-          "monthly_once": 838.86,
-          "monthly_base": 809.15,
-          "rate_bp": 104.86,
-          "fee_month": 0,
-          "fee_month_once": 0,
-          "fee_month_base": 0,
-          "tags": [
-            "register",
-            "task",
             "wallet",
             "expiring"
           ],

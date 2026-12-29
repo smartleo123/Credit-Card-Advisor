@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-28",
+  "data_date": "2026-12-29",
   "sources": [
     {
       "id": "src-ubot-laidian-page-r11-20261123",
@@ -15173,6 +15173,41 @@
       "sha256": "cc27a44439997f4ce0e0c3a9c04bc1d748d9f3b390a1868772a5279b681fabb5",
       "archived_path": "research/snapshots/curl-lazymoney-nextbank-debit-20261214.txt",
       "note_zh": "第三方整理，只作交叉核對，不算官方第二來源。以 curl 取得，存檔為去除 HTML 標籤後的頁面文字。"
+    },
+    {
+      "id": "src-jko-memberday-2027h1",
+      "url": "https://mkt.jkopay.com/zh-TW/event/jkomemberday2701",
+      "kind": "official",
+      "publisher": "街口支付",
+      "title_zh": "街口 5 號會員日（2027/1/1–2027/6/5）",
+      "http_status": 200,
+      "fetched_at": "2026-12-29T08:39+08:00",
+      "sha256": "0f93cd63627ad18bd634eb0c3c01edf45cf60cdd70c6fd605d5141d48fb964ec",
+      "archived_path": "research/snapshots/72b57bda7623-0f93cd63627ad18b.txt"
+    },
+    {
+      "id": "src-nextapple-jko-20261228",
+      "url": "https://news.nextapple.com/finance/20261228/41DF80D1FB4E41D737BD6BD09A34AFCF",
+      "kind": "secondary",
+      "publisher": "壹蘋果",
+      "title_zh": "街口支付 2027 年上半年消費回饋報導（交叉核對）",
+      "http_status": 200,
+      "fetched_at": "2026-12-29T08:38+08:00",
+      "sha256": "9f695c6c8ffc9c87447eb488043859c17d954e0c7165298ef03d1179fd7b79e2",
+      "archived_path": "research/snapshots/b353f12590e2-9f695c6c8ffc9c87.txt",
+      "note_zh": "第三方報導，只作交叉核對。"
+    },
+    {
+      "id": "src-yahoo-jko-20261228",
+      "url": "https://tw.news.yahoo.com/2027%E7%9C%81%E9%8C%A2%E6%94%BB%E7%95%A5%E5%85%88%E6%94%B6%E8%97%8F-%E5%B9%B3%E6%97%A5%E5%90%83%E5%96%9D%E6%9C%89%E5%9B%9E%E9%A5%8B-%E9%80%B1%E6%9C%AB%E8%B3%BC%E7%89%A9%E6%9C%89%E5%A5%BD%E5%BA%B7-063800974.html",
+      "kind": "secondary",
+      "publisher": "Yahoo奇摩新聞",
+      "title_zh": "2027 省錢攻略：街口 5 號會員日（交叉核對）",
+      "http_status": 200,
+      "fetched_at": "2026-12-29T08:39+08:00",
+      "sha256": "d5ff21388c2d170a5e7bea14f7813651c9a1fa75256f13c2fbc0e4c4c8c77fd6",
+      "archived_path": "research/snapshots/7f8ec25529b3-d5ff21388c2d170a.txt",
+      "note_zh": "第三方報導，只作交叉核對。"
     },
     {
       "id": "src-esun-ubear-20261030",

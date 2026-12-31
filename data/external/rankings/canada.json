@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-30",
+  "data_date": "2026-12-31",
   "slug": "canada",
   "title_zh": "加拿大",
   "amount_twd": 1000,
@@ -1958,168 +1958,6 @@
           0,
           0,
           0
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "taishin-richart",
-      "card_name": "台新 Richart 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level1",
-        "net_twd_per_1000": -2,
-        "net_rate_bp": -20,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level1",
-        "net_twd_per_1000": -2,
-        "net_rate_bp": -20,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level2",
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          20000,
-          50000
-        ],
-        "base": [
-          -10,
-          -40,
-          -100
-        ],
-        "best": [
-          90,
-          360,
-          900
-        ],
-        "once": [
-          -10,
-          -40,
-          -100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "taishin-familymart-richart",
-      "card_name": "台新 全家Richart 聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level1",
-        "net_twd_per_1000": -2,
-        "net_rate_bp": -20,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level1",
-        "net_twd_per_1000": -2,
-        "net_rate_bp": -20,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "travel",
-        "tier": "level2",
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「玩旅刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          20000,
-          50000
-        ],
-        "base": [
-          -10,
-          -40,
-          -100
-        ],
-        "best": [
-          90,
-          360,
-          900
-        ],
-        "once": [
-          -10,
-          -40,
-          -100
         ]
       },
       "tie": true,
@@ -4261,6 +4099,166 @@
           25,
           100,
           250
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "taishin-richart",
+      "card_name": "台新 Richart 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level1",
+        "net_twd_per_1000": -2,
+        "net_rate_bp": -20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level1",
+        "net_twd_per_1000": -2,
+        "net_rate_bp": -20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level2",
+        "net_twd_per_1000": 18,
+        "net_rate_bp": 180,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          20000,
+          50000
+        ],
+        "base": [
+          -10,
+          -40,
+          -100
+        ],
+        "best": [
+          90,
+          360,
+          900
+        ],
+        "once": [
+          -10,
+          -40,
+          -100
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "taishin-familymart-richart",
+      "card_name": "台新 全家Richart 聯名卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level1",
+        "net_twd_per_1000": -2,
+        "net_rate_bp": -20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level1",
+        "net_twd_per_1000": -2,
+        "net_rate_bp": -20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "travel",
+        "tier": "level2",
+        "net_twd_per_1000": 18,
+        "net_rate_bp": 180,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
+          "今天切到「玩旅刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          20000,
+          50000
+        ],
+        "base": [
+          -10,
+          -40,
+          -100
+        ],
+        "best": [
+          90,
+          360,
+          900
+        ],
+        "once": [
+          -10,
+          -40,
+          -100
         ]
       },
       "tie": true,

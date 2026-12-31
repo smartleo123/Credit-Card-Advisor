@@ -3,8 +3,8 @@
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
   "api_version": 1,
-  "data_date": "2026-12-30",
-  "generated_at": "2026-12-30T03:14:18.763Z",
+  "data_date": "2026-12-31",
+  "generated_at": "2026-12-31T01:10:40.608Z",
   "cards": [
     {
       "id": "amex-regent",
@@ -6322,7 +6322,7 @@
           "period_label": "2026H2",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -6338,6 +6338,206 @@
           ],
           "corroborating_source_ids": [],
           "notes_zh": "JCB 極緻卡 2026/1/1 起、晶緻卡 2026/6/1 起停止受理申辦。國外實體 2.8% 限信用卡，簽帳金融卡不適用。2026-10-31 重看官方回饋計劃頁：國內外一般消費 1%、國外實體 2.8%（1%＋1.8%，面對面交易，網路、條碼、第三方支付不算），期間 2026/7/1–12/31，與本站一致；LINE POINTS 扣回時以 1 點＝1 元計。各商店加碼都要每季登錄且每月限量，而且分別只限 Visa 卡或 JCB 卡，只在最佳情況計入。2026-10-31 再核對 page_travel／page_food／page_life：每個商店頁都標「限以 LINE Pay JCB 卡支付」或「限以 LINE Pay Visa 卡支付」；本站沒有卡組織等級可以套在活動上，所以活動規則的名稱直接標「限 JCB 卡」或「限 Visa 卡」，排行最佳情況的 10% 要持對應卡別才有。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費",
+              "scope": "general_domestic",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費",
+              "scope": "general_overseas",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "ovs-physical",
+              "label_zh": "國外實體商店加碼（合計 2.8%）",
+              "scope": "general_overseas",
+              "physical_store_only": true,
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "rate_bp": 180,
+              "incremental": true,
+              "cap_period": "none",
+              "conditions_zh": "面對面交易；網路、條碼支付、第三方支付不算。"
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、學費、社區管理費、罰鍰、政府規費",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-utilities",
+              "label_zh": "台電、水費、瓦斯等公用事業費用與代扣繳",
+              "category_ids": [
+                "utilities"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-tel",
+              "label_zh": "電信費（實體刷卡、網路、App、代扣繳都不算；門市買手機等商品不在此限）",
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-parking",
+              "label_zh": "縣市路邊停車費",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-medical",
+              "label_zh": "公立醫療機構與健保費",
+              "category_ids": [
+                "medical"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-pxmart",
+              "label_zh": "全聯、大全聯、PXGo!（含 PX Pay、全支付）",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-convenience",
+              "label_zh": "便利商店（7-11、全家、萊爾富、OK 實體與線上）",
+              "category_ids": [
+                "convenience"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-stored-value",
+              "label_zh": "儲值卡、儲值金（含自動儲值）與 eTag 儲值",
+              "payment_methods": [
+                "easycard_autoload"
+              ],
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值與加值類消費（儲值卡、儲值金、eTag 儲值）",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-eea-physical",
+              "label_zh": "部分歐洲國家（歐洲經濟區、英國等）實體商店",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB",
+                "IS",
+                "LI",
+                "NO"
+              ],
+              "physical_only": true,
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-platforms",
+              "label_zh": "各繳費與支付平台（全國繳費網、電子化繳費稅平台、聯卡中心小額支付平台等）與中信 i繳費",
+              "note_only": true,
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-installment",
+              "label_zh": "分期交易",
+              "note_only": true,
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-offshore",
+              "label_zh": "基金、賭博、虛擬貨幣、轉帳匯款與境外投資平台",
+              "note_only": true,
+              "source_id": "src-ctbc-linepay-faq"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付平台",
+              "source_id": "src-ctbc-nofeedback-2026",
+              "quote": "聯合信用卡處理中心小額支付平台等",
+              "micropay": true,
+              "inherited_from": "bank-ctbc"
+            }
+          ]
+        },
+        {
+          "id": "ctbc-linepay@2027",
+          "period_kind": "half_year",
+          "period_label": "2027 年",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-55b4c582ebb5",
+            "src-ctbc-linepay",
+            "src-ctbc-linepay-guide",
+            "src-ctbc-linepay-travel",
+            "src-ctbc-linepay-page-r11",
+            "src-ctbc-linepay-notice-r11",
+            "src-expiry1231-55b4c582ebb5"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。國內與國外一般消費回饋 1%，沒有上限。國外實體商店面對面消費合計 2.8%，其中 1.8% 為加碼。需完成卡片與台灣 LINE Pay 帳戶綁定。查證日期：2026-12-31。",
           "rules": [
             {
               "id": "base",
@@ -7819,7 +8019,7 @@
           "period_label": "2026/9–12",
           "valid_from": "2026-09-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -8040,6 +8240,276 @@
               "cap_scope": "uniopen-ovs8",
               "cap_twd_max": 500,
               "max_spend_twd": 6250
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-convenience",
+              "label_zh": "全家、萊爾富、OK 超商（中信不回饋交易項目；7-ELEVEN 屬統一集團，官網 FAQ 寫有 1%＋2%）",
+              "merchant_ids": [
+                "familymart",
+                "hilife",
+                "okmart"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-eea-physical",
+              "label_zh": "部分歐洲國家（歐洲經濟區、英國等 31 國）實體商店",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB",
+                "IS",
+                "LI",
+                "NO"
+              ],
+              "physical_only": true,
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-bills",
+              "label_zh": "水電瓦斯等公用事業費用（含超商代繳）",
+              "category_ids": [
+                "utilities"
+              ],
+              "source_id": "src-ctbc-uniopen-faq"
+            },
+            {
+              "id": "x-tel",
+              "label_zh": "電信費（各種繳費方式；門市買手機等商品不在此限）",
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "學費、稅款、規費、公立醫療費用、縣市路邊停車費",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "medical",
+                "street_parking"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值卡、儲值金（含自動加值）、eTag 儲值",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-px",
+              "label_zh": "全聯、大全聯（含 PX Pay、全支付）",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ctbc-nofeedback-2026"
+            },
+            {
+              "id": "x-ctbc-general",
+              "label_zh": "中信「不回饋交易項目」（未存檔，待補）",
+              "note_only": true,
+              "source_id": "src-ctbc-uniopen"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付平台",
+              "source_id": "src-ctbc-nofeedback-2026",
+              "quote": "聯合信用卡處理中心小額支付平台等",
+              "micropay": true,
+              "inherited_from": "bank-ctbc"
+            }
+          ]
+        },
+        {
+          "id": "ctbc-uniopen@2027h1",
+          "period_kind": "custom",
+          "period_label": "2027/1/1–6/30",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-d70ee4008ba1",
+            "src-ctbc-uniopen",
+            "src-ctbc-uniopen-faq",
+            "src-ctbc-uniopen-page-r11",
+            "src-ctbc-uniopen-faq-r11",
+            "src-ctbc-uniopen-mkt-r11",
+            "src-expiry1231-a4cfd0a9bf10"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-06-30。國內一般消費 1%、國外一般消費 2%，無上限。統一企業集團加碼 2%，每戶每月上限 300 點。綁定 icash Pay 單筆滿 199 元最高加碼 3%。國外實體商店另有 1% 及 3% 加碼，後者每戶每月上限 400 點。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base-dom",
+              "label_zh": "國內一般消費",
+              "scope": "general_domestic",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費（外幣或國別非台灣，含線上）",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "rate_bp": 200,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "group",
+              "label_zh": "統一企業集團加碼",
+              "scope": "merchant",
+              "merchant_ids": [
+                "seven-eleven",
+                "cosmed",
+                "starbucks",
+                "carrefour",
+                "lejiakang",
+                "yahoo-shopping",
+                "books-com",
+                "speedmall-fuel",
+                "mister-donut"
+              ],
+              "rate_bp": 200,
+              "stack": "adds",
+              "quote": "統一企業集團消費最高3% *國內一般消費1%(回饋無上限) *統一企業集團加碼2%",
+              "quote_source_id": "src-ctbc-uniopen-page-r11",
+              "evidence": [
+                {
+                  "source_id": "src-ctbc-uniopen-page-r11",
+                  "start": 6405,
+                  "end": 6446
+                }
+              ],
+              "incremental": true,
+              "cap_amount_twd": 300,
+              "cap_period": "month",
+              "cap_scope": "uniopen-group",
+              "override_exclusions": [
+                "x-convenience"
+              ],
+              "cap_twd_max": 300,
+              "max_spend_twd": 15000
+            },
+            {
+              "id": "icash",
+              "label_zh": "綁 icash Pay 單筆滿 199 元加碼",
+              "scope": "merchant",
+              "merchant_ids": [
+                "seven-eleven",
+                "cosmed",
+                "starbucks",
+                "carrefour",
+                "lejiakang",
+                "mister-donut"
+              ],
+              "payment_methods": [
+                "icash_pay"
+              ],
+              "rate_bp": 300,
+              "stack": "adds",
+              "quote": "綁定icash Pay單筆消費滿NT199元最高加碼3%",
+              "quote_source_id": "src-expiry1231-d70ee4008ba1",
+              "incremental": true,
+              "min_txn_twd": 199,
+              "cap_amount_twd": 150,
+              "cap_period": "month",
+              "cap_scope": "uniopen-icash",
+              "override_exclusions": [
+                "x-convenience"
+              ],
+              "quota_limited_zh": "全體 icash Pay 會員每月總回饋上限 250 萬點，額滿即停，以 icash 官網公告為準",
+              "conditions_zh": "官網寫「最高」加碼 3%，限 icash Pay 指定商店的一般商品交易；每位 icash Pay 會員每月上限 150 點，全體每月 250 萬點，額滿以 icash 官網公告為準。本站只在統一集團主要通路計入，其他店家請以官網為準。",
+              "cap_twd_max": 150,
+              "max_spend_twd": 5000
+            },
+            {
+              "id": "ovs-physical",
+              "label_zh": "國外實體商店加碼",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "physical_store_only": true,
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "rate_bp": 100,
+              "stack": "adds",
+              "quote": "國外實體商店消費加碼1% 回饋無上限",
+              "quote_source_id": "src-ctbc-uniopen-page-r11",
+              "evidence": [
+                {
+                  "source_id": "src-ctbc-uniopen-page-r11",
+                  "start": 6674,
+                  "end": 6692
+                }
+              ],
+              "incremental": true,
+              "cap_period": "none"
+            },
+            {
+              "id": "ovs-physical-8",
+              "label_zh": "國外實體商店再加碼",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "physical_store_only": true,
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "rate_bp": 300,
+              "stack": "adds",
+              "quote": "國外實體商店消費再加碼3%",
+              "quote_source_id": "src-expiry1231-d70ee4008ba1",
+              "incremental": true,
+              "cap_amount_twd": 400,
+              "cap_period": "month",
+              "cap_scope": "uniopen-ovs8",
+              "cap_twd_max": 400,
+              "max_spend_twd": 13333
             }
           ],
           "exclusions": [
@@ -34448,7 +34918,7 @@
           "period_label": "2026H2",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-11-23",
@@ -34461,6 +34931,244 @@
           ],
           "corroborating_source_ids": [],
           "notes_zh": "2026-11-23 重抓官網卡片頁：基礎回饋、DAWAY GO 加碼、新戶再加碼的比例與上限都沒變，只新增 Weverse、韓國 Starfield 等海外指定店家活動，本站沒有對應商店所以沒列。DAWAY 卡在一般消費定義的英國／歐盟實體商店排除卡別名單內。",
+          "rules": [
+            {
+              "id": "base-dom",
+              "label_zh": "國內一般消費",
+              "scope": "general_domestic",
+              "rate_bp": 50,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費",
+              "scope": "general_overseas",
+              "rate_bp": 250,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "go-lp",
+              "label_zh": "DAWAY GO 綁 LINE Pay 加碼",
+              "scope": "wallet",
+              "wallet_ids": [
+                "line_pay"
+              ],
+              "payment_methods": [
+                "line_pay"
+              ],
+              "user_tier": "daway_go",
+              "rate_bp": 150,
+              "stack": "adds",
+              "quote": "一般消費綁定LINE Pay國內最高享LINE POINTS 8%；國外最高享 LINE POINTS 10%",
+              "quote_source_id": "src-sinopac-daway-card-20261123",
+              "incremental": true,
+              "cap_amount_twd": 300,
+              "cap_period": "statement",
+              "cap_scope": "daway-go",
+              "cap_twd_max": null,
+              "max_spend_twd": null,
+              "cap_points_max": 300
+            },
+            {
+              "id": "new-lp",
+              "label_zh": "新戶 綁 LINE Pay 加碼",
+              "scope": "wallet",
+              "wallet_ids": [
+                "line_pay"
+              ],
+              "payment_methods": [
+                "line_pay"
+              ],
+              "user_tier": "new_customer",
+              "rate_bp": 600,
+              "stack": "adds",
+              "quote": "DAWAY卡 LINE Pay 新戶再加碼",
+              "quote_source_id": "src-sinopac-daway-card-20261123",
+              "eligibility": "new_cardholder",
+              "incremental": true,
+              "cap_amount_twd": 500,
+              "cap_period": "statement",
+              "cap_scope": "daway-new",
+              "conditions_zh": "新戶也同時享 DAWAY GO 加碼（官網試算範例）。",
+              "cap_twd_max": null,
+              "max_spend_twd": null,
+              "cap_points_max": 500
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-eu-physical",
+              "label_zh": "英國及歐盟國家實體商店（DAWAY 卡屬指定卡別）",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB"
+              ],
+              "physical_only": true,
+              "source_id": "src-sinopac-general-def",
+              "quote": "指定卡別一般消費回饋項目排除英國及歐盟商店實體交易"
+            },
+            {
+              "id": "x-pxmart",
+              "label_zh": "全聯、大全聯",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-sinopac-general-def"
+            },
+            {
+              "id": "x-convenience",
+              "label_zh": "連鎖便利商店",
+              "category_ids": [
+                "convenience"
+              ],
+              "source_id": "src-sinopac-general-def"
+            },
+            {
+              "id": "x-stored-value",
+              "label_zh": "信用卡自動儲值",
+              "payment_methods": [
+                "easycard_autoload"
+              ],
+              "source_id": "src-sinopac-general-def"
+            },
+            {
+              "id": "x-installment",
+              "label_zh": "分期交易",
+              "note_only": true,
+              "source_id": "src-sinopac-general-def"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "公共事業費用",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "公共事業費用",
+              "category_ids": [
+                "utilities"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-stored",
+              "label_zh": "信用卡自動儲值金",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "信用卡自動儲值金",
+              "category_ids": [
+                "stored_value"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、公路養管費、規費、罰款",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "稅款、公路養管費（原汽燃費）",
+              "category_ids": [
+                "tax"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-medical",
+              "label_zh": "醫療費",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "稅款、公路養管費（原汽燃費）、醫療費、學費、規費、罰款",
+              "category_ids": [
+                "medical"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-tuition",
+              "label_zh": "學費",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "稅款、公路養管費（原汽燃費）、醫療費、學費、規費、罰款",
+              "category_ids": [
+                "tuition"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-payplatform",
+              "label_zh": "各繳費及支付平台繳納之各項費用（含約定扣繳電信）",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "透過各繳費及支付平台（舉例說明：有無繳納手續費之 i 繳費",
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付平台特約商店",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "透過「聯合信用卡處理中心」提供之小額支付平台特約商店",
+              "micropay": true,
+              "inherited_from": "bank-sinopac"
+            },
+            {
+              "id": "x-parking",
+              "label_zh": "停車場、eTag 自動儲值與智慧停車",
+              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "quote": "停車場等各型態付款之消費、 eTag 自動儲值、 eTag 智慧停車費用",
+              "category_ids": [
+                "parking"
+              ],
+              "inherited_from": "bank-sinopac"
+            }
+          ]
+        },
+        {
+          "id": "sinopac-daway@2027h1",
+          "period_kind": "half_year",
+          "period_label": "2027 上半年",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-717b45584391",
+            "src-sinopac-daway-card-20261123",
+            "src-sinopac-daway-card",
+            "src-sinopac-daway-event",
+            "src-sinopac-general-def",
+            "src-expiry1231-717b45584391"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-06-30。國內一般消費 0.5%、國外一般消費 2.5%，無上限。符合 DAWAY GO 條件並使用 LINE Pay，加碼 1.5%，每期上限 300 點；新戶另加 6%，每期上限 500 點。查證日期：2026-12-31。",
           "rules": [
             {
               "id": "base-dom",
@@ -37390,7 +38098,7 @@
           "period_label": "2026 下半年",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-22",
           "verified_at": "2026-10-31",
@@ -37485,6 +38193,225 @@
               "cap_scope": "mitsui-7",
               "valid_from": "2026-07-01",
               "valid_to": "2026-12-31",
+              "requires_registration": true,
+              "conditions_zh": "限 MCC 5811–5814 的實體餐飲（台灣與國外都算）；位於百貨公司／商場／飯店內的店、透過第三方平台或行動支付（含 Apple Pay 等）的交易、MITSUI OUTLET PARK 館內餐飲、小額支付平台（如麥當勞、50嵐）都不算。和全盈+PAY 共用每期 100 元上限。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 1428
+            },
+            {
+              "id": "mitsui",
+              "label_zh": "MITSUI OUTLET PARK 館內 0.5% 豐點",
+              "scope": "merchant",
+              "merchant_ids": [
+                "mitsui-outlet"
+              ],
+              "rate_bp": 50,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "館內累計 3 萬元以上改為 1%。"
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-px-cvs",
+              "label_zh": "全聯、大全聯、連鎖便利商店",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、醫療費、學費、規費、公共事業費",
+              "category_ids": [
+                "tax",
+                "medical",
+                "tuition",
+                "utilities"
+              ],
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-tel",
+              "label_zh": "電信費（永豐公用事業費含中華電信費、不屬一般消費；繳費及支付平台繳納之各項費用亦不回饋）",
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-sinopac-general-def-2026h2-r14"
+            },
+            {
+              "id": "x-stored",
+              "label_zh": "自動儲值",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特約商店",
+              "micropay": true,
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-park",
+              "label_zh": "停車場、eTag",
+              "category_ids": [
+                "parking"
+              ],
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "繳費平台、境外投資平台、分期交易等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-sinopac-general-2026h2"
+            },
+            {
+              "id": "x-eu",
+              "label_zh": "英國與歐盟實體商店交易",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB"
+              ],
+              "physical_only": true,
+              "source_id": "src-sinopac-general-2026h2"
+            }
+          ]
+        },
+        {
+          "id": "sinopac-mitsui-outlet@2027h1",
+          "period_kind": "half_year",
+          "period_label": "2027 上半年",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-2f8f5bea4574",
+            "src-sinopac-mitsui-browser",
+            "src-sinopac-mitsui-20261030",
+            "src-sinopac-mitsui-r10",
+            "src-expiry1231-2f8f5bea4574"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-06-30。館外一般消費回饋 0.3% 豐點；館內 0.5%，累計滿 3 萬元為 1%。館外餐飲與全盈+PAY 回饋 7%，每期共用上限 100 元。須登錄、使用電子或行動帳單，並設定永豐帳戶自動扣繳。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "館外一般消費 0.3% 豐點",
+              "scope": "general_domestic",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費 0.3% 豐點",
+              "scope": "general_overseas",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "pluspay7",
+              "label_zh": "全盈+PAY 特選通路 7% 刷卡金（需登錄＋任務）",
+              "scope": "wallet",
+              "merchant_ids": [
+                "familymart",
+                "pchome",
+                "watsons"
+              ],
+              "exclude_category_ids": [
+                "bills",
+                "stored_value",
+                "parking"
+              ],
+              "partner_merchants_only": true,
+              "domestic_only": true,
+              "payment_methods": [
+                "pluspay"
+              ],
+              "requires_task": "mitsui_7pct",
+              "rate_bp": 700,
+              "reward_unit_zh": "刷卡金",
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "statement",
+              "cap_scope": "mitsui-7",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-06-30",
+              "override_exclusions": [
+                "x-px-cvs"
+              ],
+              "requires_registration": true,
+              "conditions_zh": "全盈+PAY 綁本卡在國內全盈+PAY 合作通路消費。官網寫全盈+PAY 合作通路都適用，只舉例全家（繳費稅等代收代付不算）、PChome、q CHICKEN、你訂、慈濟基金會、屈臣氏、寧夏商圈。本站在官網點名的店、本站查證收全盈+PAY 的店，以及全盈+PAY 錢包排行的一般情境計入；其他具名商店沒查證收不收全盈+PAY，不計入。回饋是刷卡金（次期帳單折抵），不是豐點。和館外餐飲共用每期 100 元上限。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 1428
+            },
+            {
+              "id": "dining7",
+              "label_zh": "館外實體餐飲 7% 刷卡金（需登錄＋任務）",
+              "scope": "category",
+              "category_ids": [
+                "dining"
+              ],
+              "exclude_merchant_ids": [
+                "mitsui-outlet"
+              ],
+              "exclude_category_ids": [
+                "delivery",
+                "bakery"
+              ],
+              "exclude_micropay": true,
+              "physical_store_only": true,
+              "payment_methods": [
+                "physical"
+              ],
+              "requires_task": "mitsui_7pct",
+              "rate_bp": 700,
+              "reward_unit_zh": "刷卡金",
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "statement",
+              "cap_scope": "mitsui-7",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-06-30",
               "requires_registration": true,
               "conditions_zh": "限 MCC 5811–5814 的實體餐飲（台灣與國外都算）；位於百貨公司／商場／飯店內的店、透過第三方平台或行動支付（含 Apple Pay 等）的交易、MITSUI OUTLET PARK 館內餐飲、小額支付平台（如麥當勞、50嵐）都不算。和全盈+PAY 共用每期 100 元上限。",
               "cap_twd_max": 100,
@@ -41333,13 +42260,11 @@
           "period_kind": "custom",
           "period_label": "2026/9/15–2027/12/31",
           "valid_from": "2026-09-15",
-          "valid_to": "2027-12-31",
-          "next_period_announced": false,
+          "valid_to": "2026-12-31",
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-22",
           "verified_at": "2026-10-31",
-          "verified_ai": "2026-11-13",
-          "verified_ai_hash": "0e3083be27687b62",
           "confidence": "official_x2",
           "source_ids": [
             "src-taishin-familymart-richart-page",
@@ -41874,6 +42799,715 @@
               "incremental": false,
               "cap_period": "none",
               "valid_from": "2026-09-15",
+              "valid_to": "2026-12-31",
+              "conditions_zh": "保費一次付清最高 1.3%，不限方案；不含國外保險、躉繳、投資型保費（不回饋項目另列三商美邦、彈性繳保費）。"
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-media",
+              "label_zh": "YouTube、Spotify、TikTok、Apple 媒體服務、Google 產品服務",
+              "merchant_ids": [
+                "youtube-premium",
+                "spotify",
+                "apple-services",
+                "google-play",
+                "google-one"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-eu-physical",
+              "label_zh": "部分歐洲國家實體商店（Richart 卡為例外，仍有回饋）",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB",
+                "IS",
+                "LI",
+                "NO"
+              ],
+              "physical_only": true,
+              "not_applicable_to_this_card": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-pxmart",
+              "label_zh": "全聯、大全聯",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-convenience",
+              "label_zh": "便利商店（7-11、全家、萊爾富、OK；7-11／全家用台新Pay 且切 Pay著刷或天天刷例外）",
+              "category_ids": [
+                "convenience"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-cvs-hilife-ok",
+              "label_zh": "萊爾富、OK 各種付款方式都不回饋（台新Pay 例外只限 7-11、全家）",
+              "merchant_ids": [
+                "hilife",
+                "okmart"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-stored-value",
+              "label_zh": "儲值卡自動加值",
+              "payment_methods": [
+                "easycard_autoload"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-stored-value-cat",
+              "label_zh": "儲值卡（悠遊卡、icash、一卡通）加值、Samsung Pay 悠遊卡加值",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-taishin-restricted-r11"
+            },
+            {
+              "id": "x-utilities",
+              "label_zh": "水電瓦斯、電信費、eTag 儲值、學費等代扣繳（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities",
+                "tuition"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-taishin-restricted-r11"
+            },
+            {
+              "id": "x-parking",
+              "label_zh": "路邊停車費",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡中心小額支付特店（停車場、麥當勞等連鎖速食）與路邊停車費，用任何支付方式都不回饋",
+              "category_ids": [
+                "parking"
+              ],
+              "micropay": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "稅費、規費、罰鍰",
+              "category_ids": [
+                "tax"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-platforms",
+              "label_zh": "各繳費平台（e-Bill、i繳費、醫指付、台新繳費中心等）",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-installment",
+              "label_zh": "分期交易",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-gambling",
+              "label_zh": "博奕類交易、境外投資平台",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            }
+          ]
+        },
+        {
+          "id": "taishin-familymart-richart@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-taishin-familymart-richart-page",
+            "src-taishin-familymart-richart-page-r11",
+            "src-expiry1231-0a17b3979ecc"
+          ],
+          "corroborating_source_ids": [
+            "src-taishin-richart-card",
+            "src-taishin-restricted",
+            "src-taishin-restricted-r11"
+          ],
+          "notes_zh": "2026/9/15 起全家Fish聯名卡更名為全家Richart聯名卡，同樣適用台新Richart卡的「切換刷」7+1 方案（2026/9/15–2027/12/31，方案與費率照台新Richart卡建檔）；另加全家店內加碼。全家店內 Pay著刷最高 3.8%、Fa點 5 倍送（單筆滿 100 元送 500 Fa點）；切天天刷 Fa點 3 倍送，台新Point 費率官網只寫「最高 3.8%」，本站只建 Pay著刷。全家代收、代售、儲值、菸品、網購取貨等不算。指定通路的消費每期帳單最多認列到「永久信用額度 + 30 萬元」。2026-10-31 依官網重新核對：切換刷方案通路與台新Richart卡相同，一起修正台新Pay（限國內）／台新Pay+（日韓）、好饗刷售票與外送範圍、天天刷充電範圍，並補上漏建通路。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "一般消費",
+              "scope": "general_domestic",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "一般消費（海外）",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "chill-10-2027q1",
+              "label_zh": "Chill刷 2.0 瘋聚會、日常續命、放肆開吃",
+              "scope": "merchant",
+              "merchant_ids": [
+                "chan-chi",
+                "haidilao",
+                "umai-yakiniku",
+                "chalu-yakiniku",
+                "50lan",
+                "dezheng",
+                "wootea",
+                "guiji",
+                "ugtea",
+                "dingtea",
+                "kebuke",
+                "louisa",
+                "cafein",
+                "arabica",
+                "compose-coffee",
+                "sushiro",
+                "kura-sushi"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 1000
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "override_exclusions": [
+                "x-micropay"
+              ],
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，在 Richart Life App 切換。最高 10% 的名單：瘋聚會（詹記、萬客什鍋、海底撈、屋馬、茶六、新村站著吃、燒肉政宗、碳佐麻里、雞湯大叔、酒吧等）、日常續命（50嵐、得正、五桐號、龜記、UG、叮哥、可不可、路易莎、CAFE!N、%Arabica、COMPOSE 等）、放肆開吃（壽司郎、藏壽司、起家雞、bb.q、橋村炸雞等）。本站只列有收錄的商店。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "chill-5-2027q1",
+              "label_zh": "Chill刷 2.0 追星、追劇、寵物、保健、健身、時尚",
+              "scope": "merchant",
+              "merchant_ids": [
+                "ani-gamer",
+                "animate",
+                "kobo",
+                "readmoo",
+                "netflix",
+                "disney-plus",
+                "elta",
+                "petpark",
+                "et-pet",
+                "anytime-fitness",
+                "fitness-factory",
+                "world-gym",
+                "adidas",
+                "new-balance",
+                "nike",
+                "lululemon",
+                "pinkoi",
+                "marie-home"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 500
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，最高 5%：應援追星（WEVERSE、K-MONSTAR 等）、熬夜追更（巴哈姆特、BOOK WALKER、Animate、KOBO、讀墨、Netflix、Disney+、愛爾達）、毛孩當家（寵物公園、東森寵物雲等）、營養補給、體態養成（健身工廠、World Gym、Anytime Fitness 等）、時尚品味（Adidas、New Balance、Nike、lululemon、Pinkoi、瑪黑家居等）。本站只列有收錄的商店；2026 年名單內的 PUMA 不在 2027 名單。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "chill-33-2027q1",
+              "label_zh": "Chill刷 2.0 數位外掛",
+              "scope": "merchant",
+              "merchant_ids": [
+                "dji",
+                "shopee",
+                "coupang",
+                "uber-eats"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，數位外掛最高 3.3%：DJI、Insta360、蝦皮、酷澎、Uber Eats。2026 年名單內的 Apple Store、淘寶不在 2027 名單。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "pay-taishin",
+              "label_zh": "Pay著刷 台新Pay（國內，含 TWQR）",
+              "scope": "wallet",
+              "wallet_ids": [
+                "taishin_pay"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "taishin_pay"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 380
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-convenience"
+              ],
+              "conditions_zh": "限國內，要在收台新Pay（含 TWQR 台灣Pay 場域）的店用台新Pay 付款，帳單摘要要有「ＴＳ＊」或「T-」。7-11、全家只有用台新Pay（且切 Pay著刷或天天刷）才有回饋，超商單筆最多 3,000 元，代收代售、禮物卡、儲值不算。"
+            },
+            {
+              "id": "pay-taishin-plus",
+              "label_zh": "Pay著刷 台新Pay+（日韓合作通路）",
+              "scope": "wallet",
+              "wallet_ids": [
+                "taishin_pay_plus"
+              ],
+              "partner_merchants_only": true,
+              "currency_rule": "foreign_only",
+              "payment_methods": [
+                "taishin_pay_plus"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 380
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "台新Pay+ 只能在日本、韓國的合作通路用（例如日本 LAWSON、BicCamera，韓國 GS25、DAISO），帳單摘要要有「台新電子支付」；官網寫日韓交易另免 1.5% 國外交易服務費。",
+              "waives_fx_fee": true
+            },
+            {
+              "id": "fm-pay",
+              "label_zh": "Pay著刷 全家店內（實體卡或三大國際 Pay）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "familymart"
+              ],
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "taishin_pay"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 380
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_to": "2026-12-31",
+              "override_exclusions": [
+                "x-convenience"
+              ],
+              "conditions_zh": "2026/9/15–12/31 聯名卡專屬；台新Point 加碼與「切換刷」共用每期上限（永久額度＋30 萬元）。另送 Fa點（Pay著刷單筆滿 100 元送 500 點、天天刷送 300 點，Fa點每月合計上限 100,000 點），本站未計入。"
+            },
+            {
+              "id": "pay-linepay",
+              "label_zh": "Pay著刷 LINE Pay／全盈+Pay",
+              "scope": "wallet",
+              "wallet_ids": [
+                "line_pay",
+                "pluspay"
+              ],
+              "currency_rule": "twd_only",
+              "domestic_only": true,
+              "payment_methods": [
+                "line_pay",
+                "pluspay"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 230
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "限台灣、新臺幣交易。"
+            },
+            {
+              "id": "daily-cvs",
+              "label_zh": "天天刷 7-11、全家（限台新Pay）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "seven-eleven",
+                "familymart"
+              ],
+              "payment_methods": [
+                "taishin_pay"
+              ],
+              "plan_key": "daily",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-convenience"
+              ]
+            },
+            {
+              "id": "daily",
+              "label_zh": "天天刷 量販、交通、加油充電、藥妝",
+              "scope": "merchant",
+              "merchant_ids": [
+                "carrefour",
+                "lejiakang",
+                "rt-mart",
+                "donki",
+                "lopia",
+                "tra",
+                "thsr",
+                "taiwan-taxi",
+                "line-go",
+                "yoxi",
+                "uber",
+                "bolt",
+                "cpc",
+                "npc",
+                "npc-ev",
+                "evoasis",
+                "evalue",
+                "chemaji",
+                "poya",
+                "cosmed",
+                "watsons",
+                "medfirst",
+                "dashu",
+                "tintin",
+                "yo-chuan"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "daily",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "臺鐵、高鐵限官方購票通路。充電只限官網列的全國特急電、EVOASIS、華城電能 EVALUE（另有 USPACE 停車費）；Uber、Bolt 限臺灣新臺幣交易。藥品、嬰兒奶粉不算。"
+            },
+            {
+              "id": "big",
+              "label_zh": "大筆刷 指定百貨、Outlet、居家、服飾",
+              "scope": "merchant",
+              "category_ids": [
+                "outlet"
+              ],
+              "merchant_ids": [
+                "shin-kong-mitsukoshi",
+                "sogo",
+                "fe21",
+                "breeze",
+                "ikea",
+                "uniqlo",
+                "taipei-101-mall",
+                "hanshin",
+                "hanshin-arena",
+                "bigcity",
+                "kssogo",
+                "chungyo",
+                "lalaport",
+                "syntrend",
+                "marie-home",
+                "nanfang",
+                "qsquare",
+                "dream-mall",
+                "uni-jr",
+                "eslite",
+                "holytone",
+                "hola",
+                "nitori",
+                "gu",
+                "zara",
+                "net",
+                "lululemon"
+              ],
+              "exclude_merchant_ids": [
+                "lihpao-outlet"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "big",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "百貨內的店中店不算，依官網認定；誠品只算誠品生活，誠品書店不算；用百貨自家支付（101 Pay、微風錢包等）不算，skm pay 例外。"
+            },
+            {
+              "id": "dining",
+              "label_zh": "好饗刷 餐廳、外送、售票、KTV",
+              "scope": "category",
+              "category_ids": [
+                "dining",
+                "ktv"
+              ],
+              "merchant_ids": [
+                "wowprime",
+                "uber-eats",
+                "foodpanda",
+                "kktix",
+                "tixcraft",
+                "funnow",
+                "ticket-com",
+                "kham",
+                "opentix",
+                "regent",
+                "cloud-hotel",
+                "marriott",
+                "lakeshore",
+                "hotel-royal",
+                "howard"
+              ],
+              "exclude_merchant_ids": [
+                "shopee-food"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "wowprime_pay"
+              ],
+              "plan_key": "dining",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "限臺灣新臺幣交易。全臺餐飲不含餐券；外送只限 Uber Eats、foodpanda；售票只限拓元、KKTIX、年代、寬宏、OPENTIX、FunNow（電影院不在名單）；指定飯店清單見官網。小額支付特店（速食、連鎖飲料等）仍不回饋。"
+            },
+            {
+              "id": "digital",
+              "label_zh": "數趣刷 網購、遊戲影音、AI 服務",
+              "scope": "merchant",
+              "merchant_ids": [
+                "shopee",
+                "momo",
+                "coupang",
+                "pchome",
+                "taobao",
+                "amazon",
+                "books-com",
+                "steam",
+                "netflix",
+                "disney-plus",
+                "chatgpt",
+                "claude",
+                "payeasy",
+                "iherb",
+                "olive-young",
+                "farfetch",
+                "hahow",
+                "mycard",
+                "beanfun",
+                "notion",
+                "canva",
+                "perplexity",
+                "etmall",
+                "shein",
+                "playstation-store",
+                "nintendo-eshop"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "digital",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "網購要用輸入卡號或支援的行動支付；LINE Pay 不適用此方案。"
+            },
+            {
+              "id": "travel",
+              "label_zh": "玩旅刷 海外、航空、訂房、旅行社",
+              "scope": "category",
+              "category_ids": [
+                "overseas",
+                "airline",
+                "hotel_booking",
+                "travel_agency"
+              ],
+              "exclude_merchant_ids": [
+                "ana",
+                "koreanair"
+              ],
+              "includes_general_overseas": true,
+              "cross_border_twd": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "taishin_pay_plus",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "travel",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-eu-physical"
+              ],
+              "conditions_zh": "海外含實體與線上、含歐洲國家交易。"
+            },
+            {
+              "id": "holiday",
+              "label_zh": "假日刷 國定例假日不限通路",
+              "scope": "general_domestic",
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay",
+                "pluspay"
+              ],
+              "plan_key": "holiday",
+              "day_rule": "holiday",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 200
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "國定例假日依行政院人事行政總處公告（不含天災假）；含線上投保與手動刷卡繳保費。"
+            },
+            {
+              "id": "insurance",
+              "label_zh": "保費（免切換）",
+              "scope": "category",
+              "category_ids": [
+                "insurance"
+              ],
+              "exclude_merchant_ids": [
+                "mli"
+              ],
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "taishin_pay"
+              ],
+              "rate_bp": 130,
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
               "valid_to": "2027-12-31",
               "conditions_zh": "保費一次付清最高 1.3%，不限方案；不含國外保險、躉繳、投資型保費（不回饋項目另列三商美邦、彈性繳保費）。"
             }
@@ -43017,13 +44651,11 @@
           "period_kind": "custom",
           "period_label": "2026/7–2027/12",
           "valid_from": "2026-07-01",
-          "valid_to": "2027-12-31",
-          "next_period_announced": false,
+          "valid_to": "2026-12-31",
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
-          "verified_ai": "2026-11-13",
-          "verified_ai_hash": "f2519bb3ebbd8da5",
           "confidence": "official_only",
           "source_ids": [
             "src-taishin-richart-card",
@@ -43541,6 +45173,699 @@
               "incremental": false,
               "cap_period": "none",
               "valid_from": "2026-07-01",
+              "valid_to": "2026-12-31",
+              "conditions_zh": "保費一次付清最高 1.3%，不限方案；不含國外保險、躉繳、投資型保費（不回饋項目另列三商美邦、彈性繳保費）。"
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-media",
+              "label_zh": "YouTube、Spotify、TikTok、Apple 媒體服務、Google 產品服務",
+              "merchant_ids": [
+                "youtube-premium",
+                "spotify",
+                "apple-services",
+                "google-play",
+                "google-one"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-eu-physical",
+              "label_zh": "部分歐洲國家實體商店（Richart 卡為例外，仍有回饋）",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB",
+                "IS",
+                "LI",
+                "NO"
+              ],
+              "physical_only": true,
+              "not_applicable_to_this_card": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-pxmart",
+              "label_zh": "全聯、大全聯",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-convenience",
+              "label_zh": "便利商店（7-11、全家、萊爾富、OK；7-11／全家用台新Pay 且切 Pay著刷或天天刷例外）",
+              "category_ids": [
+                "convenience"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-cvs-hilife-ok",
+              "label_zh": "萊爾富、OK 各種付款方式都不回饋（台新Pay 例外只限 7-11、全家）",
+              "merchant_ids": [
+                "hilife",
+                "okmart"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-stored-value",
+              "label_zh": "儲值卡自動加值",
+              "payment_methods": [
+                "easycard_autoload"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-stored-value-cat",
+              "label_zh": "儲值卡（悠遊卡、icash、一卡通）加值、Samsung Pay 悠遊卡加值",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-taishin-restricted-r11"
+            },
+            {
+              "id": "x-utilities",
+              "label_zh": "水電瓦斯、電信費、eTag 儲值、學費等代扣繳（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities",
+                "tuition"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-taishin-restricted-r11"
+            },
+            {
+              "id": "x-parking",
+              "label_zh": "路邊停車費",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡中心小額支付特店（停車場、麥當勞等連鎖速食）與路邊停車費，用任何支付方式都不回饋",
+              "category_ids": [
+                "parking"
+              ],
+              "micropay": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "稅費、規費、罰鍰",
+              "category_ids": [
+                "tax"
+              ],
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-platforms",
+              "label_zh": "各繳費平台（e-Bill、i繳費、醫指付、台新繳費中心等）",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-installment",
+              "label_zh": "分期交易",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            },
+            {
+              "id": "x-gambling",
+              "label_zh": "博奕類交易、境外投資平台",
+              "note_only": true,
+              "source_id": "src-taishin-restricted"
+            }
+          ]
+        },
+        {
+          "id": "taishin-richart@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-taishin-richart-card",
+            "src-taishin-richart-minisite",
+            "src-taishin-restricted",
+            "src-taishin-richart-card-r11",
+            "src-taishin-restricted-r11",
+            "src-expiry1231-b5b78b670c89"
+          ],
+          "corroborating_source_ids": [],
+          "conflicts": [
+            {
+              "field": "valid_to",
+              "zh": "官網卡片頁原文「活動期間：2026/7/1–2027/12/31之消費適用」；第二來源（台灣信用卡指南）寫現行版到 2027/3/31。本站採官網。",
+              "adopted": "official"
+            },
+            {
+              "field": "fuel_plan",
+              "zh": "官網方案總表把「加油充電」寫在好饗刷，但詳細通路表列在天天刷。本站依詳細通路表放在天天刷，使用前請在 App 確認。",
+              "adopted": "official_detail"
+            }
+          ],
+          "notes_zh": "指定通路的消費每期帳單最多認列到「永久信用額度 + 30 萬元」。台北捷運感應支付只給一般 0.3%。2026-10-31 依官網重新核對各方案通路：台新Pay 3.8% 限國內、台新Pay+ 只在日韓合作通路；好饗刷售票只限 6 家售票平台（不含電影院）、外送只限 Uber Eats 和 foodpanda；天天刷充電只限官網列的 3 家；補上 Chill刷 與天天刷官網有列、本站漏建的通路。新申辦 60 天內不論有沒有自扣都享 Level 2，屬新戶優惠，本站不計入。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "一般消費",
+              "scope": "general_domestic",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "一般消費（海外）",
+              "scope": "general_overseas",
+              "cross_border_twd": true,
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "chill-10-2027q1",
+              "label_zh": "Chill刷 2.0 瘋聚會、日常續命、放肆開吃",
+              "scope": "merchant",
+              "merchant_ids": [
+                "chan-chi",
+                "haidilao",
+                "umai-yakiniku",
+                "chalu-yakiniku",
+                "50lan",
+                "dezheng",
+                "wootea",
+                "guiji",
+                "ugtea",
+                "dingtea",
+                "kebuke",
+                "louisa",
+                "cafein",
+                "arabica",
+                "compose-coffee",
+                "sushiro",
+                "kura-sushi"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 1000
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "override_exclusions": [
+                "x-micropay"
+              ],
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，在 Richart Life App 切換。最高 10% 的名單：瘋聚會（詹記、萬客什鍋、海底撈、屋馬、茶六、新村站著吃、燒肉政宗、碳佐麻里、雞湯大叔、酒吧等）、日常續命（50嵐、得正、五桐號、龜記、UG、叮哥、可不可、路易莎、CAFE!N、%Arabica、COMPOSE 等）、放肆開吃（壽司郎、藏壽司、起家雞、bb.q、橋村炸雞等）。本站只列有收錄的商店。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "chill-5-2027q1",
+              "label_zh": "Chill刷 2.0 追星、追劇、寵物、保健、健身、時尚",
+              "scope": "merchant",
+              "merchant_ids": [
+                "ani-gamer",
+                "animate",
+                "kobo",
+                "readmoo",
+                "netflix",
+                "disney-plus",
+                "elta",
+                "petpark",
+                "et-pet",
+                "anytime-fitness",
+                "fitness-factory",
+                "world-gym",
+                "adidas",
+                "new-balance",
+                "nike",
+                "lululemon",
+                "pinkoi",
+                "marie-home"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 500
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，最高 5%：應援追星（WEVERSE、K-MONSTAR 等）、熬夜追更（巴哈姆特、BOOK WALKER、Animate、KOBO、讀墨、Netflix、Disney+、愛爾達）、毛孩當家（寵物公園、東森寵物雲等）、營養補給、體態養成（健身工廠、World Gym、Anytime Fitness 等）、時尚品味（Adidas、New Balance、Nike、lululemon、Pinkoi、瑪黑家居等）。本站只列有收錄的商店；2026 年名單內的 PUMA 不在 2027 名單。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "chill-33-2027q1",
+              "label_zh": "Chill刷 2.0 數位外掛",
+              "scope": "merchant",
+              "merchant_ids": [
+                "dji",
+                "shopee",
+                "coupang",
+                "uber-eats"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay"
+              ],
+              "plan_key": "chill",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-03-31",
+              "conditions_zh": "Chill刷 2.0 活動期間 2027/1/1–3/31，數位外掛最高 3.3%：DJI、Insta360、蝦皮、酷澎、Uber Eats。2026 年名單內的 Apple Store、淘寶不在 2027 名單。Level 1 最高 1.3%。"
+            },
+            {
+              "id": "pay-taishin",
+              "label_zh": "Pay著刷 台新Pay（國內，含 TWQR）",
+              "scope": "wallet",
+              "wallet_ids": [
+                "taishin_pay"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "taishin_pay"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 380
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-convenience"
+              ],
+              "conditions_zh": "限國內，要在收台新Pay（含 TWQR 台灣Pay 場域）的店用台新Pay 付款，帳單摘要要有「ＴＳ＊」或「T-」。7-11、全家只有用台新Pay（且切 Pay著刷或天天刷）才有回饋，超商單筆最多 3,000 元，代收代售、禮物卡、儲值不算。"
+            },
+            {
+              "id": "pay-taishin-plus",
+              "label_zh": "Pay著刷 台新Pay+（日韓合作通路）",
+              "scope": "wallet",
+              "wallet_ids": [
+                "taishin_pay_plus"
+              ],
+              "partner_merchants_only": true,
+              "currency_rule": "foreign_only",
+              "payment_methods": [
+                "taishin_pay_plus"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 380
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "台新Pay+ 只能在日本、韓國的合作通路用（例如日本 LAWSON、BicCamera，韓國 GS25、DAISO），帳單摘要要有「台新電子支付」；官網寫日韓交易另免 1.5% 國外交易服務費。",
+              "waives_fx_fee": true
+            },
+            {
+              "id": "pay-linepay",
+              "label_zh": "Pay著刷 LINE Pay／全盈+Pay",
+              "scope": "wallet",
+              "wallet_ids": [
+                "line_pay",
+                "pluspay"
+              ],
+              "currency_rule": "twd_only",
+              "domestic_only": true,
+              "payment_methods": [
+                "line_pay",
+                "pluspay"
+              ],
+              "plan_key": "pay",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 230
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "限台灣、新臺幣交易。"
+            },
+            {
+              "id": "daily-cvs",
+              "label_zh": "天天刷 7-11、全家（限台新Pay）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "seven-eleven",
+                "familymart"
+              ],
+              "payment_methods": [
+                "taishin_pay"
+              ],
+              "plan_key": "daily",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-convenience"
+              ]
+            },
+            {
+              "id": "daily",
+              "label_zh": "天天刷 量販、交通、加油充電、藥妝",
+              "scope": "merchant",
+              "merchant_ids": [
+                "carrefour",
+                "lejiakang",
+                "rt-mart",
+                "donki",
+                "lopia",
+                "tra",
+                "thsr",
+                "taiwan-taxi",
+                "line-go",
+                "yoxi",
+                "uber",
+                "bolt",
+                "cpc",
+                "npc",
+                "npc-ev",
+                "evoasis",
+                "evalue",
+                "chemaji",
+                "poya",
+                "cosmed",
+                "watsons",
+                "medfirst",
+                "dashu",
+                "tintin",
+                "yo-chuan"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "daily",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "臺鐵、高鐵限官方購票通路。充電只限官網列的全國特急電、EVOASIS、華城電能 EVALUE（另有 USPACE 停車費）；Uber、Bolt 限臺灣新臺幣交易。藥品、嬰兒奶粉不算。"
+            },
+            {
+              "id": "big",
+              "label_zh": "大筆刷 指定百貨、Outlet、居家、服飾",
+              "scope": "merchant",
+              "category_ids": [
+                "outlet"
+              ],
+              "merchant_ids": [
+                "shin-kong-mitsukoshi",
+                "sogo",
+                "fe21",
+                "breeze",
+                "ikea",
+                "uniqlo",
+                "taipei-101-mall",
+                "hanshin",
+                "hanshin-arena",
+                "bigcity",
+                "kssogo",
+                "chungyo",
+                "lalaport",
+                "syntrend",
+                "marie-home",
+                "nanfang",
+                "qsquare",
+                "dream-mall",
+                "uni-jr",
+                "eslite",
+                "holytone",
+                "hola",
+                "nitori",
+                "gu",
+                "zara",
+                "net",
+                "lululemon"
+              ],
+              "exclude_merchant_ids": [
+                "lihpao-outlet"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "big",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "百貨內的店中店不算，依官網認定；誠品只算誠品生活，誠品書店不算；用百貨自家支付（101 Pay、微風錢包等）不算，skm pay 例外。"
+            },
+            {
+              "id": "dining",
+              "label_zh": "好饗刷 餐廳、外送、售票、KTV",
+              "scope": "category",
+              "category_ids": [
+                "dining",
+                "ktv"
+              ],
+              "merchant_ids": [
+                "wowprime",
+                "uber-eats",
+                "foodpanda",
+                "kktix",
+                "tixcraft",
+                "funnow",
+                "ticket-com",
+                "kham",
+                "opentix",
+                "regent",
+                "cloud-hotel",
+                "marriott",
+                "lakeshore",
+                "hotel-royal",
+                "howard"
+              ],
+              "exclude_merchant_ids": [
+                "shopee-food"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "wowprime_pay"
+              ],
+              "plan_key": "dining",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "限臺灣新臺幣交易。全臺餐飲不含餐券；外送只限 Uber Eats、foodpanda；售票只限拓元、KKTIX、年代、寬宏、OPENTIX、FunNow（電影院不在名單）；指定飯店清單見官網。小額支付特店（速食、連鎖飲料等）仍不回饋。"
+            },
+            {
+              "id": "digital",
+              "label_zh": "數趣刷 網購、遊戲影音、AI 服務",
+              "scope": "merchant",
+              "merchant_ids": [
+                "shopee",
+                "momo",
+                "coupang",
+                "pchome",
+                "taobao",
+                "amazon",
+                "books-com",
+                "steam",
+                "netflix",
+                "disney-plus",
+                "chatgpt",
+                "claude",
+                "payeasy",
+                "iherb",
+                "olive-young",
+                "farfetch",
+                "hahow",
+                "mycard",
+                "beanfun",
+                "notion",
+                "canva",
+                "perplexity",
+                "etmall",
+                "shein",
+                "playstation-store",
+                "nintendo-eshop"
+              ],
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "digital",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "網購要用輸入卡號或支援的行動支付；LINE Pay 不適用此方案。"
+            },
+            {
+              "id": "travel",
+              "label_zh": "玩旅刷 海外、航空、訂房、旅行社",
+              "scope": "category",
+              "category_ids": [
+                "overseas",
+                "airline",
+                "hotel_booking",
+                "travel_agency"
+              ],
+              "exclude_merchant_ids": [
+                "ana",
+                "koreanair"
+              ],
+              "includes_general_overseas": true,
+              "cross_border_twd": true,
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "taishin_pay_plus",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay"
+              ],
+              "plan_key": "travel",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 330
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "override_exclusions": [
+                "x-eu-physical"
+              ],
+              "conditions_zh": "海外含實體與線上、含歐洲國家交易。"
+            },
+            {
+              "id": "holiday",
+              "label_zh": "假日刷 國定例假日不限通路",
+              "scope": "general_domestic",
+              "payment_methods": [
+                "physical",
+                "taishin_pay",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "line_pay",
+                "pluspay"
+              ],
+              "plan_key": "holiday",
+              "day_rule": "holiday",
+              "rate_by_tier": {
+                "level1": 130,
+                "level2": 200
+              },
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "國定例假日依行政院人事行政總處公告（不含天災假）；含線上投保與手動刷卡繳保費。"
+            },
+            {
+              "id": "insurance",
+              "label_zh": "保費（免切換）",
+              "scope": "category",
+              "category_ids": [
+                "insurance"
+              ],
+              "exclude_merchant_ids": [
+                "mli"
+              ],
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay",
+                "samsung_pay",
+                "taishin_pay"
+              ],
+              "rate_bp": 130,
+              "incremental": false,
+              "cap_period": "none",
+              "valid_from": "2027-01-01",
               "valid_to": "2027-12-31",
               "conditions_zh": "保費一次付清最高 1.3%，不限方案；不含國外保險、躉繳、投資型保費（不回饋項目另列三商美邦、彈性繳保費）。"
             }
@@ -45573,7 +47898,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -45730,6 +48055,165 @@
               "source_id": "src-tbb-cashback-r11"
             }
           ]
+        },
+        {
+          "id": "tbb-artfun@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-01e1f7799cdc",
+            "src-tbb-artfun-page"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.5% 刷卡金（無上限）（0.5%）、國外消費 2% 刷卡金（無上限）（2%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.5% 刷卡金（無上限）",
+              "scope": "general_domestic",
+              "rate_bp": 50,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 2% 刷卡金（無上限）",
+              "scope": "general_overseas",
+              "rate_bp": 200,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
         }
       ]
     },
@@ -45792,7 +48276,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -45878,6 +48362,165 @@
               "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每月上限 300 元；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
               "cap_twd_max": 300,
               "max_spend_twd": 3529
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
+        },
+        {
+          "id": "tbb-chaotiangong@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-de1088f6401d",
+            "src-tbb-chaotiangong-page"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3% 刷卡金（無上限）（0.3%）、國外消費 1.5% 刷卡金（無上限）（1.5%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.3% 刷卡金（無上限）",
+              "scope": "general_domestic",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 1.5% 刷卡金（無上限）",
+              "scope": "general_overseas",
+              "rate_bp": 150,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
             }
           ],
           "exclusions": [
@@ -46042,7 +48685,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -46156,6 +48799,193 @@
               "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每月上限 300 元；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
               "cap_twd_max": 300,
               "max_spend_twd": 3529
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
+        },
+        {
+          "id": "tbb-eldercaring@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-93557ed3635f",
+            "src-tbb-eldercaring-page"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.4% 刷卡金（無上限）（0.4%）、國外消費 2% 刷卡金（無上限）（2%）、國內差旅消費 0.6%（0.6%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.4% 刷卡金（無上限）",
+              "scope": "general_domestic",
+              "rate_bp": 40,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 2% 刷卡金（無上限）",
+              "scope": "general_overseas",
+              "rate_bp": 200,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "travel",
+              "label_zh": "國內差旅消費 0.6%",
+              "scope": "category",
+              "category_ids": [
+                "fuel",
+                "travel_agency",
+                "hotel",
+                "airline",
+                "transport"
+              ],
+              "domestic_only": true,
+              "rate_bp": 60,
+              "stack": "replaces",
+              "quote": "國內差旅消費回饋0.6%、國內一般消費回饋0.4%",
+              "quote_source_id": "src-tbb-cashback-2026",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-cashback-2026",
+                  "start": 4502,
+                  "end": 4527
+                }
+              ],
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "差旅＝加油站、旅行社、飯店住宿、交通運輸、高爾夫球場五類商店；本站以加油、旅行社、飯店、航空、交通分類表示（沒有高爾夫分類）。"
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "stack": "unknown",
+              "incremental": false,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
             }
           ],
           "exclusions": [
@@ -47690,7 +50520,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -47845,6 +50675,165 @@
               "source_id": "src-tbb-cashback-r11"
             }
           ]
+        },
+        {
+          "id": "tbb-temple@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-7296aa4c1ae6",
+            "src-tbb-temple-page"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3% 刷卡金（無上限）（0.3%）、國外消費 1.5% 刷卡金（無上限）（1.5%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.3% 刷卡金（無上限）",
+              "scope": "general_domestic",
+              "rate_bp": 30,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 1.5% 刷卡金（無上限）",
+              "scope": "general_overseas",
+              "rate_bp": 150,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
         }
       ]
     },
@@ -47923,7 +50912,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -48104,6 +51093,189 @@
               "source_id": "src-tbb-cashback-r11"
             }
           ]
+        },
+        {
+          "id": "tbb-visa-infinite@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-65b45e397e59",
+            "src-tbb-visa-infinite-page",
+            "src-tbb-visa-infinite-r11"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.6% 刷卡金（無上限）（0.6%）、國外消費 2% 刷卡金（無上限）（2%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。當期帳單新增一般消費滿 2 萬元，次期高鐵購票回饋 15%，每戶每期上限 1,000 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.6% 刷卡金（無上限）",
+              "scope": "general_domestic",
+              "rate_bp": 60,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 2% 刷卡金（無上限）",
+              "scope": "general_overseas",
+              "rate_bp": 200,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "ovs-ebill",
+              "label_zh": "國外消費 使用電子帳單再加 0.5%（合計 2.5%）",
+              "scope": "general_overseas",
+              "rate_bp": 50,
+              "incremental": true,
+              "cap_amount_twd": 2000,
+              "cap_period": "statement",
+              "cap_scope": "tbb-vi-ebill",
+              "conditions_zh": "要使用電子帳單；每戶每期加碼上限 2,000 元。國外消費＝交易幣別不是新臺幣，或在國外用新臺幣交易。",
+              "cap_twd_max": 2000,
+              "max_spend_twd": 400000
+            },
+            {
+              "id": "ins",
+              "label_zh": "新臺幣保費 再加 1%（合計 1.6%）",
+              "scope": "category",
+              "category_ids": [
+                "insurance"
+              ],
+              "domestic_only": true,
+              "rate_bp": 100,
+              "stack": "adds",
+              "quote": "保費交易除原卡片0.6%回饋無上限外，再享加碼1%回饋",
+              "quote_source_id": "src-tbb-visa-infinite-r11",
+              "incremental": true,
+              "cap_amount_twd": 15000,
+              "cap_period": "statement",
+              "cap_scope": "tbb-vi-ins",
+              "conditions_zh": "每戶每期加碼上限 15,000 元；單筆保費滿 200／300／400／500 萬元另加碼 5,000～20,000 元（本站未建）；參加保費零利率分期者不算。",
+              "cap_twd_max": 15000,
+              "max_spend_twd": 1500000
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr-vi",
+              "label_zh": "福企無限卡 台灣高鐵購票 15% 刷卡金（前一期帳單滿 2 萬元）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 1500,
+              "stack": "unknown",
+              "incremental": false,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 1000,
+              "cap_period": "statement",
+              "cap_scope": "tbb-vi-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "最近一期帳單以福企無限卡新增一般消費滿 2 萬元，下一期直接刷卡買高鐵票享 15% 刷卡金，每戶每期上限 1,000 元；官網沒寫要登錄。和臺企信用卡高鐵 8.5% 共同活動不重複回饋，15% 的比率與上限都比較高，本站只列 15%；感應、行動支付、電子票證不算。福企無限卡頁沒寫 15% 是否含原卡 0.6%（標題寫「台灣高鐵85折」），本站保守不疊加，只算 15%。",
+              "cap_twd_max": 1000,
+              "max_spend_twd": 6666
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
         }
       ]
     },
@@ -48193,7 +51365,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -48371,6 +51543,186 @@
               "source_id": "src-tbb-cashback-r11"
             }
           ]
+        },
+        {
+          "id": "tbb-visa-platinum@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-e085c3c18017",
+            "src-tbb-visa-platinum-page",
+            "src-tbb-visa-platinum-r11"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：一般消費 0.2%～0.75%（依當期消費級距）、國外消費 同國內級距。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "一般消費 0.2%～0.75%（依當期消費級距）",
+              "scope": "general_domestic",
+              "rate_by_tier": {
+                "t1": 20,
+                "t2": 30,
+                "t3": 40,
+                "t4": 50,
+                "t5": 75
+              },
+              "incremental": false,
+              "cap_amount_twd": 1500,
+              "cap_period": "statement",
+              "cap_scope": "tbb-vp",
+              "cap_twd_max": 1500,
+              "max_spend_twd": 200000
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 同國內級距",
+              "scope": "general_overseas",
+              "rate_by_tier": {
+                "t1": 20,
+                "t2": 30,
+                "t3": 40,
+                "t4": 50,
+                "t5": 75
+              },
+              "incremental": false,
+              "cap_amount_twd": 1500,
+              "cap_period": "statement",
+              "cap_scope": "tbb-vp",
+              "cap_twd_max": 1500,
+              "max_spend_twd": 200000
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
         }
       ]
     },
@@ -48445,7 +51797,7 @@
           "period_label": "2026/1/1–12/31",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -48537,6 +51889,171 @@
               "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每月上限 300 元；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
               "cap_twd_max": 300,
               "max_spend_twd": 3529
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、罰款、學雜費不回饋",
+              "category_ids": [
+                "tax",
+                "tuition"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "悠遊卡／一卡通自動加值不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-util",
+              "label_zh": "代繳公用事業費（中華電信費、電費、水費等）與透過繳費平台繳的電信費不回饋（電信門市買手機等一般消費不在此限）",
+              "category_ids": [
+                "utilities"
+              ],
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特店（便利商店、停車等）不回饋",
+              "micropay": true,
+              "source_id": "src-tbb-cashback-2026"
+            },
+            {
+              "id": "x-qp",
+              "label_zh": "全支付綁卡在便利商店、全聯、大全聯的消費不回饋",
+              "category_ids": [
+                "convenience"
+              ],
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-street-park",
+              "label_zh": "路邊停車費（透過公務機關繳費平台、i繳費等平台繳納）不回饋",
+              "category_ids": [
+                "street_parking"
+              ],
+              "source_id": "src-tbb-cashback-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "公務機關暨醫療院所信用卡繳費平台（公立醫院等醫療費）、E政府、i繳費、醫指付、e-Bill、社區管理費、境外投資平台、全支付繳費稅、分期每期款項、零利率分期等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-tbb-cashback-r11"
+            }
+          ]
+        },
+        {
+          "id": "tbb-yilan@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-58c7688a0b13",
+            "src-tbb-yilan-page"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-c6cfe4c040f7"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3%／0.5%（依當期消費級距）、國外消費 0.3%／0.5%（依當期消費級距）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 0.3%／0.5%（依當期消費級距）",
+              "scope": "general_domestic",
+              "rate_by_tier": {
+                "lt30k": 30,
+                "ge30k": 50
+              },
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 0.3%／0.5%（依當期消費級距）",
+              "scope": "general_overseas",
+              "rate_by_tier": {
+                "lt30k": 30,
+                "ge30k": 50
+              },
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "twpay",
+              "label_zh": "台灣Pay 信用卡掃碼 加碼 1.5% 刷卡金",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "tw_pay"
+              ],
+              "qr_only": true,
+              "rate_bp": 150,
+              "incremental": true,
+              "cap_amount_twd": 100,
+              "cap_period": "month",
+              "cap_scope": "tbb-twpay",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "臺企 2027 台灣Pay 活動：限用臺企銀行動銀行 App 或台灣行動支付 App 綁本卡掃碼付款，刷卡、感應、輸入卡號不算；以正卡人身分證字號歸戶，每戶每月上限 100 元（同一人持多張臺企卡合計）；官網未寫需登錄；官網沒寫國外台灣Pay 掃碼算不算，本站先只算國內。",
+              "cap_twd_max": 100,
+              "max_spend_twd": 6666
+            },
+            {
+              "id": "thsr",
+              "label_zh": "台灣高鐵購票 8.5% 刷卡金（前一期帳單滿 2 萬元、需登錄）",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr"
+              ],
+              "payment_methods": [
+                "physical"
+              ],
+              "rate_bp": 850,
+              "stack": "adds",
+              "quote": "除原現金回饋外， 完成登錄 次月可享台灣高鐵購票加碼8.5%回饋",
+              "quote_source_id": "src-tbb-titanium-page",
+              "evidence": [
+                {
+                  "source_id": "src-tbb-titanium-page",
+                  "start": 11020,
+                  "end": 11052
+                }
+              ],
+              "incremental": true,
+              "min_monthly_spend_twd": 20000,
+              "spend_period": "prev_month",
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "tbb-thsr",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-12-31",
+              "requires_registration": true,
+              "conditions_zh": "臺企信用卡共同活動（簽帳金融卡除外）：要先登錄，最近一期帳單新增一般消費滿 2 萬元（正附卡合計），下一期在高鐵網站、App、臨櫃、售票機直接刷卡買票享 8.5% 刷卡金，每人每期上限 500 元（2027 年起，原 300 元）；感應、行動支付、悠遊卡／一卡通、補票、旅行社代購、超商付款不算。臺企同一個高鐵活動寫的是原卡回饋以外另外加碼，本站疊加計算。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 5882
             }
           ],
           "exclusions": [
@@ -54346,7 +57863,7 @@
           "period_label": "2026 下半年",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -54391,6 +57908,202 @@
               "conditions_zh": "新戶＝核卡前 6 個月內未曾持有任一聯邦信用卡者；2026/7/1–12/31 申辦並核卡；排除網路與交通類交易；活動期間歸戶上限 600 元。",
               "cap_twd_max": 600,
               "max_spend_twd": 20000
+            },
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 1%",
+              "scope": "general_domestic",
+              "currency_rule": "twd_only",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費（非日幣）1%",
+              "scope": "general_overseas",
+              "currency_rule": "foreign_only",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "jpy",
+              "label_zh": "日幣一般消費 2.5%",
+              "scope": "country",
+              "country_codes": [
+                "JP"
+              ],
+              "currency_rule": "foreign_only",
+              "rate_bp": 250,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "以帳單上的消費地幣別為日幣判斷；需另付國外交易手續費。"
+            },
+            {
+              "id": "jp-brands",
+              "label_zh": "國內嚴選日系名店加碼 4%",
+              "scope": "merchant",
+              "merchant_ids": [
+                "daiso",
+                "jpmed",
+                "matsukiyo",
+                "uniqlo",
+                "gu"
+              ],
+              "domestic_only": true,
+              "payment_methods": [
+                "physical",
+                "apple_pay",
+                "google_pay"
+              ],
+              "rate_bp": 400,
+              "incremental": true,
+              "cap_amount_twd": 500,
+              "cap_period": "month",
+              "cap_scope": "ubot-jiho-jp-brands",
+              "conditions_zh": "限實體卡與感應式交易，LINE Pay、街口、Pi 拍錢包等第三方支付不適用；UNIQLO／GU 只限指定門市與網路商店，日藥本舖百貨店、DAISO 線上購物與店中店不適用；帳單需顯示認定的交易名稱。",
+              "cap_twd_max": 500,
+              "max_spend_twd": 12500
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-cvs",
+              "label_zh": "便利超商（7-ELEVEN、全家、萊爾富、OK）、速食店、停車場各種付款不回饋",
+              "category_ids": [
+                "convenience",
+                "fast_food",
+                "parking"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-px",
+              "label_zh": "全聯集團消費不回饋",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-bills",
+              "label_zh": "稅款、規費、學費、公用事業、電信費、醫療費用不回饋",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "utilities",
+                "telecom",
+                "medical"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值、加值（含電子支付儲值）不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡處理中心小額支付平台特約商店（如手搖飲料店）不回饋",
+              "micropay": true,
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-eu",
+              "label_zh": "部分歐洲國家（含英國、冰島、挪威等 31 國）實體商店交易不回饋（2024/2/1 起）",
+              "country_codes": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "GB",
+                "IS",
+                "LI",
+                "NO"
+              ],
+              "physical_only": true,
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-unverified",
+              "label_zh": "聯邦「一般消費定義」其他不回饋項目（中華電信資費、各類繳費平台、預借現金、虛擬資產、TikTok 交易（2027/1/1 起）等）未逐條建檔；實際以官方條款為準",
+              "note_only": true,
+              "source_id": "src-ubot-nofeedback"
+            }
+          ]
+        },
+        {
+          "id": "ubot-jiho@2027h1",
+          "period_kind": "half_year",
+          "period_label": "2027 上半年",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-c9ba2ef95152",
+            "src-ubot-jiho-page",
+            "src-ubot-jiho-r10",
+            "src-ubot-jiho-page-r11",
+            "src-expiry1231-c9ba2ef95152"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-803fa75f829b"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-06-30。國內及非日幣國外一般消費 1%，日幣一般消費 2.5%。新戶日本實體商店加碼 4%，活動期間上限 600 元。國內嚴選日系名店加碼 4%，每月上限 500 元。若設定聯邦帳戶自動扣繳並登錄，國內及日本實體消費另有 1% 加碼，本站未將此項計入。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "new-jp3",
+              "label_zh": "新戶 日本實體商店消費加碼 4%",
+              "scope": "country",
+              "country_codes": [
+                "JP"
+              ],
+              "physical_store_only": true,
+              "rate_bp": 400,
+              "stack": "adds",
+              "quote": "新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼4%回饋(活動期間歸戶回饋上限600元)",
+              "quote_source_id": "src-expiry1231-c9ba2ef95152",
+              "eligibility": "new_cardholder",
+              "incremental": true,
+              "cap_amount_twd": 600,
+              "cap_period": "campaign",
+              "valid_from": "2027-01-01",
+              "valid_to": "2027-06-30",
+              "conditions_zh": "新戶＝核卡前 6 個月內未曾持有任一聯邦信用卡者；116/1/1–6/30 申辦並核卡；排除網路與交通類交易；活動期間歸戶上限 600 元。",
+              "cap_twd_max": 600,
+              "max_spend_twd": 15000
             },
             {
               "id": "base",
@@ -54621,7 +58334,7 @@
           "period_label": "2026 下半年",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -54713,6 +58426,147 @@
               "conditions_zh": "限新戶；從核卡日的次月起算 6 個月，LINE Pay 綁賴點卡的國內一般消費再加 4%，每月歸戶上限 300 點，正附卡合併計算（官網注意事項第 4 點與申請書）。",
               "cap_twd_max": 300,
               "max_spend_twd": 7500
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-cvs",
+              "label_zh": "便利超商（7-ELEVEN、全家、萊爾富、OK）、速食店、停車場各種付款不回饋",
+              "category_ids": [
+                "convenience",
+                "fast_food",
+                "parking"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-px",
+              "label_zh": "全聯集團消費不回饋",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-bills",
+              "label_zh": "稅款、規費、學費、公用事業、電信費、醫療費用不回饋",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "utilities",
+                "telecom",
+                "medical"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值、加值（含電子支付儲值）不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡處理中心小額支付平台特約商店（如手搖飲料店）不回饋",
+              "micropay": true,
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-unverified",
+              "label_zh": "聯邦「一般消費定義」其他不回饋項目（中華電信資費、各類繳費平台、預借現金、虛擬資產等）未逐條建檔；實際以官方條款為準",
+              "note_only": true,
+              "source_id": "src-ubot-nofeedback"
+            }
+          ]
+        },
+        {
+          "id": "ubot-laidian@2027h1",
+          "period_kind": "half_year",
+          "period_label": "2027 上半年",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-d1b099ae7964",
+            "src-ubot-laidian-browser",
+            "src-ubot-laidian-20261030",
+            "src-ubot-laidian-apply-pdf-2026",
+            "src-ubot-laidian-page-r11",
+            "src-ubot-laidian-page-r11-20261123",
+            "src-ubot-nofeedback",
+            "src-expiry1231-d1b099ae7964"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-06-30。國內一般消費 1%、國外一般消費 3%。須申辦電子化帳單並綁定台灣 LINE Pay 帳戶，才能取得點數。國內 LINE Pay 單筆滿 100 元，須設定聯邦帳戶自動扣繳並登錄，可加碼 1%，每月上限 600 點。新戶從核卡次月起 6 個月加碼 6%，每月上限 600 點。偶數日指定通路加碼 5%，每帳號每月上限 100 點，每月總量 100 萬點，未計入本站計算。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 1%",
+              "scope": "general_domestic",
+              "currency_rule": "twd_only",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 3%（含歐洲實體商店）",
+              "scope": "general_overseas",
+              "currency_rule": "foreign_only",
+              "rate_bp": 300,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "以外幣請款的國外消費。"
+            },
+            {
+              "id": "linepay-dom",
+              "label_zh": "國內 LINE Pay 加碼 1%",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "line_pay"
+              ],
+              "rate_bp": 100,
+              "stack": "adds",
+              "quote": "國內一般消費(不含保費)，綁定聯邦帳戶自扣並完成活動登錄，單筆消費滿100元享加碼1%回饋，每月歸戶上限600點。",
+              "quote_source_id": "src-expiry1231-d1b099ae7964",
+              "incremental": true,
+              "min_txn_twd": 100,
+              "cap_amount_twd": 600,
+              "cap_period": "month",
+              "cap_scope": "laidian-lp",
+              "requires_registration": true,
+              "conditions_zh": "不含保費。須設定聯邦帳戶自動扣繳並完成活動登錄；單筆滿 100 元，每月上限 600 點，正附卡合併計算。",
+              "cap_twd_max": 600,
+              "max_spend_twd": 60000
+            },
+            {
+              "id": "linepay-new",
+              "label_zh": "新戶 國內 LINE Pay 加碼 6%",
+              "scope": "wallet",
+              "domestic_only": true,
+              "payment_methods": [
+                "line_pay"
+              ],
+              "user_tier": "new_customer",
+              "rate_bp": 600,
+              "stack": "adds",
+              "quote": "自新戶核卡日次月起算6個月，享加碼6%回饋，每月歸戶上限600點。",
+              "quote_source_id": "src-expiry1231-d1b099ae7964",
+              "incremental": true,
+              "cap_amount_twd": 600,
+              "cap_period": "month",
+              "cap_scope": "laidian-new",
+              "conditions_zh": "限 2027/1/1–6/30 申請、2027/7/31 前核卡的新戶，正附卡合併計算；核卡次月起 6 個月，國內 LINE Pay 一般消費加碼 6%，每月上限 600 點。",
+              "cap_twd_max": 600,
+              "max_spend_twd": 10000
             }
           ],
           "exclusions": [
@@ -55069,7 +58923,7 @@
           "period_label": "2026/4/10–12/31",
           "valid_from": "2026-04-10",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -55177,6 +59031,194 @@
               "conditions_zh": "與其他場景合計每月上限 300 元。",
               "cap_twd_max": 300,
               "max_spend_twd": 5000
+            },
+            {
+              "id": "ins",
+              "label_zh": "國內保險 1.2%",
+              "scope": "category",
+              "category_ids": [
+                "insurance"
+              ],
+              "domestic_only": true,
+              "rate_bp": 120,
+              "incremental": false,
+              "cap_amount_twd": 20000,
+              "cap_period": "campaign",
+              "cap_scope": "ubotm-ins",
+              "conditions_zh": "與保費分期 0 利率二選一；活動期間保險回饋上限 2 萬元。",
+              "cap_twd_max": 20000,
+              "max_spend_twd": 1666666
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-cvs",
+              "label_zh": "便利超商、速食店、停車場各種付款不回饋",
+              "category_ids": [
+                "convenience",
+                "fast_food",
+                "parking"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-px",
+              "label_zh": "全聯集團消費不回饋",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-bills",
+              "label_zh": "稅款、規費、學費、公用事業、電信費、醫療費用不回饋",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "utilities",
+                "telecom",
+                "medical"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡處理中心小額支付平台特約商店（如手搖飲料店）不回饋",
+              "micropay": true,
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值、加值（含電子支付儲值）不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-unverified",
+              "label_zh": "官方注意事項中的排除項目（例如稅款、規費、儲值、預借現金等）未逐條建檔；實際以官方條款為準",
+              "note_only": true,
+              "source_id": "src-ubot-m-world-page"
+            }
+          ]
+        },
+        {
+          "id": "ubot-m-world@2027",
+          "period_kind": "custom",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-d902b06bd2da",
+            "src-ubot-m-world-page",
+            "src-expiry1231-d902b06bd2da"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-6748b18678fe"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。國內回饋 1%、海外實體消費 3.3%、海外網路消費 3%，無上限。七大通路最高 6%，每月上限 1,200 元。國內保險 1.2%，活動期間上限 2 萬元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 1%（無上限）",
+              "scope": "general_domestic",
+              "currency_rule": "twd_only",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費 3%（海外實體 3.3%，無上限）",
+              "scope": "general_overseas",
+              "currency_rule": "foreign_only",
+              "rate_bp": 300,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "2027 年官方寫海外及歐洲實體 3.3% 無上限、海外網路 3% 無上限；本站查詢不區分海外實體與網路，保守以 3% 計算。"
+            },
+            {
+              "id": "scene",
+              "label_zh": "指定七大通路 6%",
+              "scope": "merchant",
+              "merchant_ids": [
+                "thsr",
+                "uber",
+                "line-go",
+                "yoxi",
+                "taiwan-taxi",
+                "bolt",
+                "chatgpt",
+                "disney-plus",
+                "youtube-premium",
+                "spotify",
+                "klook",
+                "kkday",
+                "trip-com",
+                "agoda",
+                "booking-com",
+                "gemini",
+                "perplexity",
+                "prime-video",
+                "catchplay",
+                "hamivideo",
+                "iqiyi",
+                "opentix",
+                "eztravel",
+                "settour",
+                "setour",
+                "travel4u",
+                "lifetour",
+                "cola-tour"
+              ],
+              "rate_bp": 600,
+              "incremental": false,
+              "cap_amount_twd": 1200,
+              "cap_period": "month",
+              "cap_scope": "ubotm-scene",
+              "conditions_zh": "含原回饋；每月上限 1,200 元（2027 年起，原 300 元），達上限後以 1% 計。另含 Speak AI、Filmora AI、Apple TV、Apple Music、LeapAhead、MixerBox、HBO Max、udn售票網、ACCUPASS、鳳凰旅遊（本站沒有對應商店代碼）。",
+              "cap_twd_max": 1200,
+              "max_spend_twd": 20000
+            },
+            {
+              "id": "scene-hotel",
+              "label_zh": "指定場景：國內飯店 6%",
+              "scope": "category",
+              "category_ids": [
+                "hotel"
+              ],
+              "domestic_only": true,
+              "rate_bp": 600,
+              "incremental": false,
+              "cap_amount_twd": 1200,
+              "cap_period": "month",
+              "cap_scope": "ubotm-scene",
+              "conditions_zh": "旅遊訂房場景的國內飯店（依收單商店交易型態判定）；與其他場景合計每月上限 1,200 元（2027 年起，原 300 元）。",
+              "cap_twd_max": 1200,
+              "max_spend_twd": 20000
+            },
+            {
+              "id": "scene-air",
+              "label_zh": "指定場景：航空 6%",
+              "scope": "category",
+              "category_ids": [
+                "airline"
+              ],
+              "rate_bp": 600,
+              "incremental": false,
+              "cap_amount_twd": 1200,
+              "cap_period": "month",
+              "cap_scope": "ubotm-scene",
+              "conditions_zh": "與其他場景合計每月上限 1,200 元（2027 年起，原 300 元）。",
+              "cap_twd_max": 1200,
+              "max_spend_twd": 20000
             },
             {
               "id": "ins",
@@ -55679,7 +59721,7 @@
           "period_label": "2026 下半年",
           "valid_from": "2026-07-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -55735,6 +59777,205 @@
               "incremental": false,
               "cap_period": "none",
               "conditions_zh": "沒申辦電子化帳單時，115/2/1–12/31 以外幣請款的國外一般消費 1.5% 無上限（含網路與歐洲），扣掉 1.5% 海外交易服務費約打平。"
+            },
+            {
+              "id": "ins",
+              "label_zh": "國內保險 1.2%",
+              "scope": "category",
+              "category_ids": [
+                "insurance"
+              ],
+              "domestic_only": true,
+              "requires_task": "ubot_ebill",
+              "rate_bp": 120,
+              "incremental": false,
+              "cap_amount_twd": 10000,
+              "cap_period": "campaign",
+              "cap_scope": "ubot-mcard-ins",
+              "conditions_zh": "未申辦電子化帳單只有 0.5%；與保費分期 0 利率二選一；活動期間保險回饋上限 1 萬元，達上限後不再回饋。",
+              "cap_twd_max": 10000,
+              "max_spend_twd": 833333
+            },
+            {
+              "id": "scene-cat",
+              "label_zh": "五大場景 6%：航空、國內飯店",
+              "scope": "category",
+              "category_ids": [
+                "airline",
+                "hotel"
+              ],
+              "domestic_only": true,
+              "requires_task": "ubot_ebill",
+              "rate_bp": 500,
+              "incremental": true,
+              "cap_amount_twd": 250,
+              "cap_period": "month",
+              "cap_scope": "ubot-mcard-scene",
+              "conditions_zh": "航空、旅遊平台、訂房網、交通、旅行社五大場景合計每月上限 300 元（加碼 5% 部分以 250 元計，達上限後 1%）；需電子化帳單；指定場景不列入一般消費；國外場景本站未計。",
+              "cap_twd_max": 250,
+              "max_spend_twd": 5000
+            },
+            {
+              "id": "scene-merch",
+              "label_zh": "五大場景 6%：旅遊平台、訂房網、交通、旅行社",
+              "scope": "merchant",
+              "merchant_ids": [
+                "klook",
+                "kkday",
+                "funnow",
+                "booking-com",
+                "agoda",
+                "hotels-com",
+                "expedia",
+                "trip-com",
+                "eztravel",
+                "airbnb",
+                "tra",
+                "kingbus",
+                "ubus",
+                "ebus",
+                "uber",
+                "line-go",
+                "yoxi",
+                "taiwan-taxi",
+                "easyrent",
+                "car-plus",
+                "settour",
+                "travel4u",
+                "lifetour",
+                "setour",
+                "cola-tour"
+              ],
+              "domestic_only": true,
+              "requires_task": "ubot_ebill",
+              "rate_bp": 500,
+              "incremental": true,
+              "cap_amount_twd": 250,
+              "cap_period": "month",
+              "cap_scope": "ubot-mcard-scene",
+              "conditions_zh": "航空、旅遊平台、訂房網、交通、旅行社五大場景合計每月上限 300 元（加碼 5% 部分以 250 元計，達上限後 1%）；需電子化帳單；指定場景不列入一般消費；國外場景本站未計。",
+              "cap_twd_max": 250,
+              "max_spend_twd": 5000
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-cvs",
+              "label_zh": "便利超商（7-ELEVEN、全家、萊爾富、OK）、速食店、停車場各種付款不回饋",
+              "category_ids": [
+                "convenience",
+                "fast_food",
+                "parking"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-px",
+              "label_zh": "全聯集團消費不回饋",
+              "merchant_ids": [
+                "pxmart",
+                "px-mart-large"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-bills",
+              "label_zh": "稅款、規費、學費、公用事業、電信費、醫療費用不回饋",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "utilities",
+                "telecom",
+                "medical"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-sv",
+              "label_zh": "儲值、加值（含電子支付儲值）不回饋",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-micropay",
+              "label_zh": "聯合信用卡處理中心小額支付平台特約商店（如手搖飲料店）不回饋",
+              "micropay": true,
+              "source_id": "src-ubot-nofeedback"
+            },
+            {
+              "id": "x-unverified",
+              "label_zh": "聯邦「一般消費定義」其他不回饋項目（中華電信資費、各類繳費平台、預借現金、虛擬資產等）未逐條建檔；實際以官方條款為準",
+              "note_only": true,
+              "source_id": "src-ubot-nofeedback"
+            }
+          ]
+        },
+        {
+          "id": "ubot-mcard@2027",
+          "period_kind": "half_year",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-10d72eff4bb5",
+            "src-ubot-mcard-page",
+            "src-ubot-mcard-activity-20261031",
+            "src-ubot-mcard-r10",
+            "src-ubot-mcard-activity-r11",
+            "src-expiry1231-10d72eff4bb5"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-6748b18678fe"
+          ],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。使用電子化帳單時，國內回饋 1%、國外 3%；未使用則分別為 0.5% 與 1.5%。五大通路回饋最高 6%，每月上限 300 元。國內保險回饋 1.2%，活動期間上限 1 萬元。查證日期：2026-12-31。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 1%",
+              "scope": "general_domestic",
+              "currency_rule": "twd_only",
+              "requires_task": "ubot_ebill",
+              "rate_bp": 100,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外消費 3%（電子化帳單，含實體、網路與歐洲）",
+              "scope": "general_overseas",
+              "currency_rule": "foreign_only",
+              "requires_task": "ubot_ebill",
+              "rate_bp": 300,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "2027 年使用電子化帳單，以外幣請款的國外一般消費回饋 3%，無上限；包含網路交易與歐洲指定國家的實體商店。"
+            },
+            {
+              "id": "base-noebill",
+              "label_zh": "國內一般消費 0.5%（未申辦電子化帳單）",
+              "scope": "general_domestic",
+              "currency_rule": "twd_only",
+              "rate_bp": 50,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "沒申辦電子化帳單時的國內回饋。"
+            },
+            {
+              "id": "base-ovs-noebill",
+              "label_zh": "國外消費 1.5%（未申辦電子化帳單）",
+              "scope": "general_overseas",
+              "currency_rule": "foreign_only",
+              "rate_bp": 150,
+              "incremental": false,
+              "cap_period": "none",
+              "conditions_zh": "2027 年未使用電子化帳單時，以外幣請款的國外一般消費回饋 1.5%，無上限。"
             },
             {
               "id": "ins",
@@ -56143,7 +60384,9 @@
           "confidence": "official_x2",
           "source_ids": [
             "src-ubot-omamori-page",
-            "src-ubot-omamori-act-r11"
+            "src-ubot-omamori-act-r11",
+            "src-expiry1231-67ae2b1336a5",
+            "src-expiry1231-68893c1ebdfd"
           ],
           "corroborating_source_ids": [
             "src-ubot-nofeedback"
@@ -56182,8 +60425,8 @@
               "cap_amount_twd": 10000,
               "cap_period": "campaign",
               "cap_scope": "ubotom-ins",
-              "valid_to": "2026-12-31",
-              "conditions_zh": "免登錄；當月非保險一般消費滿 3,600 元（正附卡分開計算）；與保費分期 0 利率（需登錄）二選一，登錄分期後入帳的保費不再加碼；活動期間保險類回饋上限 1 萬元（含原始回饋）；2026/1/1–12/31。",
+              "valid_to": "2027-12-31",
+              "conditions_zh": "現金加碼免登錄，當月非保險一般消費須滿 3,600 元，正附卡分開計算。與保險分期零利率（須登錄）只能擇一。活動期間保險回饋上限 1 萬元，包含原始回饋；期間為 2027/1/1–12/31。",
               "cap_twd_max": 10000,
               "max_spend_twd": 1428571
             }
@@ -56654,7 +60897,7 @@
           "period_label": "2026 全年",
           "valid_from": "2026-01-01",
           "valid_to": "2026-12-31",
-          "next_period_announced": false,
+          "next_period_announced": true,
           "status": "active",
           "recorded_at": "2026-10-19",
           "verified_at": "2026-10-31",
@@ -56666,6 +60909,129 @@
           ],
           "corroborating_source_ids": [],
           "notes_zh": "國內 1.2%、海外 2.2% 鑽金紅利，無門檻、無上限；鑽金紅利 1 點＝1 元（官網）。悠遊卡自動加值不算一般消費。2026-10-31 對照元大官網卡片頁與「一般消費定義」：公用事業費、稅款規費、學雜費、醫療與公家機關、便利商店、小額支付特店、全支付綁卡、自動加值不算一般消費，已建成排除；保費照算（只排除元大銀行收單的元大人壽）；電信帳單：元大官網的「公用事業費代繳服務」把中華電信費用與水電瓦斯同列，一般消費定義又不含代收代付公用事業費用與電話語音繳款，官網沒有單獨寫電信費是否算，2026-11-13 起電信帳單保守算不回饋（電信門市買手機等一般消費照算）。",
+          "rules": [
+            {
+              "id": "base",
+              "label_zh": "國內一般消費 1.2% 鑽金紅利",
+              "scope": "general_domestic",
+              "rate_bp": 120,
+              "incremental": false,
+              "cap_period": "none"
+            },
+            {
+              "id": "base-ovs",
+              "label_zh": "國外一般消費 2.2% 鑽金紅利",
+              "scope": "general_overseas",
+              "rate_bp": 220,
+              "incremental": false,
+              "cap_period": "none"
+            }
+          ],
+          "exclusions": [
+            {
+              "id": "x-util",
+              "label_zh": "水電瓦斯等公用事業費用（代收代付、國營事業與公家機關繳費）不算一般消費",
+              "category_ids": [
+                "utilities"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-tax",
+              "label_zh": "稅款、規費、學雜費、醫療院所與公家機關（含路邊停車費）交易不算一般消費",
+              "category_ids": [
+                "tax",
+                "tuition",
+                "medical",
+                "street_parking"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-cvs",
+              "label_zh": "便利商店不算一般消費（官方把便利商店列為小額支付特店，且超商以全盈+PAY、icash Pay 等電子支付綁卡也排除）",
+              "category_ids": [
+                "convenience"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-micro",
+              "label_zh": "聯合信用卡處理中心小額支付特約商店（如停車場、麥當勞等速食店）不算一般消費",
+              "micropay": true,
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-pxpay",
+              "label_zh": "全支付 APP 綁卡交易不算一般消費（2025/9/1 起）",
+              "payment_methods": [
+                "pxpay_plus"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-stored",
+              "label_zh": "自動加值與儲值不算一般消費",
+              "category_ids": [
+                "stored_value"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-autoload",
+              "label_zh": "悠遊卡／一卡通／icash 信用卡自動加值不算一般消費",
+              "payment_methods": [
+                "easycard_autoload"
+              ],
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-ins-ok",
+              "label_zh": "保費照算一般消費（官方只排除元大銀行收單的元大人壽保費）",
+              "category_ids": [
+                "insurance"
+              ],
+              "not_applicable_to_this_card": true,
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-note",
+              "label_zh": "預借現金、年費與手續費、貸款、基金、各類繳費平台、醫指付、境外投資平台（eToro 等）、元大銀行收單的元大人壽保費等其他公告項目（本站未逐項建立）",
+              "note_only": true,
+              "source_id": "src-yuanta-general-def-r11"
+            },
+            {
+              "id": "x-tel-bill",
+              "label_zh": "電信帳單（中華電信、台灣大哥大等）：元大官網把中華電信費用與水電瓦斯同列在「公用事業費代繳服務」，一般消費又不含代收代付公用事業費用與電話語音繳款；官網沒有單獨寫電信費，保守不算（電信門市買手機等一般消費不在此限）",
+              "source_id": "src-yuanta-rewards-2026",
+              "quote": "中華電信費用、電費、水費、瓦斯費、路邊停車費約定代繳",
+              "merchant_ids": [
+                "telecom-generic",
+                "cht-bill",
+                "taiwanmobile-bill"
+              ],
+              "inherited_from": "bank-yuanta"
+            }
+          ]
+        },
+        {
+          "id": "yuanta-diamond-easycard@2027",
+          "period_kind": "annual",
+          "period_label": "2027",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "next_period_announced": false,
+          "status": "announced",
+          "recorded_at": "2026-12-31",
+          "verified_at": "2026-12-31",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-expiry1231-2cf0fbf43708",
+            "src-yuanta-diamond-easycard-page",
+            "src-expiry1231-2cf0fbf43708"
+          ],
+          "corroborating_source_ids": [],
+          "notes_zh": "適用期間 2027-01-01 至 2027-12-31。國內一般消費 1.2%、海外消費 2.2%，沒有消費門檻，也沒有回饋上限。悠遊卡自動加值不屬於一般消費。查證日期：2026-12-31。",
           "rules": [
             {
               "id": "base",
@@ -60082,67 +64448,6 @@
       "verified_at": "2026-11-04"
     },
     {
-      "id": "obank-debit-new-pay-4pct-2026q4",
-      "title_zh": "王道銀行簽帳金融卡 新戶優惠：核卡後 45 天綁定行動支付加碼 4%（未計入排名）",
-      "kind": "new_customer",
-      "issuer_ids": [
-        "bank-obank"
-      ],
-      "card_ids": [
-        "obank-debit"
-      ],
-      "exclude_card_ids": [],
-      "product_types": [
-        "debit"
-      ],
-      "eligible_note_zh": "新戶＝未曾持有王道銀行任一存款帳戶者（銷戶重開不算）；2026/10/1–12/30 活動期間首次申請並成功開立存款帳戶。",
-      "period_kind": "custom",
-      "period_label": "2026/10/1–12/30（核卡後 45 天內）",
-      "valid_from": "2026-10-01",
-      "valid_to": "2026-12-30",
-      "status": "active",
-      "requires_registration": false,
-      "registration_windows": [],
-      "quota_note_zh": "限 6,000 名（依核卡順序），額滿提前結束；每人加碼回饋上限 500 元。",
-      "stacking": "unknown",
-      "stacking_note_zh": "這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。",
-      "rules": [
-        {
-          "id": "pay4",
-          "label_zh": "新戶核卡後 45 天 指定行動支付加碼 4%",
-          "scope": "wallet",
-          "payment_methods": [
-            "apple_pay",
-            "line_pay",
-            "jkopay",
-            "easywallet",
-            "pluspay",
-            "ipass_money",
-            "icash_pay",
-            "pxpay_plus"
-          ],
-          "user_tier": "new_customer",
-          "rate_bp": 400,
-          "incremental": true,
-          "cap_amount_twd": 500,
-          "cap_period": "campaign",
-          "quota_limited_zh": "限 6,000 名，依核卡順序，額滿提前結束",
-          "conditions_zh": "限用本行簽帳金融卡綁定指定支付一般消費；帳單店名要顯示指定支付名稱；海外交易手續費另收 1.5% 且不列入加碼。",
-          "cap_twd_max": 500,
-          "max_spend_twd": 12500
-        }
-      ],
-      "payout_zh": "現金回饋。",
-      "summary_zh": "王道新戶核卡後 45 天內用簽帳金融卡綁 Apple Pay、LINE Pay、街口、悠遊付、全盈+、ipass money、icash pay、全支付付款，加碼 4%（上限 500 元、限 6,000 名）；只列為新戶優惠，不計入排名。",
-      "source_ids": [
-        "src-obank-events"
-      ],
-      "corroborating_source_ids": [],
-      "confidence": "official_only",
-      "recorded_at": "2026-11-04",
-      "verified_at": "2026-11-04"
-    },
-    {
       "id": "obank-mobile-pay-2026q4",
       "title_zh": "王道 刷支付給利就是王道（簽帳金融卡綁行動支付加碼 5%）",
       "kind": "bonus",
@@ -61748,6 +66053,308 @@
       "verified_at": "2026-12-23"
     },
     {
+      "id": "ctbc-linepay-jcb-gu-2027h1",
+      "title_zh": "中信 LINE Pay JCB 卡 GU LINE POINTS 10%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。",
+      "rules": [
+        {
+          "id": "gu",
+          "label_zh": "GU 加碼 9%（限 JCB 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "gu"
+          ],
+          "domestic_only": true,
+          "rate_bp": 900,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "quarter",
+          "conditions_zh": "限官方網路商店與國內指定直營店（ATT 4 FUN、LaLaport 南港、西門、Mitsui 林口、苗栗尚順、LaLaport 台中、台中崇德路、Mitsui 台中港、Mitsui 台南）；明曜百貨店限用 LINE Pay 付款。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 200 點。",
+          "cap_twd_max": 200,
+          "max_spend_twd": 2222
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay JCB 卡在GU消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-jcb-uniqlo-2027h1",
+      "title_zh": "中信 LINE Pay JCB 卡 UNIQLO LINE POINTS 10%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。",
+      "rules": [
+        {
+          "id": "uniqlo",
+          "label_zh": "UNIQLO 加碼 9%（限 JCB 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "uniqlo"
+          ],
+          "domestic_only": true,
+          "rate_bp": 900,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "quarter",
+          "conditions_zh": "帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 200 點。",
+          "cap_twd_max": 200,
+          "max_spend_twd": 2222
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay JCB 卡在UNIQLO消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-overseas-5-2027q1",
+      "title_zh": "中信 LINE Pay 信用卡 國外實體店最高 5%（每月 2 號、20 號登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "period_kind": "quarter",
+      "period_label": "2027 第一季",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "每月 2 號、20 號 12:00 各開放 8,000 名（本站只列出 1 月 2 號，之後每月相同）"
+        }
+      ],
+      "quota_note_zh": "每月 2 號、20 號 12:00 各開放 8,000 名登錄，額滿為止；2.2% 加碼每季限量 25,000 名，額滿不再回饋；限信用卡，簽帳金融卡不適用。加碼 2.2% 活動期間每歸戶上限 450 點。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫最高 5% 已含原本國外實體 2.8%，所以活動本身加 2.2%。",
+      "rules": [
+        {
+          "id": "ovs22",
+          "label_zh": "國外實體店再加 2.2%",
+          "scope": "general_overseas",
+          "exclude_country_codes": [
+            "AT",
+            "BE",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IE",
+            "IT",
+            "LV",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB",
+            "IS",
+            "LI",
+            "NO"
+          ],
+          "physical_store_only": true,
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "rate_bp": 220,
+          "incremental": true,
+          "cap_amount_twd": 450,
+          "cap_period": "campaign",
+          "conditions_zh": "面對面交易（實體卡或 Apple Pay／Google Pay／Samsung Pay）；網路、條碼與第三方支付不算；排除中信不回饋交易項目列的歐洲經濟區與英國等 31 國實體商店（瑞士不在名單內）。上限為活動期間每歸戶 450 點。",
+          "cap_twd_max": 450,
+          "max_spend_twd": 20454
+        }
+      ],
+      "payout_zh": "依中信活動辦法，以 LINE POINTS 回饋。",
+      "summary_zh": "登錄後用中信 LINE Pay 信用卡在國外實體店消費，在原本 2.8% 之外再加 2.2%，整個活動期間最多 450 點。",
+      "source_ids": [
+        "src-expiry1231-d042a114339a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-visa-coupang-2027h1",
+      "title_zh": "中信 LINE Pay Visa 卡 酷澎 LINE POINTS 5%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit",
+        "debit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay Visa 卡（信用卡與簽帳金融卡都可以）；JCB 卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 8,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 5% = 活動加碼 4% + 國內外一般消費 1%，本站只把加碼的 4% 記在活動。",
+      "rules": [
+        {
+          "id": "coupang",
+          "label_zh": "酷澎 加碼 4%（限 Visa 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "coupang"
+          ],
+          "rate_bp": 400,
+          "incremental": true,
+          "cap_amount_twd": 100,
+          "cap_period": "quarter",
+          "quota_limited_zh": "每月限量登錄 8,000 名，額滿即關閉",
+          "conditions_zh": "含火箭速配與火箭跨境。另有酷澎單筆滿 5,000 元現折（每月限量）是另一個活動，本站未列入。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 100 點。",
+          "cap_twd_max": 100,
+          "max_spend_twd": 2500
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay Visa 卡在酷澎消費，在原本 1% 之外再加 4% LINE POINTS（合計 5%），每季最多加碼 100 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
       "id": "sinopac-dual-currency-newcard-pay-2pct-2027h1",
       "title_zh": "永豐幣倍卡 新申辦優惠：Apple Pay／Google Pay 月月加碼 2%（未計入排名）",
       "kind": "new_customer",
@@ -61800,6 +66407,93 @@
       "confidence": "official_only",
       "recorded_at": "2026-12-23",
       "verified_at": "2026-12-23"
+    },
+    {
+      "id": "sinopac-monthly-super-pay-2027q1",
+      "title_zh": "永豐 月月超級Pay（指定行動支付月累積滿額送刷卡金）",
+      "kind": "tiered_fixed",
+      "issuer_ids": [
+        "bank-sinopac"
+      ],
+      "card_ids": [],
+      "exclude_card_ids": [
+        "sinopac-sport",
+        "sinopac-dual-currency"
+      ],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "永豐信用卡可參加，但永豐SPORT卡、幣倍卡、八通卡、公司卡、配銷卡、承銷卡、Debit 卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027Q1",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-20T15:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月"
+        },
+        {
+          "opens_at": "2027-02-20T15:00+08:00",
+          "quota": 3000,
+          "note_zh": "2 月"
+        },
+        {
+          "opens_at": "2027-03-20T15:00+08:00",
+          "quota": 2000,
+          "note_zh": "3 月"
+        }
+      ],
+      "quota_note_zh": "總限量 10,000 名；正卡人在永豐官網登錄，登錄後的消費才算；活動期間只需登錄一次。",
+      "stacking": "stacks",
+      "stacking_note_zh": "刷卡金另計，與卡片本身回饋分開。",
+      "rules": [
+        {
+          "id": "tier",
+          "label_zh": "當月用指定支付累積消費達門檻",
+          "scope": "wallet",
+          "payment_methods": [
+            "apple_pay",
+            "google_pay",
+            "samsung_pay",
+            "line_pay",
+            "pxpay_plus"
+          ],
+          "rate_bp": 0,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "month",
+          "tiered_fixed": [
+            {
+              "min_monthly_spend_twd": 12000,
+              "reward_twd": 100
+            },
+            {
+              "min_monthly_spend_twd": 16000,
+              "reward_twd": 150
+            },
+            {
+              "min_monthly_spend_twd": 20000,
+              "reward_twd": 200
+            }
+          ],
+          "conditions_zh": "正附卡合併計算、每月只取最高一級；外送 App 內建的 LINE Pay（帳單名稱不是「連加*」或「LINE Pay」開頭）不算；Google Pay 須為手機代碼化交易。",
+          "cap_twd_max": 200,
+          "max_spend_twd": null
+        }
+      ],
+      "payout_zh": "刷卡金在交易的次次月回饋（例如 2027 年 1 月消費、3 月回饋）。",
+      "summary_zh": "每月用 Apple Pay、Google Pay、Samsung Pay、LINE Pay 或全支付刷永豐卡，累積滿 12,000 元送 100 元、滿 16,000 元送 150 元、滿 20,000 元送 200 元刷卡金。",
+      "source_ids": [
+        "src-expiry1231-52f8c07009f3"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
     },
     {
       "id": "sinopac-new-mobilepay-20pct-2027h1",
@@ -61858,6 +66552,189 @@
       "confidence": "official_only",
       "recorded_at": "2026-12-23",
       "verified_at": "2026-12-23"
+    },
+    {
+      "id": "taishin-richart-insurance-new-2027q1",
+      "title_zh": "台新 Richart 卡 保險新戶首筆保費一次付清加碼 6%",
+      "kind": "new_customer",
+      "issuer_ids": [
+        "bank-taishin"
+      ],
+      "card_ids": [
+        "taishin-richart"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "period_kind": "quarter",
+      "period_label": "2027/1/1–3/31",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2026-12-29T10:00+08:00",
+          "quota": 300000,
+          "note_zh": "在 Richart Life APP「優惠 > 優惠券 > Richart卡加碼」領「保費新戶最高8%」券，2026/12/29 10:00 起開放，限量 30 萬張、領完為止；活動期間任一天領一次即可。"
+        }
+      ],
+      "quota_note_zh": "要先領券，並設定用台新帳戶自動扣繳台新信用卡帳款，回饋時仍未取消。券限量 30 萬張。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官方試算：免切換原權益最高 1.3% 加 6%，合計最高 7.3%；切換「假日刷」原權益最高 2%，合計最高 8%。和「保費滿額贈」只能擇一。",
+      "rules": [
+        {
+          "id": "ins6-2027q1",
+          "label_zh": "保險新戶首筆保費一次付清（2027 年 1–3 月）",
+          "scope": "category",
+          "category_ids": [
+            "insurance"
+          ],
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "user_tier": "insurance_new",
+          "requires_task": "autodebit",
+          "rate_bp": 600,
+          "incremental": true,
+          "cap_amount_twd": 500,
+          "cap_period": "campaign",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "conditions_zh": "保險新戶是指 2026/1/1–2026/12/31 沒用任何台新信用卡刷過保費，或刷的保費在 1,000 元以下。限首筆保費一次付清；交易日 2027/1/1–3/31，且 2027/4/15 前入帳。每歸戶上限 500 點。國外保險、躉繳、投資型、彈性繳、分期、健保費，以及透過台新銀行通路投保的新契約首期保費不算。限實體刷卡（含線上輸入卡號）或 Apple Pay、Google 錢包、Samsung Pay；LINE Pay、街口、台灣Pay、全支付等不算。",
+          "cap_twd_max": 500,
+          "max_spend_twd": 8333
+        }
+      ],
+      "payout_zh": "台新Point（信用卡），2027/6/30 前回饋。",
+      "summary_zh": "保險新戶用 Richart 卡一次付清首筆保費，加碼 6% 台新Point，上限 500 點。活動期間 2027/1/1–3/31，要先在 Richart Life 領券（限量 30 萬張），並設定台新帳戶自動扣繳卡費。",
+      "source_ids": [
+        "src-expiry1231-428936f93d39"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-23ff133cf928"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ubot-hilife-2027h1",
+      "title_zh": "聯邦信用卡／金融卡 萊爾富 5% 現折",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ubot"
+      ],
+      "card_ids": [],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit",
+        "debit"
+      ],
+      "period_kind": "half_year",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": false,
+      "registration_windows": [],
+      "stacking": "stacks",
+      "stacking_note_zh": "萊爾富交易不算一般消費，沒有卡片原始回饋；現折是唯一的優惠，不能與其他折扣併用。",
+      "rules": [
+        {
+          "id": "hilife5",
+          "label_zh": "萊爾富實體門市 天天現折 5%",
+          "scope": "merchant",
+          "merchant_ids": [
+            "hilife"
+          ],
+          "physical_store_only": true,
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "rate_bp": 500,
+          "incremental": true,
+          "cap_period": "none",
+          "override_exclusions": [
+            "x-cvs"
+          ],
+          "conditions_zh": "不限金額、現折無上限；HiPay 綁卡也適用。LINE Pay、街口、Pi 錢包、自動加值等不適用。排除菸品、代收代售、櫃台酒、折扣商品、禮券等。"
+        }
+      ],
+      "payout_zh": "結帳時直接現折。",
+      "summary_zh": "2027/1/1–6/30 在萊爾富實體門市刷聯邦信用卡或金融卡（含 Apple Pay 等），天天現折 5%，無上限。",
+      "source_ids": [
+        "src-expiry1231-a8674395f2bd"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-247c0f4451d4"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ubot-jiho-new-japan-4pct-2027h1",
+      "title_zh": "聯邦吉鶴卡 新戶優惠：日本實體商店消費加碼 4%（未計入排名）",
+      "kind": "new_customer",
+      "issuer_ids": [
+        "bank-ubot"
+      ],
+      "card_ids": [
+        "ubot-jiho"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "新戶＝核卡前 6 個月內未曾持有任一聯邦信用卡者；活動期間 2027/1/1–6/30。",
+      "period_kind": "custom",
+      "period_label": "2027/1/1–6/30",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": false,
+      "registration_windows": [],
+      "quota_note_zh": "活動期間歸戶回饋上限 600 元；次月 15 日回饋。",
+      "stacking": "unknown",
+      "stacking_note_zh": "這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。",
+      "rules": [
+        {
+          "id": "jp3",
+          "label_zh": "新戶 日本實體商店消費加碼 4%",
+          "scope": "country",
+          "country_codes": [
+            "JP"
+          ],
+          "physical_store_only": true,
+          "user_tier": "new_customer",
+          "rate_bp": 400,
+          "incremental": true,
+          "cap_amount_twd": 600,
+          "cap_period": "campaign",
+          "conditions_zh": "日本實體商店指日本當地商店消費，排除網路、交通類交易；回饋金限折抵刷卡消費。",
+          "cap_twd_max": 600,
+          "max_spend_twd": 15000
+        }
+      ],
+      "payout_zh": "次月 15 日回饋至信用卡帳上，限折抵刷卡消費。",
+      "summary_zh": "聯邦吉鶴卡新戶（2027/1/1–6/30）在日本實體商店消費加碼 4%，活動期間上限 600 元；只列為新戶優惠，不計入排名。",
+      "source_ids": [
+        "src-expiry1231-c9ba2ef95152"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-803fa75f829b"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
     },
     {
       "id": "esun-linepay-5pct-2026q4",
@@ -61925,6 +66802,69 @@
       "confidence": "official_only",
       "recorded_at": "2026-10-22",
       "verified_at": "2026-10-30",
+      "expired": true,
+      "expired_zh": "已過期，等待新方案中"
+    },
+    {
+      "id": "obank-debit-new-pay-4pct-2026q4",
+      "title_zh": "王道銀行簽帳金融卡 新戶優惠：核卡後 45 天綁定行動支付加碼 4%（未計入排名）",
+      "kind": "new_customer",
+      "issuer_ids": [
+        "bank-obank"
+      ],
+      "card_ids": [
+        "obank-debit"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "debit"
+      ],
+      "eligible_note_zh": "新戶＝未曾持有王道銀行任一存款帳戶者（銷戶重開不算）；2026/10/1–12/30 活動期間首次申請並成功開立存款帳戶。",
+      "period_kind": "custom",
+      "period_label": "2026/10/1–12/30（核卡後 45 天內）",
+      "valid_from": "2026-10-01",
+      "valid_to": "2026-12-30",
+      "status": "active",
+      "requires_registration": false,
+      "registration_windows": [],
+      "quota_note_zh": "限 6,000 名（依核卡順序），額滿提前結束；每人加碼回饋上限 500 元。",
+      "stacking": "unknown",
+      "stacking_note_zh": "這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。",
+      "rules": [
+        {
+          "id": "pay4",
+          "label_zh": "新戶核卡後 45 天 指定行動支付加碼 4%",
+          "scope": "wallet",
+          "payment_methods": [
+            "apple_pay",
+            "line_pay",
+            "jkopay",
+            "easywallet",
+            "pluspay",
+            "ipass_money",
+            "icash_pay",
+            "pxpay_plus"
+          ],
+          "user_tier": "new_customer",
+          "rate_bp": 400,
+          "incremental": true,
+          "cap_amount_twd": 500,
+          "cap_period": "campaign",
+          "quota_limited_zh": "限 6,000 名，依核卡順序，額滿提前結束",
+          "conditions_zh": "限用本行簽帳金融卡綁定指定支付一般消費；帳單店名要顯示指定支付名稱；海外交易手續費另收 1.5% 且不列入加碼。",
+          "cap_twd_max": 500,
+          "max_spend_twd": 12500
+        }
+      ],
+      "payout_zh": "現金回饋。",
+      "summary_zh": "王道新戶核卡後 45 天內用簽帳金融卡綁 Apple Pay、LINE Pay、街口、悠遊付、全盈+、ipass money、icash pay、全支付付款，加碼 4%（上限 500 元、限 6,000 名）；只列為新戶優惠，不計入排名。",
+      "source_ids": [
+        "src-obank-events"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-11-04",
+      "verified_at": "2026-11-04",
       "expired": true,
       "expired_zh": "已過期，等待新方案中"
     },
@@ -72273,6 +77213,31 @@
           "verified_at": "2026-10-19"
         },
         {
+          "id": "ew-rank-2027q1",
+          "label_zh": "月級挑戰 銀級 1%／金級 2%／白金級 3%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "悠遊付回饋金",
+          "rate_bp": 300,
+          "max_rate": true,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "依上個月的交易決定當月等級：銀級須滿 3 筆及 2,000 元，金級須滿 10 筆及 5,000 元，白金級須滿 20 筆及 10,000 元。僅限錢包餘額或綁定銀行帳戶付款，信用卡付款不適用。白金級於指定停車場及加油站另加 3%，每月上限 200 元。實際活動時間為 2027/1/1 02:00 至 2027/4/1 01:59。查證日期 2026-12-31。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每月上限 銀級 100／金級 150／白金級 300 元",
+          "confidence": "official_x2",
+          "source_ids": [
+            "src-expiry1231-97890ebda564"
+          ],
+          "corroborating_source_ids": [
+            "src-expiry1231-4fc6d04c7239"
+          ],
+          "verified_at": "2026-12-31"
+        },
+        {
           "id": "ew-friday",
           "label_zh": "週五會員日 每筆 2%",
           "funding": [
@@ -75513,6 +80478,303 @@
       "kind": "secondary",
       "fetched_at": "2026-10-31T01:49+08:00",
       "sha256": "ee88ecdd7205c07c02f10b2d81a3212f59ad0d42ff35ede112cdd3c69f41313b"
+    },
+    {
+      "id": "src-expiry1231-01e1f7799cdc",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/artfun-easy-creditcard",
+      "title_zh": "臺企 藝FUN悠遊御璽卡 2027 年權益",
+      "publisher": "臺灣中小企業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:39+08:00",
+      "sha256": "1e3b9200e9e5dd2e45a86014fe9df52b161203eaf33e90ccb95ee2fa70a6707b"
+    },
+    {
+      "id": "src-expiry1231-0a17b3979ecc",
+      "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/76b4a49c-a133-11f1-b50f-0050568c09e3",
+      "title_zh": "台新 全家Richart 聯名卡 2027 年 Chill刷 2.0",
+      "publisher": "www.taishinbank.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:40+08:00",
+      "sha256": "cda34d6d289f544d0a021d6795b0dd979c50e868ca44127e6daef5a29df1e744"
+    },
+    {
+      "id": "src-expiry1231-10d72eff4bb5",
+      "url": "https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail203.htm",
+      "title_zh": "聯邦 M 卡 2027 年權益",
+      "publisher": "聯邦銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "40816303c0be6d73af5262eb7a845c8a5b9adca2b623e4a2d25a689f7b805d07"
+    },
+    {
+      "id": "src-expiry1231-23ff133cf928",
+      "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20261113104254115",
+      "title_zh": "台新 Richart 卡 保險新戶首筆保費一次付清加碼 6%（另一官方公告）",
+      "publisher": "mkpcard.taishinbank.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:42+08:00",
+      "sha256": "a348462d43471865a43f30fbf234c71fdf6558ff363aaaee9a9e0e34d02c7b94"
+    },
+    {
+      "id": "src-expiry1231-247c0f4451d4",
+      "url": "https://activity.ubot.com.tw/aws_act/2027/2027hilife/index.htm",
+      "title_zh": "聯邦信用卡／金融卡 萊爾富 5% 現折（另一官方公告）",
+      "publisher": "activity.ubot.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:40+08:00",
+      "sha256": "db797fea4fb52dfbde92bc308f397dd552899f0bc8a95006f3b8fe1a0ef56e5c"
+    },
+    {
+      "id": "src-expiry1231-2cf0fbf43708",
+      "url": "https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=6851bfce6700000373e2",
+      "title_zh": "元大 鑽金悠遊聯名卡 2027 年權益",
+      "publisher": "元大銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "6e047815596787218c916913f53165351cc2ca78630cf1b19e366e7175954d6c"
+    },
+    {
+      "id": "src-expiry1231-2f8f5bea4574",
+      "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html",
+      "title_zh": "永豐 MITSUI OUTLET PARK 聯名卡 2027 年權益",
+      "publisher": "永豐銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "52c20bd0becc14d3a96029616a14099844d9484721fdc189d0c3792cb37fb0b5"
+    },
+    {
+      "id": "src-expiry1231-428936f93d39",
+      "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/77509a62-84c5-11f0-b432-0050568c09e3",
+      "title_zh": "台新 Richart 卡 保險新戶首筆保費一次付清加碼 6%",
+      "publisher": "台新銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "c00aa064fb465c1cde4ae24a62cd3fe2dc3ca12fb9c5f2c4cabd672d10a0bbd9"
+    },
+    {
+      "id": "src-expiry1231-4fc6d04c7239",
+      "url": "https://www.easycard.com.tw/new?cls=2&id=1795683664",
+      "title_zh": "悠遊付 2027 年第一季月級挑戰（另一官方公告）",
+      "publisher": "www.easycard.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:41+08:00",
+      "sha256": "c280ff122243a5fc2ded77671684ac1267d7ec53aa1549a5eaf3c00b8b35121b"
+    },
+    {
+      "id": "src-expiry1231-52f8c07009f3",
+      "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/discount/306230598.html",
+      "title_zh": "永豐 月月超級Pay（指定行動支付月累積滿額送刷卡金）",
+      "publisher": "永豐銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "a54fd50d65efc72287d55e6f03a3fa2251fb7118bfe2e078d1a5c1817950657f"
+    },
+    {
+      "id": "src-expiry1231-55b4c582ebb5",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
+      "title_zh": "中信 LINE Pay 信用卡 2027 年權益",
+      "publisher": "中國信託銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "beb198b7816b50cb1cd45f47cccd9cbf670ef016ef00fd30d2da54f69e28a578"
+    },
+    {
+      "id": "src-expiry1231-58c7688a0b13",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/yilan-creditcard",
+      "title_zh": "臺企 宜蘭悠遊認同卡 2027 年權益",
+      "publisher": "臺灣中小企業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "85079b307f9cebc95b53c631843477d803532032ea9c8452e3de6abe4218edb9"
+    },
+    {
+      "id": "src-expiry1231-65b45e397e59",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard",
+      "title_zh": "臺企 福企無限卡 2027 年權益",
+      "publisher": "臺灣企銀",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "862743de84e3d6c7b755cb2552253bbcb283a6c87d037e47376625d3c7480feb"
+    },
+    {
+      "id": "src-expiry1231-6748b18678fe",
+      "url": "https://activity.ubot.com.tw/2027Mcard/index.htm",
+      "title_zh": "聯邦 M 卡 2027 年權益（另一官方公告）",
+      "publisher": "activity.ubot.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:40+08:00",
+      "sha256": "72612544624865bb5445c214e905394f8f848f226ca1866a2a75687f526602dc"
+    },
+    {
+      "id": "src-expiry1231-67ae2b1336a5",
+      "url": "https://card.ubot.com.tw/CardDetail/cardDetail206",
+      "title_zh": "聯邦幸福御守卡 2027 年保費優惠",
+      "publisher": "card.ubot.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "f1e381a7bd4257b2bc8d4fe98aa51db804289574ad5a63227dcd2dfde7c7e68b"
+    },
+    {
+      "id": "src-expiry1231-68893c1ebdfd",
+      "url": "https://activity.ubot.com.tw/aws_act/2026/2026happydouble/index.htm",
+      "title_zh": "聯邦幸福御守卡 2027 年保費優惠（另一官方公告）",
+      "publisher": "聯邦商業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "00c478e52514f1d526c8f4e85f982af453794c9abbd130260385dd1440689c32"
+    },
+    {
+      "id": "src-expiry1231-717b45584391",
+      "url": "https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html",
+      "title_zh": "永豐 DAWAY 卡 2027 年權益",
+      "publisher": "永豐銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "30ff81073342cb1e652fd98a6da5700a429df4103b21e3821b6166ddf6c191a2"
+    },
+    {
+      "id": "src-expiry1231-7296aa4c1ae6",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard",
+      "title_zh": "臺企 宮廟認同卡 2027 年權益",
+      "publisher": "臺灣中小企業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "21354ef4f07a93a1f5d6ce0b8fc0481514c5fe77c9a2ca69c892d68d252821de"
+    },
+    {
+      "id": "src-expiry1231-803fa75f829b",
+      "url": "https://activity.ubot.com.tw/2027JiHoCard/index.htm",
+      "title_zh": "聯邦 吉鶴卡 2027 年權益（另一官方公告）",
+      "publisher": "activity.ubot.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:40+08:00",
+      "sha256": "08029557f3cfd1145b84bc317c080fb0b2841b5c389291de023cad3b276b0083"
+    },
+    {
+      "id": "src-expiry1231-92d13ff1653a",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_shopping.html",
+      "title_zh": "中信 LINE Pay JCB 卡 GU LINE POINTS 10%（每季登錄）",
+      "publisher": "中國信託銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "15274dc7e4a9c132db5f9168d3c2986bb70b28654a60c63e8a257b0992c97e6e"
+    },
+    {
+      "id": "src-expiry1231-93557ed3635f",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/eldercaring-creditcard",
+      "title_zh": "臺企 銀色之愛信用卡 2027 年權益",
+      "publisher": "臺灣中小企業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "1394d7f4b31a065c43f00a2d174b72fdc1a240ed8fda98d06d4c9b0ada2022db"
+    },
+    {
+      "id": "src-expiry1231-97890ebda564",
+      "url": "https://easywallet.easycard.com.tw/benefit/content.php?id=1797210853",
+      "title_zh": "悠遊付 2027 年第一季月級挑戰",
+      "publisher": "悠遊卡公司",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "b3b0afce554a8766e9e1da07761a2e7301d161599537761b5ffc9b192db2654b"
+    },
+    {
+      "id": "src-expiry1231-a4cfd0a9bf10",
+      "url": "https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html",
+      "title_zh": "中信 uniopen 卡 2027 上半年活動頁",
+      "publisher": "中國信託",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "e3154c4baf888b32e3f5b0f2a269851582e8664a435f5408f58de4ae94f37607"
+    },
+    {
+      "id": "src-expiry1231-a8674395f2bd",
+      "url": "https://newnewbank.com.tw/DebitHiLife.htm",
+      "title_zh": "聯邦信用卡／金融卡 萊爾富 5% 現折",
+      "publisher": "聯邦銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "177f3fc05dba4aa899d355926abc92b7c369692c537ac2e1235eeae2cd30467a"
+    },
+    {
+      "id": "src-expiry1231-b5b78b670c89",
+      "url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/ab46dfa7-5d88-11f1-b50f-0050568c09e3",
+      "title_zh": "台新 Richart 卡 2027 年 Chill刷 2.0",
+      "publisher": "www.taishinbank.com.tw",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:40+08:00",
+      "sha256": "181fb2629d73e682641c0085ab025b6944dc568d9996016aa19b2a91cb92e876"
+    },
+    {
+      "id": "src-expiry1231-c6cfe4c040f7",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/offers/overview/20251211",
+      "title_zh": "臺企 藝FUN悠遊御璽卡 2027 年權益（另一官方公告）",
+      "publisher": "臺灣企銀",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "1be12292d199dd61545fdb0322cf39e8d49e2a6b9a36cb723a796eba7dbc0efb"
+    },
+    {
+      "id": "src-expiry1231-c9ba2ef95152",
+      "url": "https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm",
+      "title_zh": "聯邦 吉鶴卡 2027 年權益",
+      "publisher": "聯邦銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "4edc42bfa5f813613ba3cb952bce3de4d6cce363849b88a48c07bb7a9e516d3e"
+    },
+    {
+      "id": "src-expiry1231-d042a114339a",
+      "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
+      "title_zh": "中信 LINE Pay 信用卡 國外實體店最高 5%（每月 2 號、20 號登錄）",
+      "publisher": "中國信託銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "83012798ba82aed17363ed541495e1d65104de9ccaa9b8215c6814c02ae5eb94"
+    },
+    {
+      "id": "src-expiry1231-d1b099ae7964",
+      "url": "https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail201.htm",
+      "title_zh": "聯邦賴點卡 2027 年權益",
+      "publisher": "聯邦商業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "553aa2a6503a7b723fc514accf4bc13bc5bf7f5148330acc89710d3eb96ca468"
+    },
+    {
+      "id": "src-expiry1231-d70ee4008ba1",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html",
+      "title_zh": "中信 uniopen 聯名卡 2027 年權益",
+      "publisher": "中國信託銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "09a163aaddddf158bb8150548e8d64df48e83fb5f926343c78d717e9ffd3cf65"
+    },
+    {
+      "id": "src-expiry1231-d902b06bd2da",
+      "url": "https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail110.htm",
+      "title_zh": "聯邦 M 世界卡 2027 年權益",
+      "publisher": "聯邦銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "0b0ae86745094af8b0b8f03d73e5c60d3c15e9ea3a813e546c84edf6751c1368"
+    },
+    {
+      "id": "src-expiry1231-de1088f6401d",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard",
+      "title_zh": "臺企 北港朝天宮認同卡 2027 年權益",
+      "publisher": "臺灣中小企業銀行",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "697fa3c8a3215c9eefc4e7172aae32f54781c41de4a33a4cb66ae5cae3f9286f"
+    },
+    {
+      "id": "src-expiry1231-e085c3c18017",
+      "url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-creditcard",
+      "title_zh": "臺企 VISA 白金卡 2027 年權益",
+      "publisher": "臺灣企銀",
+      "kind": "official",
+      "fetched_at": "2026-12-31T08:38+08:00",
+      "sha256": "2ef6d4fdeb972597de89c9454aacfc46f097b5d6aaae584c0bf2d0410ca2f065"
     },
     {
       "id": "src-familymart-pay-tools-20261031",

@@ -5,152 +5,152 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "providerSite": "https://pay.elggum.com/",
     "sourceApi": "https://pay.elggum.com/api/v1/meta.json",
-    "dataDate": "2026-12-30",
-    "generatedAt": "2026-12-30T03:14:18.763Z",
-    "syncedAt": "2026-12-30T09:17:43.194846+00:00",
+    "dataDate": "2026-12-31",
+    "generatedAt": "2026-12-31T01:10:40.608Z",
+    "syncedAt": "2026-12-31T09:23:04.840125+00:00",
     "counts": {
       "issuers": 51,
       "cards": 200,
-      "promos": 60,
+      "promos": 68,
       "merchants": 473,
       "wallets": 23,
-      "sources": 1309
+      "sources": 1349
     },
     "recordCounts": {
       "cards": 200,
       "today": 200,
       "wallets": 23,
       "issuers": 51,
-      "promos": 60,
+      "promos": 68,
       "fee_rules": 34,
       "rankings": 112,
       "card-scores": 0
     },
     "notes": "Third-party data, not proof of actual reward eligibility. Check the issuing bank's terms.",
     "sha256": {
-      "meta": "9f556455add49e77123975877a7714d1303bfcc3e84b9eff5022114c263ece00",
-      "cards": "c7deb042fec5c789dfe1c6fcb76310e9c19c56226c275ac3f8141c38024917f7",
-      "today": "fc238b519e3352fac569d1f2d574cee0f71cd105ec8f2f1d2c6bb7b0b0a93e81",
-      "wallets": "041830dd5240d388eb0f4195bdfc2b5d9800b31720d4534ce1ea8f94d6fee70a",
-      "issuers": "d76af06a65ad9653dce9954d532f99a466dfce719371ff2187e1c9b19c3924e7",
-      "promos": "0fbe9319a252a7fa3d0d5888d94c91319553039c82dbe95fdf196cf8eeec857a",
-      "fee_rules": "5d0556f04ba5c5b76d05ff59b7d4c5ff445acaae983cb2c92a7db7772bb17a1a",
-      "sources": "3cc53b410ffe16f1ec36e53c511c8fc632ac0cb8a2ed382e90065cc597d37d89",
-      "coverage": "904781685829570b69e48645206d17f065f98a11548c278ca881c801d59ab14d",
-      "rankings": "378ae586f0439bd74243bcbb89b03f623577ccee0a7a4df80527446b62b30f11",
-      "card-scores": "08667bad93a1249a057754c979f7a65489754e077382c28611c42c9d9a9db028"
+      "meta": "de44eeef05069d2f16b0ec523313adac733f986030dca4f6896920e61365e7dd",
+      "cards": "9a735fb890e0f36ae7a60227b01943e50b5b5a8676a9d1b01c46700736451656",
+      "today": "f3a3674c0046b797ab33929b63ad82d05a694cb8a727e54b68e2866a91502dd9",
+      "wallets": "563bfd266efa4a11af013fb598fa3f61d8c531e5c854b4a97fbeeb06e7683793",
+      "issuers": "7f5edde451662c586e490895497e6cba25d3a54fe87256c35a5f517c6dc9b18c",
+      "promos": "11e464a92b7cd64d45d3cfd1a1b4048897e91b99d4c00423994cda3505029ae7",
+      "fee_rules": "edeb46c19fa6d9d0fe19d037e6d6dec6399fe3386c666c42667543607306cfdd",
+      "sources": "6aa4d732fa2b57831fb16caf1e88ee315a4a086cf2a5009d4e9260399e0e2690",
+      "coverage": "e07d883903fc9601be0c03f1e48cd96100697f873e7bd5ece419e22b2bb064e4",
+      "rankings": "f605cd246dd6e988f78b5c558535c1a3448bef9b2d4e852964902e1d0321ea35",
+      "card-scores": "43600dba1c21e1a774b4f199037c94488bcfd4202a96e4dae75f6329840f718c"
     },
     "rankings": {
-      "general-uncapped": 50,
       "general": 74,
-      "taobao": 62,
-      "coupang": 62,
-      "online": 86,
-      "shopee": 63,
-      "pchome": 64,
       "momo": 64,
-      "amazon": 68,
-      "seven-eleven": 32,
-      "pxmart": 5,
       "convenience": 87,
+      "online": 86,
+      "taobao": 62,
+      "pchome": 64,
+      "coupang": 63,
+      "seven-eleven": 32,
+      "general-uncapped": 50,
       "familymart": 31,
-      "costco": 1,
+      "shopee": 63,
+      "amazon": 68,
       "carrefour": 61,
+      "pxmart": 5,
+      "costco": 1,
       "supermarket": 76,
-      "uber-eats": 81,
       "delivery": 82,
-      "drinks-coffee": 74,
-      "dining": 94,
+      "uber-eats": 81,
       "foodpanda": 81,
+      "fast-food": 69,
+      "dining": 94,
+      "drinks-coffee": 74,
+      "parking": 59,
       "fuel": 89,
       "hotpot": 69,
-      "fast-food": 69,
       "transit": 1,
       "ev-charging": 63,
-      "parking": 59,
       "thsr": 72,
       "tra": 68,
-      "taxi": 67,
-      "drugstore": 63,
-      "department": 68,
       "electronics": 62,
       "telecom": 20,
       "streaming": 75,
-      "utilities": 6,
+      "drugstore": 63,
       "insurance": 40,
       "tax": 1,
+      "taxi": 67,
+      "department": 68,
       "tuition": 0,
+      "utilities": 6,
+      "movie": 61,
       "medical": 0,
       "pet": 60,
       "ktv": 63,
       "new-customer": 0,
+      "annual-fee-free": 130,
+      "cashback": 62,
       "student": 0,
       "debit": 9,
-      "annual-fee-free": 130,
-      "movie": 61,
       "miles": 3,
-      "points": 41,
       "cobrand": 10,
+      "points": 41,
       "premium": 9,
       "business": 2,
-      "mobile-pay": 72,
       "apple-pay": 60,
-      "cashback": 62,
-      "samsung-pay": 52,
       "google-pay": 50,
-      "pxpay-plus": 32,
+      "samsung-pay": 52,
       "jkopay": 27,
-      "line-pay": 64,
-      "pluspay": 9,
-      "ipass-money": 4,
+      "mobile-pay": 72,
+      "pxpay-plus": 32,
       "icash-pay": 29,
+      "pi-wallet": 8,
+      "ipass-money": 4,
       "easywallet": 13,
-      "wallet-best-card": 71,
+      "pluspay": 9,
+      "overseas": 53,
       "taiwan-pay": 33,
+      "korea": 65,
       "overseas-uncapped": 48,
       "japan": 70,
-      "overseas": 53,
       "thailand": 64,
       "singapore": 63,
-      "korea": 65,
       "hong-kong": 62,
-      "pi-wallet": 8,
       "china": 62,
-      "macau": 62,
-      "vietnam": 62,
       "malaysia": 62,
+      "vietnam": 62,
+      "macau": 62,
       "philippines": 62,
-      "uk": 53,
+      "wallet-best-card": 71,
       "indonesia": 63,
-      "france": 53,
-      "usa": 63,
-      "new-zealand": 62,
       "australia": 62,
+      "uk": 53,
       "canada": 63,
+      "new-zealand": 62,
+      "line-pay": 64,
+      "france": 53,
       "germany": 53,
       "italy": 53,
+      "usa": 63,
       "hotel-booking": 70,
-      "overseas-online": 63,
       "europe": 52,
-      "airline": 66,
+      "overseas-online": 63,
+      "spain": 52,
       "switzerland": 63,
       "duty-free": 61,
       "travel-agency": 63,
       "airport-transfer": 0,
-      "lounge": 0,
+      "airline": 66,
       "travel-insurance": 0,
-      "monthly-2026-11": 0,
       "monthly-2026-10": 0,
-      "spain": 52,
-      "monthly-2026-12": 73,
-      "half-2026h2": 73,
-      "quarter-2026q4": 73,
-      "double-12": 0,
-      "half-2027h1": 159,
+      "lounge": 0,
+      "monthly-2026-11": 0,
       "anniversary": 0,
       "lunar-new-year": 0,
-      "mothers-day": 0,
+      "monthly-2026-12": 73,
+      "quarter-2026q4": 73,
       "double-11": 0,
+      "half-2027h1": 146,
+      "half-2026h2": 73,
+      "double-12": 0,
+      "mothers-day": 0,
       "618": 0,
       "black-friday": 0
     },
@@ -2375,7 +2375,7 @@
         "name": "中信 LINE Pay 信用卡",
         "issuer": "bank-ctbc",
         "summary": "中信 LINE Pay 信用卡",
-        "search": "ctbc-linepay bank-ctbc 中信 LINE Pay 信用卡 credit visa jcb 御璽／商務御璽／無限（邀請制） line_points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LINEPay_VEBH_8720.png 2026-10-20 partner_points LINE POINTS 1 中信官方攻略頁寫 1 點可折抵 NT$1。 回饋到綁定的 LINE Pay 帳號。 依 LINE POINTS 規定。 src-ctbc-linepay-guide 0 5000 True 首年免年費；2026/1/1–2027/12/31 卡片成功綁定 LINE Pay 就免年費。沒綁定時御璽／商務御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元（依年消費減免）。 official_x2 src-ctbc-linepay src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-linepay@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 b96f1c08e91cc163 official_only JCB 極緻卡 2026/1/1 起、晶緻卡 2026/6/1 起停止受理申辦。國外實體 2.8% 限信用卡，簽帳金融卡不適用。2026-10-31 重看官方回饋計劃頁：國內外一般消費 1%、國外實體 2.8%（1%＋1.8%，面對面交易，網路、條碼、第三方支付不算），期間 2026/7/1–12/31，與本站一致；LINE POINTS 扣回時以 1 點＝",
+        "search": "ctbc-linepay bank-ctbc 中信 LINE Pay 信用卡 credit visa jcb 御璽／商務御璽／無限（邀請制） line_points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_LINEPay.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LINEPay_VEBH_8720.png 2026-10-20 partner_points LINE POINTS 1 中信官方攻略頁寫 1 點可折抵 NT$1。 回饋到綁定的 LINE Pay 帳號。 依 LINE POINTS 規定。 src-ctbc-linepay-guide 0 5000 True 首年免年費；2026/1/1–2027/12/31 卡片成功綁定 LINE Pay 就免年費。沒綁定時御璽／商務御璽卡正卡 1,800 元、無限卡（屬鼎極卡）5,000 元（依年消費減免）。 official_x2 src-ctbc-linepay src-ctbc-fees-2026 src-ctbc-feewaiver-2026 src-ctbc-feewaiver-2027 ctbc-linepay@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 b96f1c08e91cc163 official_only JCB 極緻卡 2026/1/1 起、晶緻卡 2026/6/1 起停止受理申辦。國外實體 2.8% 限信用卡，簽帳金融卡不適用。2026-10-31 重看官方回饋計劃頁：國內外一般消費 1%、國外實體 2.8%（1%＋1.8%，面對面交易，網路、條碼、第三方支付不算），期間 2026/7/1–12/31，與本站一致；LINE POINTS 扣回時以 1 點＝ ctbc-linepay@2027 half_year 2027 年 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-12-31。國內與國外一般消費回饋 1%，沒有上限。國外實體商店面對面消費合計 2.8%，其中 1.8% 為加碼。需完成卡片與台灣 LINE Pay 帳戶綁定。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -2415,7 +2415,7 @@
         "name": "中信 uniopen 聯名卡",
         "issuer": "bank-ctbc",
         "summary": "中信 uniopen 聯名卡",
-        "search": "ctbc-uniopen bank-ctbc 中信 uniopen 聯名卡 credit mastercard Mastercard 鈦金卡、世界卡 points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_uniopen_MTH_6688.png 2026-10-20 須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。 partner_points OPENPOINT 1 依中信公告的回饋時程（存檔頁面未寫明確天數）。 依 OPENPOINT 規定（未查證）。 src-ctbc-uniopen-faq 0 5000 True 2026/12/31 前申辦首年免年費；之後鈦金卡正卡 1,800 元、世界卡（屬鼎極卡）5,000 元。鈦金卡次年申請電子或行動帳單，或設定中信帳戶自動扣繳即可續免；世界卡次年需年度新增消費滿 36 萬。 official_x2 src-ctbc-uniopen-faq src-ctbc-fees-2026 src-ctbc-feewaiver-2026 uniopen-first-2026h2 新戶禮二選一：OPENPOINT 500 點或星巴克行動收納組 2026-07-01 2026-12-31 1 核卡 30 天內任刷 1 筆（無金額門檻） 30 新戶定義為本次申辦前12個月內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡）之客戶；信用卡申請書收件日 2026/7/1–2026/12/31 前且 2027/1/15（含）前核卡。 另有「新卡禮」OPENPOINT 100 點（首次申辦該卡但不符新戶資格者）。官網未標 OPENPOINT 與收納組的價值。 src-ctbc-uniopen-mkt-r11 ctbc-uniopen@2026-09-12 custom 2026/9–12 2026-09-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 33940e79dae56469 official_only 統一企業集團品牌包含統一超商、康是美、星巴克、萬家福（不含線上商城）、樂家康、Yahoo購物、博客來、統一精工速邁樂加油站、Mister Donut 等 30 多個品牌（完整清單見官網）。位在百貨、車站等地、帳單看不出店名的分店不算。含菸品的交易整筆不回饋。2026-10-31 重看官網卡片頁與 FAQ：國內 1%、國外 2%、國外實體加碼 1%＋再加碼 8",
+        "search": "ctbc-uniopen bank-ctbc 中信 uniopen 聯名卡 credit mastercard Mastercard 鈦金卡、世界卡 points cobrand https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_uniopen_MTH_6688.png 2026-10-20 須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。 partner_points OPENPOINT 1 依中信公告的回饋時程（存檔頁面未寫明確天數）。 依 OPENPOINT 規定（未查證）。 src-ctbc-uniopen-faq 0 5000 True 2026/12/31 前申辦首年免年費；之後鈦金卡正卡 1,800 元、世界卡（屬鼎極卡）5,000 元。鈦金卡次年申請電子或行動帳單，或設定中信帳戶自動扣繳即可續免；世界卡次年需年度新增消費滿 36 萬。 official_x2 src-ctbc-uniopen-faq src-ctbc-fees-2026 src-ctbc-feewaiver-2026 uniopen-first-2026h2 新戶禮二選一：OPENPOINT 500 點或星巴克行動收納組 2026-07-01 2026-12-31 1 核卡 30 天內任刷 1 筆（無金額門檻） 30 新戶定義為本次申辦前12個月內未曾持有任何中國信託信用卡正卡（不含簽帳金融卡）之客戶；信用卡申請書收件日 2026/7/1–2026/12/31 前且 2027/1/15（含）前核卡。 另有「新卡禮」OPENPOINT 100 點（首次申辦該卡但不符新戶資格者）。官網未標 OPENPOINT 與收納組的價值。 src-ctbc-uniopen-mkt-r11 ctbc-uniopen@2026-09-12 custom 2026/9–12 2026-09-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 33940e79dae56469 official_only 統一企業集團品牌包含統一超商、康是美、星巴克、萬家福（不含線上商城）、樂家康、Yahoo購物、博客來、統一精工速邁樂加油站、Mister Donut 等 30 多個品牌（完整清單見官網）。位在百貨、車站等地、帳單看不出店名的分店不算。含菸品的交易整筆不回饋。2026-10-31 重看官網卡片頁與 FAQ：國內 1%、國外 2%、國外實體加碼 1%＋再加碼 8 ctbc-uniopen@2027h1 custom 2027/1/1–6/30 2027-01-01 2027-06-30 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-06-30。國內一般消費 1%、國外一般消費 2%，無上限。統一企業集團加碼 2%，每戶每月上限 300 點。綁定 icash Pay 單筆滿 199 元最高加碼 3%。國外實體商店另有 1% 及 3% 加碼，後者每戶每月上限 400 點。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3151,7 +3151,7 @@
         "name": "永豐 DAWAY 卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 DAWAY 卡",
-        "search": "sinopac-daway bank-sinopac 永豐 DAWAY 卡 credit 依卡等 points line_points https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html https://bank.sinopac.com/upload/sinopac/picture/1a031c04197000006d75.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。 partner_points LINE POINTS 本站以 1 點 = 1 元估算，標示 ⚠️。 基礎回饋逐筆四捨五入，商店請款後 5 個營業日回饋到綁定的 LINE Pay 帳號；LINE Pay 加碼按結帳週期計算，帳單次月底前回饋。 LINE POINTS 自最後一次獲得點數當日起算 180 日。 src-sinopac-daway-card 0 3000 True 申請電子或行動帳單並取消實體帳單期間，正附卡都免年費。 official_only src-sinopac-daway-card-20261123 daway 一般 預設。 daway_go DAWAY GO ① 設定永豐或京城帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。 new_customer 新戶（且為 DAWAY GO） 從未持有永豐信用卡或停卡滿 6 個月，於 2026/7/1–12/31 申請並核卡。 sinopac-daway@2026H2 half_year 2026H2 2026-07-01 2026-12-31 False active 2026-10-19 2026-11-23 official_only 2026-11-23 重抓官網卡片頁：基礎回饋、DAWAY GO 加碼、新戶再加碼的比例與上限都沒變，只新增 Weverse、韓國 Starfield 等海外指定店家活動，本站沒有對應商店所以沒列。DAWAY 卡在一般消費定義的英國／歐盟實體商店排除卡別名單內。",
+        "search": "sinopac-daway bank-sinopac 永豐 DAWAY 卡 credit 依卡等 points line_points https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html https://bank.sinopac.com/upload/sinopac/picture/1a031c04197000006d75.png 2026-10-20 contain 官方卡面為直式，整張置中顯示 回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。 partner_points LINE POINTS 本站以 1 點 = 1 元估算，標示 ⚠️。 基礎回饋逐筆四捨五入，商店請款後 5 個營業日回饋到綁定的 LINE Pay 帳號；LINE Pay 加碼按結帳週期計算，帳單次月底前回饋。 LINE POINTS 自最後一次獲得點數當日起算 180 日。 src-sinopac-daway-card 0 3000 True 申請電子或行動帳單並取消實體帳單期間，正附卡都免年費。 official_only src-sinopac-daway-card-20261123 daway 一般 預設。 daway_go DAWAY GO ① 設定永豐或京城帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。 new_customer 新戶（且為 DAWAY GO） 從未持有永豐信用卡或停卡滿 6 個月，於 2026/7/1–12/31 申請並核卡。 sinopac-daway@2026H2 half_year 2026H2 2026-07-01 2026-12-31 True active 2026-10-19 2026-11-23 official_only 2026-11-23 重抓官網卡片頁：基礎回饋、DAWAY GO 加碼、新戶再加碼的比例與上限都沒變，只新增 Weverse、韓國 Starfield 等海外指定店家活動，本站沒有對應商店所以沒列。DAWAY 卡在一般消費定義的英國／歐盟實體商店排除卡別名單內。 sinopac-daway@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-06-30。國內一般消費 0.5%、國外一般消費 2.5%，無上限。符合 DAWAY GO 條件並使用 LINE Pay，加碼 1.5%，每期上限 300 點；新戶另加 6%，每期上限 500 點。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3199,7 +3199,7 @@
         "name": "永豐 MITSUI OUTLET PARK 聯名卡",
         "issuer": "bank-sinopac",
         "summary": "永豐 MITSUI OUTLET PARK 聯名卡",
-        "search": "sinopac-mitsui-outlet bank-sinopac 永豐 MITSUI OUTLET PARK 聯名卡 credit visa mastercard jcb 御璽卡／商務鈦金卡／晶緻卡 points cobrand https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html https://bank.sinopac.com/upload/sinopac/picture/1a031c0824d0000005d3.png 2026-10-30 官方有 VISA／Mastercard／JCB 卡面，這裡顯示 VISA 御璽卡 points 豐點 1 官網：1 豐點＝1 元，每 100 點為單位兌換；可在大咖 DACARD App 設定自動折抵帳單。 依官方條款入帳（本站未逐卡查證入帳時程）。 沒設定豐點折抵帳單時，會以 1 豐點換 20 點紅利存在信用卡帳上，紅利效期 2 年（不含累積當年）。 src-sinopac-mitsui-browser 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間正附卡免年費；晶緻卡與商務鈦金卡第 2 年起前 12 個月消費滿 3.6 萬元或 12 次免次年年費。 official_only src-sinopac-mitsui-browser sinopac-mitsui-outlet-welcome-2pick-2026h2 新戶獨享首刷好禮 2 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sinopac-mitsui-20261030 mitsui_7pct 電子／行動帳單＋永豐或京城帳戶自扣 活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。 once sinopac-mitsui-outlet@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-22 2026-10-31 2026-11-13 6f27d01855dfd545 official_only 官網豐點回饋表（圖片）：館外一般消費 0.3%；館內 1～29,999 元 0.5%、3 萬元以上 1%（官網沒寫 3 萬元是以月或以活動期間累計，本站只建 0.5%）。2026/7/1–12/31 登錄並同時完成電子／行動帳單＋永豐或京城帳戶自扣，「館外餐飲」與「全盈+PAY」加碼 7% 刷卡金（每卡戶每期帳單上限 100 元，次期帳單折抵），已建成規則（",
+        "search": "sinopac-mitsui-outlet bank-sinopac 永豐 MITSUI OUTLET PARK 聯名卡 credit visa mastercard jcb 御璽卡／商務鈦金卡／晶緻卡 points cobrand https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html https://bank.sinopac.com/upload/sinopac/picture/1a031c0824d0000005d3.png 2026-10-30 官方有 VISA／Mastercard／JCB 卡面，這裡顯示 VISA 御璽卡 points 豐點 1 官網：1 豐點＝1 元，每 100 點為單位兌換；可在大咖 DACARD App 設定自動折抵帳單。 依官方條款入帳（本站未逐卡查證入帳時程）。 沒設定豐點折抵帳單時，會以 1 豐點換 20 點紅利存在信用卡帳上，紅利效期 2 年（不含累積當年）。 src-sinopac-mitsui-browser 0 3000 True 正卡 3,000 元、附卡 1,500 元（附卡 6 張內免年費）；首年免年費；申請電子帳單並取消實體帳單期間正附卡免年費；晶緻卡與商務鈦金卡第 2 年起前 12 個月消費滿 3.6 萬元或 12 次免次年年費。 official_only src-sinopac-mitsui-browser sinopac-mitsui-outlet-welcome-2pick-2026h2 新戶獨享首刷好禮 2 選 1 2026-07-01 2026-12-31 1 核卡後 30 天內，一般消費（或全聯、大全聯消費）累積滿 2,000 元；若綁定特選行動支付，累積滿 1,000 元即可 2000 30 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2026/7/1–12/31 送件、2027/1/15 前核卡。 每戶限兌領一份，贈品款式顏色隨機出貨。 src-sinopac-mitsui-20261030 mitsui_7pct 電子／行動帳單＋永豐或京城帳戶自扣 活動期間同時設定電子或行動帳單，以及用永豐或京城銀行帳戶自動扣繳永豐信用卡帳款（回饋前要完成並扣款成功）。 once sinopac-mitsui-outlet@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-22 2026-10-31 2026-11-13 6f27d01855dfd545 official_only 官網豐點回饋表（圖片）：館外一般消費 0.3%；館內 1～29,999 元 0.5%、3 萬元以上 1%（官網沒寫 3 萬元是以月或以活動期間累計，本站只建 0.5%）。2026/7/1–12/31 登錄並同時完成電子／行動帳單＋永豐或京城帳戶自扣，「館外餐飲」與「全盈+PAY」加碼 7% 刷卡金（每卡戶每期帳單上限 100 元，次期帳單折抵），已建成規則（ sinopac-mitsui-outlet@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-06-30。館外一般消費回饋 0.3% 豐點；館內 0.5%，累計滿 3 萬元為 1%。館外餐飲與全盈+PAY 回饋 7%，每期共用上限 100 元。須登錄、使用電子或行動帳單，並設定永豐帳戶自動扣繳。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3303,7 +3303,7 @@
         "name": "台新 全家Richart 聯名卡",
         "issuer": "bank-taishin",
         "summary": "台新 全家Richart 聯名卡",
-        "search": "taishin-familymart-richart bank-taishin 台新 全家Richart 聯名卡 credit visa mastercard 鈦金商務卡／御璽卡／鈦金卡（附悠遊卡） points switchable tiered https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg025/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg025/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/20260828_Richart__M_.png 2026-10-30 contain 官方卡面為直式（2026/9/15 起新卡面），整張置中顯示 每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。 points 台新Point（信用卡） 官網未寫固定折抵價值；本站以 1 點 = 1 元估算，並標示 ⚠️。 玩旅刷等方案於消費「入帳日」後第二個營業日回饋到正卡人的信用卡點數帳戶。 未在已存檔的官方頁面找到效期說明（待查證）。 src-taishin-familymart-richart-page src-taishin-richart-card 0 4500 True 首年免年費；次年起使用台新電子或行動簡訊帳單並生效即免年費。年費：鈦金商務卡正附卡 NT$4,500；御璽／鈦金卡正卡 NT$3,000、附卡 NT$1,500（2026/9/15–2027/12/31 年費公告）。 official_only src-taishin-familymart-richart-page level1 Level 1 核卡後即適用，各方案最高 1.3%。 level2 Level 2 設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。 chill Chill刷 指定火鍋燒肉、手搖飲咖啡 10%；串流、健身、運動品牌等 5%；部分網購 3.3%（到 2026/12/31） pay Pay著刷 台新Pay／台新Pay+ 3.8%；LINE Pay、全盈+Pay 2.3% daily 天天刷 超商（限台新Pay）、量販、交通、加油充電、藥妝 3.3% big 大筆刷 指定百貨、Outlet、居家、服飾 3.3% dining 好饗刷 餐廳、外送、售票、KTV、指定飯店 3.3% digital 數趣刷 網購平台、線上課程、遊戲影音、AI 服務 3.3% travel 玩旅刷 海外消費（含歐洲實體）、航空、訂房、旅行社 3.3% holiday 假日刷 國定例假日不限通路 2%（含保費） taishin-familymart-richart@2026-2027 custom 2026/9/15–2027/12/31 2026-09-15 2027-12-31 False active 2026-10-22 2026-10-31 2026-11-13 0e3083be27687b62 official_x2 2026/9/15 起全家Fish聯名卡更名為全家Richart聯名卡，同樣適用台新Richart卡的「切換刷」7+1 方案（2026/9/15–2027/12/31，方案與費率照台新Richart卡建檔）；另加全家店內加碼。全家店內 Pay著刷最高 3.8%、Fa點 5 倍送（單筆滿 100 元送 500 Fa點）；切天天刷 Fa點 3 倍送，台新Poin",
+        "search": "taishin-familymart-richart bank-taishin 台新 全家Richart 聯名卡 credit visa mastercard 鈦金商務卡／御璽卡／鈦金卡（附悠遊卡） points switchable tiered https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg025/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg025/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/2019/creditcard_intro/20260828_Richart__M_.png 2026-10-30 contain 官方卡面為直式（2026/9/15 起新卡面），整張置中顯示 每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。 points 台新Point（信用卡） 官網未寫固定折抵價值；本站以 1 點 = 1 元估算，並標示 ⚠️。 玩旅刷等方案於消費「入帳日」後第二個營業日回饋到正卡人的信用卡點數帳戶。 未在已存檔的官方頁面找到效期說明（待查證）。 src-taishin-familymart-richart-page src-taishin-richart-card 0 4500 True 首年免年費；次年起使用台新電子或行動簡訊帳單並生效即免年費。年費：鈦金商務卡正附卡 NT$4,500；御璽／鈦金卡正卡 NT$3,000、附卡 NT$1,500（2026/9/15–2027/12/31 年費公告）。 official_only src-taishin-familymart-richart-page level1 Level 1 核卡後即適用，各方案最高 1.3%。 level2 Level 2 設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。 chill Chill刷 指定火鍋燒肉、手搖飲咖啡 10%；串流、健身、運動品牌等 5%；部分網購 3.3%（到 2026/12/31） pay Pay著刷 台新Pay／台新Pay+ 3.8%；LINE Pay、全盈+Pay 2.3% daily 天天刷 超商（限台新Pay）、量販、交通、加油充電、藥妝 3.3% big 大筆刷 指定百貨、Outlet、居家、服飾 3.3% dining 好饗刷 餐廳、外送、售票、KTV、指定飯店 3.3% digital 數趣刷 網購平台、線上課程、遊戲影音、AI 服務 3.3% travel 玩旅刷 海外消費（含歐洲實體）、航空、訂房、旅行社 3.3% holiday 假日刷 國定例假日不限通路 2%（含保費） taishin-familymart-richart@2026-2027 custom 2026/9/15–2027/12/31 2026-09-15 2026-12-31 True active 2026-10-22 2026-10-31 official_x2 2026/9/15 起全家Fish聯名卡更名為全家Richart聯名卡，同樣適用台新Richart卡的「切換刷」7+1 方案（2026/9/15–2027/12/31，方案與費率照台新Richart卡建檔）；另加全家店內加碼。全家店內 Pay著刷最高 3.8%、Fa點 5 倍送（單筆滿 100 元送 500 Fa點）；切天天刷 Fa點 3 倍送，台新Poin taishin-familymart-richart@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2",
         "url": ""
       },
       {
@@ -3335,7 +3335,7 @@
         "name": "台新 Richart 卡",
         "issuer": "bank-taishin",
         "summary": "台新 Richart 卡",
-        "search": "taishin-richart bank-taishin 台新 Richart 卡 credit visa mastercard jcb 依卡等（年費標準見下） points switchable tiered https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/R111.gif 2026-10-20 contain 官方卡面為直式，整張置中顯示 每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。 points 台新Point（信用卡） 官網未寫固定折抵價值；本站以 1 點 = 1 元估算，並標示 ⚠️。 玩旅刷等方案於消費「入帳日」後第二個營業日回饋到正卡人的信用卡點數帳戶。 未在已存檔的官方頁面找到效期說明（待查證）。 src-taishin-richart-card 0 6000 True 首年免年費；次年起使用台新電子或行動簡訊帳單並生效即免年費。年費依卡等：世界商務 NT$6,000（附卡免年費）、鈦金商務／商務御璽 NT$4,500、御璽／鈦金／晶緻 NT$3,000、白金 NT$1,500（台新年費標準，2026/1/1–2027/12/31）。 official_x2 src-taishin-richart-card src-taishin-richart-minisite 首刷禮與推薦禮依官網當期活動（存檔中可見推薦新戶達檻贈點與抽獎）；本站未收錄金額，請看官網。 level1 Level 1 核卡後即適用，各方案最高 1.3%。 level2 Level 2 設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。 chill Chill刷 指定火鍋燒肉、手搖飲咖啡 10%；串流、健身、運動品牌等 5%；部分網購 3.3%（到 2026/12/31） pay Pay著刷 台新Pay／台新Pay+ 3.8%；LINE Pay、全盈+Pay 2.3% daily 天天刷 超商（限台新Pay）、量販、交通、加油充電、藥妝 3.3% big 大筆刷 指定百貨、Outlet、居家、服飾 3.3% dining 好饗刷 餐廳、外送、售票、KTV、指定飯店 3.3% digital 數趣刷 網購平台、線上課程、遊戲影音、AI 服務 3.3% travel 玩旅刷 海外消費（含歐洲實體）、航空、訂房、旅行社 3.3% holiday 假日刷 國定例假日不限通路 2%（含保費） taishin-richart@2026-2027 custom 2026/7–2027/12 2026-07-01 2027-12-31 False active 2026-10-19 2026-10-31 2026-11-13 f2519bb3ebbd8da5 official_only 指定通路的消費每期帳單最多認列到「永久信用額度 + 30 萬元」。台北捷運感應支付只給一般 0.3%。2026-10-31 依官網重新核對各方案通路：台新Pay 3.8% 限國內、台新Pay+ 只在日韓合作通路；好饗刷售票只限 6 家售票平台（不含電影院）、外送只限 Uber Eats 和 foodpanda；天天刷充電只限官網列的 3 家；補上 Chill",
+        "search": "taishin-richart bank-taishin 台新 Richart 卡 credit visa mastercard jcb 依卡等（年費標準見下） points switchable tiered https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/ https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/ https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/R111.gif 2026-10-20 contain 官方卡面為直式，整張置中顯示 每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。 points 台新Point（信用卡） 官網未寫固定折抵價值；本站以 1 點 = 1 元估算，並標示 ⚠️。 玩旅刷等方案於消費「入帳日」後第二個營業日回饋到正卡人的信用卡點數帳戶。 未在已存檔的官方頁面找到效期說明（待查證）。 src-taishin-richart-card 0 6000 True 首年免年費；次年起使用台新電子或行動簡訊帳單並生效即免年費。年費依卡等：世界商務 NT$6,000（附卡免年費）、鈦金商務／商務御璽 NT$4,500、御璽／鈦金／晶緻 NT$3,000、白金 NT$1,500（台新年費標準，2026/1/1–2027/12/31）。 official_x2 src-taishin-richart-card src-taishin-richart-minisite 首刷禮與推薦禮依官網當期活動（存檔中可見推薦新戶達檻贈點與抽獎）；本站未收錄金額，請看官網。 level1 Level 1 核卡後即適用，各方案最高 1.3%。 level2 Level 2 設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。 chill Chill刷 指定火鍋燒肉、手搖飲咖啡 10%；串流、健身、運動品牌等 5%；部分網購 3.3%（到 2026/12/31） pay Pay著刷 台新Pay／台新Pay+ 3.8%；LINE Pay、全盈+Pay 2.3% daily 天天刷 超商（限台新Pay）、量販、交通、加油充電、藥妝 3.3% big 大筆刷 指定百貨、Outlet、居家、服飾 3.3% dining 好饗刷 餐廳、外送、售票、KTV、指定飯店 3.3% digital 數趣刷 網購平台、線上課程、遊戲影音、AI 服務 3.3% travel 玩旅刷 海外消費（含歐洲實體）、航空、訂房、旅行社 3.3% holiday 假日刷 國定例假日不限通路 2%（含保費） taishin-richart@2026-2027 custom 2026/7–2027/12 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 official_only 指定通路的消費每期帳單最多認列到「永久信用額度 + 30 萬元」。台北捷運感應支付只給一般 0.3%。2026-10-31 依官網重新核對各方案通路：台新Pay 3.8% 限國內、台新Pay+ 只在日韓合作通路；好饗刷售票只限 6 家售票平台（不含電影院）、外送只限 Uber Eats 和 foodpanda；天天刷充電只限官網列的 3 家；補上 Chill taishin-richart@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31",
         "url": ""
       },
       {
@@ -3391,7 +3391,7 @@
         "name": "臺企 藝FUN悠遊御璽卡",
         "issuer": "bank-tbb",
         "summary": "臺企 藝FUN悠遊御璽卡",
-        "search": "tbb-artfun bank-tbb 臺企 藝FUN悠遊御璽卡 credit visa Visa 御璽卡（悠遊） cashback overseas easycard arts https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/artfun-easy-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/artfun-easy-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/artfun-easy-creditcard3x.png?sc_lang=zh-tw&hash=FABF36142996B44D663A0DE20912D4D8 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-artfun-page 0 2400 True 御璽卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-artfun-page src-tbb-rates-fees tbb-artfun@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-01 64a4f3bc5a5aa549 official_x2 指定通路加碼（國內 +2.5%、國外 +1%，當期一般消費滿 6,000 元且登錄，每戶每月加碼上限 500 元）通路名單本站未逐一建立。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並",
+        "search": "tbb-artfun bank-tbb 臺企 藝FUN悠遊御璽卡 credit visa Visa 御璽卡（悠遊） cashback overseas easycard arts https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/artfun-easy-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/artfun-easy-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/artfun-easy-creditcard3x.png?sc_lang=zh-tw&hash=FABF36142996B44D663A0DE20912D4D8 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-artfun-page 0 2400 True 御璽卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-artfun-page src-tbb-rates-fees tbb-artfun@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-01 64a4f3bc5a5aa549 official_x2 指定通路加碼（國內 +2.5%、國外 +1%，當期一般消費滿 6,000 元且登錄，每戶每月加碼上限 500 元）通路名單本站未逐一建立。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並 tbb-artfun@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.5% 刷卡金（無上限）（0.5%）、國外消費 2% 刷卡金（無上限）（2%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-",
         "url": ""
       },
       {
@@ -3399,7 +3399,7 @@
         "name": "臺企 北港朝天宮認同卡",
         "issuer": "bank-tbb",
         "summary": "臺企 北港朝天宮認同卡",
-        "search": "tbb-chaotiangong bank-tbb 臺企 北港朝天宮認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/chaotiangong-creditcard-ipass-standard3x.png?sc_lang=zh-tw&hash=75B2D5FB95966B4A8E90C1E6D057C 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-chaotiangong-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元，第一年免年費，次年起有消費紀錄即免年費；普卡享免年費優惠；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-chaotiangong-page src-tbb-rates-fees tbb-chaotiangong@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.275% 給北港朝天宮（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列",
+        "search": "tbb-chaotiangong bank-tbb 臺企 北港朝天宮認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/chaotiangong-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/chaotiangong-creditcard-ipass-standard3x.png?sc_lang=zh-tw&hash=75B2D5FB95966B4A8E90C1E6D057C 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-chaotiangong-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元，第一年免年費，次年起有消費紀錄即免年費；普卡享免年費優惠；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-chaotiangong-page src-tbb-rates-fees tbb-chaotiangong@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.275% 給北港朝天宮（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列 tbb-chaotiangong@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3% 刷卡金（無上限）（0.3%）、國外消費 1.5% 刷卡金（無上限）（1.5%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2",
         "url": ""
       },
       {
@@ -3407,7 +3407,7 @@
         "name": "臺企 銀色之愛信用卡",
         "issuer": "bank-tbb",
         "summary": "臺企 銀色之愛信用卡",
-        "search": "tbb-eldercaring bank-tbb 臺企 銀色之愛信用卡 credit 認同卡 cashback overseas insurance https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/eldercaring-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/eldercaring-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/eldercaring-creditcard3x.jpg?iar=0&sc_lang=zh-tw&hash=D669CFEF56568746E5466C1C4D74864B 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-eldercaring-page 0 3000 True 商務御璽卡／鈦金商旅卡正卡 3,000、附卡 1,500 元；第一年免年費，每年正附卡累積消費滿 6 萬元或消費 12 次免次年年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-eldercaring-page src-tbb-rates-fees tbb-eldercaring-welcome-500-2026 新戶首刷禮：刷卡金 500 元 2026-01-01 2026-12-31 1 核卡後 60 日內，新增一般消費每筆達 666 元（含）以上共 3 筆 666 60 新戶＝首次申辦銀色之愛信用卡正卡，且申請人於核卡日前 6 個月未曾持有臺灣企銀信用卡正卡者；曾停用再申辦者不適用。 每戶限回饋一次。 src-tbb-eldercaring-page tbb-eldercaring@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥一般消費 0.3% 做公益。單筆保費滿 1 萬元分期 0 利率或最高 1.1% 刷卡金需登錄，未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。20",
+        "search": "tbb-eldercaring bank-tbb 臺企 銀色之愛信用卡 credit 認同卡 cashback overseas insurance https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/eldercaring-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/eldercaring-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/eldercaring-creditcard3x.jpg?iar=0&sc_lang=zh-tw&hash=D669CFEF56568746E5466C1C4D74864B 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-eldercaring-page 0 3000 True 商務御璽卡／鈦金商旅卡正卡 3,000、附卡 1,500 元；第一年免年費，每年正附卡累積消費滿 6 萬元或消費 12 次免次年年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-eldercaring-page src-tbb-rates-fees tbb-eldercaring-welcome-500-2026 新戶首刷禮：刷卡金 500 元 2026-01-01 2026-12-31 1 核卡後 60 日內，新增一般消費每筆達 666 元（含）以上共 3 筆 666 60 新戶＝首次申辦銀色之愛信用卡正卡，且申請人於核卡日前 6 個月未曾持有臺灣企銀信用卡正卡者；曾停用再申辦者不適用。 每戶限回饋一次。 src-tbb-eldercaring-page tbb-eldercaring@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 臺企另提撥一般消費 0.3% 做公益。單筆保費滿 1 萬元分期 0 利率或最高 1.1% 刷卡金需登錄，未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。20 tbb-eldercaring@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.4% 刷卡金（無上限）（0.4%）、國外消費 2% 刷卡金（無上限）（2%）、國內差旅消費 0.6%（0.6%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上",
         "url": ""
       },
       {
@@ -3447,7 +3447,7 @@
         "name": "臺企 宮廟認同卡",
         "issuer": "bank-tbb",
         "summary": "臺企 宮廟認同卡",
-        "search": "tbb-temple bank-tbb 臺企 宮廟認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-temple-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-temple-page src-tbb-rates-fees tbb-temple@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.25% 給宮廟（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消",
+        "search": "tbb-temple bank-tbb 臺企 宮廟認同卡 credit 認同卡 cashback affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/temple-creditcard card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-temple-page 0 2400 True 鈦金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-temple-page src-tbb-rates-fees tbb-temple@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 臺企另提撥 0.25% 給宮廟（不是持卡人的回饋）。餐飲／保健藥妝／交通最高 5%（需登錄，加碼每戶每期上限 500 元）未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消 tbb-temple@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3% 刷卡金（無上限）（0.3%）、國外消費 1.5% 刷卡金（無上限）（1.5%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2",
         "url": ""
       },
       {
@@ -3455,7 +3455,7 @@
         "name": "臺企 福企無限卡",
         "issuer": "bank-tbb",
         "summary": "臺企 福企無限卡",
-        "search": "tbb-visa-infinite bank-tbb 臺企 福企無限卡 credit visa Visa 無限卡 overseas insurance premium https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/390.jpg 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-visa-infinite-page 0 10000 True 正卡 10,000 元、附卡免年費（上限 3 張）；首次申辦第一年免年費，當年度正附卡累積消費滿 20 萬元免次年年費，未達門檻每滿 2 萬元折抵 1,000 元（電子帳單免年費不適用本卡） official_only src-tbb-visa-infinite-page src-tbb-rates-fees tbb-visa-infinite-welcome-3000-2026 新卡首刷禮：滿額贈 3,000 元刷卡金 2026-07-01 2027-12-31 1 核卡後 45 天內以福企無限卡新增一般消費累積達 6 萬元（60000 元）以上 60000 45 首次申辦福企無限卡正卡的客戶；曾停卡再申辦或掛失後補發者不適用。 另有前 200 名核卡的免費機場接送加碼，官網已標示額滿，本站不列。 src-tbb-visa-infinite-r11 tbb-visa-infinite@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 9c27660205d719b2 official_x2 EZTABLE 第二人免費等未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網重新核對：台灣Pay 信用卡掃碼 1.5%（每戶",
+        "search": "tbb-visa-infinite bank-tbb 臺企 福企無限卡 credit visa Visa 無限卡 overseas insurance premium https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/390.jpg 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-visa-infinite-page 0 10000 True 正卡 10,000 元、附卡免年費（上限 3 張）；首次申辦第一年免年費，當年度正附卡累積消費滿 20 萬元免次年年費，未達門檻每滿 2 萬元折抵 1,000 元（電子帳單免年費不適用本卡） official_only src-tbb-visa-infinite-page src-tbb-rates-fees tbb-visa-infinite-welcome-3000-2026 新卡首刷禮：滿額贈 3,000 元刷卡金 2026-07-01 2027-12-31 1 核卡後 45 天內以福企無限卡新增一般消費累積達 6 萬元（60000 元）以上 60000 45 首次申辦福企無限卡正卡的客戶；曾停卡再申辦或掛失後補發者不適用。 另有前 200 名核卡的免費機場接送加碼，官網已標示額滿，本站不列。 src-tbb-visa-infinite-r11 tbb-visa-infinite@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 9c27660205d719b2 official_x2 EZTABLE 第二人免費等未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網重新核對：台灣Pay 信用卡掃碼 1.5%（每戶 tbb-visa-infinite@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.6% 刷卡金（無上限）（0.6%）、國外消費 2% 刷卡金（無上限）（2%）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。當期帳單新增一般消費滿 2 萬元，次期高鐵購票回饋 15%，每戶每期上限 1,000 元。查證日期：2026-12-",
         "url": ""
       },
       {
@@ -3463,7 +3463,7 @@
         "name": "臺企 VISA 白金卡",
         "issuer": "bank-tbb",
         "summary": "臺企 VISA 白金卡",
-        "search": "tbb-visa-platinum bank-tbb 臺企 VISA 白金卡 credit visa Visa 白金卡 cashback https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/visa-creditcard.png?sc_lang=zh-tw&hash=46869EEEF819B6A595C8F660CBE5C532 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-visa-platinum-page 0 2400 True 白金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-visa-platinum-page src-tbb-rates-fees t1 當期刷卡 1～49,999 元 0.2% t2 當期刷卡 5 萬～99,999 元 0.3% t3 當期刷卡 10 萬～149,999 元 0.4% t4 當期刷卡 15 萬～199,999 元 0.5% t5 當期刷卡 20 萬元以上 0.75%（白金卡限定） tbb-visa-platinum@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-01 2be95bb7cb1ccfac official_x2 每期最高回饋 1,500 元、全年最高 18,000 元（本站只套每期上限）。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網重新",
+        "search": "tbb-visa-platinum bank-tbb 臺企 VISA 白金卡 credit visa Visa 白金卡 cashback https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/visa-creditcard.png?sc_lang=zh-tw&hash=46869EEEF819B6A595C8F660CBE5C532 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-visa-platinum-page 0 2400 True 白金卡正卡 2,400、附卡 1,200 元；第一年免年費，次年起有消費紀錄即免年費；申請電子帳單且不寄實體帳單期間免年費 official_only src-tbb-visa-platinum-page src-tbb-rates-fees t1 當期刷卡 1～49,999 元 0.2% t2 當期刷卡 5 萬～99,999 元 0.3% t3 當期刷卡 10 萬～149,999 元 0.4% t4 當期刷卡 15 萬～199,999 元 0.5% t5 當期刷卡 20 萬元以上 0.75%（白金卡限定） tbb-visa-platinum@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-01 2be95bb7cb1ccfac official_x2 每期最高回饋 1,500 元、全年最高 18,000 元（本站只套每期上限）。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋」權益頁（回饋率一致，並列出一般消費排除項目）。2026-10-31 依臺企官網重新 tbb-visa-platinum@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：一般消費 0.2%～0.75%（依當期消費級距）、國外消費 同國內級距。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3471,7 +3471,7 @@
         "name": "臺企 宜蘭悠遊認同卡",
         "issuer": "bank-tbb",
         "summary": "臺企 宜蘭悠遊認同卡",
-        "search": "tbb-yilan bank-tbb 臺企 宜蘭悠遊認同卡 credit 悠遊認同卡 cashback easycard affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/yilan-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/yilan-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/yilan-creditcard3x.png?sc_lang=zh-tw&hash=E27EBBA8DC7FE97409F03DFE21C36CA0 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-yilan-page 0 2400 True 卡片頁沒寫這張卡的等級；依臺灣企銀「利率及各項費用」頁，金卡、普卡免年費，鈦金、御璽、白金卡正卡 2,400 元、第一年免年費，次年起有消費紀錄即免。本站用較高的 2,400 元估算。 official_only src-tbb-yilan-page src-tbb-rates-fees lt30k 當期一般消費未滿 3 萬元 依當期帳單可計回饋的消費合計。 ge30k 當期一般消費滿 3 萬元 依當期帳單可計回饋的消費合計。 tbb-yilan@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 official_x2 當期一般消費未滿 3 萬元 0.3%、滿 3 萬元 0.5%，國內外相同、無上限。當期自動加值 3 次以上，入帳的回饋再加 30%（最高 0.65%），本站未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋",
+        "search": "tbb-yilan bank-tbb 臺企 宜蘭悠遊認同卡 credit 悠遊認同卡 cashback easycard affinity https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/yilan-creditcard https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/yilan-creditcard https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/yilan-creditcard3x.png?sc_lang=zh-tw&hash=E27EBBA8DC7FE97409F03DFE21C36CA0 2026-10-20 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-tbb-yilan-page 0 2400 True 卡片頁沒寫這張卡的等級；依臺灣企銀「利率及各項費用」頁，金卡、普卡免年費，鈦金、御璽、白金卡正卡 2,400 元、第一年免年費，次年起有消費紀錄即免。本站用較高的 2,400 元估算。 official_only src-tbb-yilan-page src-tbb-rates-fees lt30k 當期一般消費未滿 3 萬元 依當期帳單可計回饋的消費合計。 ge30k 當期一般消費滿 3 萬元 依當期帳單可計回饋的消費合計。 tbb-yilan@2026q4 annual 2026/1/1–12/31 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 official_x2 當期一般消費未滿 3 萬元 0.3%、滿 3 萬元 0.5%，國內外相同、無上限。當期自動加值 3 次以上，入帳的回饋再加 30%（最高 0.65%），本站未建。台灣Pay 信用卡掃碼加碼 1.5%（2026/1/1–12/31，每戶每月上限 100 元；舊註記寫「每期」，2026-10-31 依臺企活動頁改為每月）已建成規則。第二份官方文件＝臺企「現金回饋 tbb-yilan@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。基本回饋：國內一般消費 0.3%／0.5%（依當期消費級距）、國外消費 0.3%／0.5%（依當期消費級距）。使用台灣Pay 綁定本卡掃碼，一般消費加碼 1.5%，每戶每期上限 100 元。高鐵購票回饋 8.5%，須完成登錄且當期帳單新增一般消費滿 2 萬元，每戶每期上限 500 元。查證日期：202",
         "url": ""
       },
       {
@@ -3687,7 +3687,7 @@
         "name": "聯邦 吉鶴卡",
         "issuer": "bank-ubot",
         "summary": "聯邦 吉鶴卡",
-        "search": "ubot-jiho bank-ubot 聯邦 吉鶴卡 credit jcb JCB 卡 japan overseas https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/JST59.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-jiho-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 1 萬元或 10 次免年費。 official_only src-ubot-jiho-page ubot-jiho-welcome-2026q4 新戶首刷好禮：刷卡金最高 650 元 2026-10-01 2027-03-31 1 核卡後 30 日內國內消費滿 5,000 元送 650 元（滿 1,288 元送 300 元），擇優回饋一次 5000 30 限新戶。卡片頁這一段沒寫新戶定義，以聯邦活動辦法為準。 src-ubot-jiho-page ubot-jiho@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 2f9ff32d1c477643 official_only 官方卡片頁注意事項寫明原權益：國內一般消費 1%（新臺幣請款）、日幣請款的一般消費 2.5%、其他外幣 1%，都沒有上限。嚴選日系名店（DAISO、日藥本舖、松本清、UNIQLO、GU 等）加碼 4%（每月上限 500 元，限實體卡與感應交易）已建成規則（QA r10）；UNIQLO／GU 只限官網列出的門市與網路商店，日藥本舖百貨店、DAISO 線上與店中",
+        "search": "ubot-jiho bank-ubot 聯邦 吉鶴卡 credit jcb JCB 卡 japan overseas https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail202.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/JST59.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-jiho-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 1 萬元或 10 次免年費。 official_only src-ubot-jiho-page ubot-jiho-welcome-2026q4 新戶首刷好禮：刷卡金最高 650 元 2026-10-01 2027-03-31 1 核卡後 30 日內國內消費滿 5,000 元送 650 元（滿 1,288 元送 300 元），擇優回饋一次 5000 30 限新戶。卡片頁這一段沒寫新戶定義，以聯邦活動辦法為準。 src-ubot-jiho-page ubot-jiho@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 2f9ff32d1c477643 official_only 官方卡片頁注意事項寫明原權益：國內一般消費 1%（新臺幣請款）、日幣請款的一般消費 2.5%、其他外幣 1%，都沒有上限。嚴選日系名店（DAISO、日藥本舖、松本清、UNIQLO、GU 等）加碼 4%（每月上限 500 元，限實體卡與感應交易）已建成規則（QA r10）；UNIQLO／GU 只限官網列出的門市與網路商店，日藥本舖百貨店、DAISO 線上與店中 ubot-jiho@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-06-30。國內及非日幣國外一般消費 1%，日幣一般消費 2.5%。新戶日本實體商店加碼 4%，活動期間上限 600 元。國內嚴選日系名店加碼 4%，每月上限 500 元。若設定聯邦帳戶自動扣繳並登錄，國內及日本實體消費另有 1% 加碼，本站未將此項計入。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3695,7 +3695,7 @@
         "name": "聯邦賴點卡",
         "issuer": "bank-ubot",
         "summary": "聯邦賴點卡",
-        "search": "ubot-laidian bank-ubot 聯邦賴點卡 credit visa VISA 御璽卡 points line_pay overseas https://card.ubot.com.tw/CardDetail/cardDetail201 https://card.ubot.com.tw/CardDetail/cardDetail201 https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VSB99.png 2026-10-20 要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。 partner_points LINE POINTS 1 1 點 LINE POINTS 折 1 元，在 LINE Pay 付款時折抵。 當月消費須在次月 13 日前入帳，次月底前回饋到正卡人綁定的 LINE Pay 帳號。 賴點卡累積的 LINE POINTS 從最後一次獲得點數當日起算 180 天到期（卡片頁注意事項第 10 點）。 src-ubot-laidian-browser src-ubot-laidian-20261030 0 2000 True 首年免年費；第二年起電子化帳單有效、或年消費滿 6 萬元免年費，否則正卡 2,000 元、附卡 1,000 元。 official_only src-ubot-laidian-20261030 src-ubot-laidian-apply-pdf-2026 regular 一般 預設。 new_customer 新戶 核卡前 6 個月內沒有任何一張聯邦信用卡；115/7/1–115/12/31 送件（以收件日為準）、116/1/31 前核卡。每人限申請一張賴點卡。 ubot-laidian@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 1010fb758850aad9 official_only 國外 3% 包含歐洲實體商店（期間限定）。偶數日 LINE Pay 指定通路加碼 5%：每月 2、4、6… 偶數日用 LINE Pay 綁賴點卡在指定通路（王品、麥當勞、摩斯等官網名單）單筆滿 100 元，再加 5%，每個 LINE Pay 帳號每月最多 150 點，全活動每月總量 100 萬點、額滿即止（10 月在 10/14 06:30 額滿、11 月在",
+        "search": "ubot-laidian bank-ubot 聯邦賴點卡 credit visa VISA 御璽卡 points line_pay overseas https://card.ubot.com.tw/CardDetail/cardDetail201 https://card.ubot.com.tw/CardDetail/cardDetail201 https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VSB99.png 2026-10-20 要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。 partner_points LINE POINTS 1 1 點 LINE POINTS 折 1 元，在 LINE Pay 付款時折抵。 當月消費須在次月 13 日前入帳，次月底前回饋到正卡人綁定的 LINE Pay 帳號。 賴點卡累積的 LINE POINTS 從最後一次獲得點數當日起算 180 天到期（卡片頁注意事項第 10 點）。 src-ubot-laidian-browser src-ubot-laidian-20261030 0 2000 True 首年免年費；第二年起電子化帳單有效、或年消費滿 6 萬元免年費，否則正卡 2,000 元、附卡 1,000 元。 official_only src-ubot-laidian-20261030 src-ubot-laidian-apply-pdf-2026 regular 一般 預設。 new_customer 新戶 核卡前 6 個月內沒有任何一張聯邦信用卡；115/7/1–115/12/31 送件（以收件日為準）、116/1/31 前核卡。每人限申請一張賴點卡。 ubot-laidian@2026h2 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 1010fb758850aad9 official_only 國外 3% 包含歐洲實體商店（期間限定）。偶數日 LINE Pay 指定通路加碼 5%：每月 2、4、6… 偶數日用 LINE Pay 綁賴點卡在指定通路（王品、麥當勞、摩斯等官網名單）單筆滿 100 元，再加 5%，每個 LINE Pay 帳號每月最多 150 點，全活動每月總量 100 萬點、額滿即止（10 月在 10/14 06:30 額滿、11 月在 ubot-laidian@2027h1 half_year 2027 上半年 2027-01-01 2027-06-30 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-06-30。國內一般消費 1%、國外一般消費 3%。須申辦電子化帳單並綁定台灣 LINE Pay 帳戶，才能取得點數。國內 LINE Pay 單筆滿 100 元，須設定聯邦帳戶自動扣繳並登錄，可加碼 1%，每月上限 600 點。新戶從核卡次月起 6 個月加碼 6%，每月上限 600 點。偶數日指定通路加碼 5%，",
         "url": ""
       },
       {
@@ -3711,7 +3711,7 @@
         "name": "聯邦 M 世界卡",
         "issuer": "bank-ubot",
         "summary": "聯邦 M 世界卡",
-        "search": "ubot-m-world bank-ubot 聯邦 M 世界卡 credit mastercard Mastercard 世界卡 cashback overseas travel insurance streaming https://card.ubot.com.tw/CardDetail/cardDetail110 https://card.ubot.com.tw/CardDetail/cardDetail110 https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MW42.png 2026-10-20 年收入 NT$100 萬以上 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-m-world-page 3600 3600 False 正卡 3,600、附卡 1,800 元，核卡後計收，沒有減免 official_only src-ubot-m-world-page ubot-m-world-welcome-insurance-2026 新戶保險加碼：刷國內保費贈 500 元刷卡金 2026-04-10 2026-12-31 1 核卡三個月內，一次付清單筆國內保費達 15,000 元，且申辦電子化帳單 15000 新戶（聯邦新戶定義為核卡前 6 個月內未曾持有任何一張聯邦信用卡者）。 每人每卡限領一次。 src-ubot-m-world-page ubot-m-world@2026q4 custom 2026/4/10–12/31 2026-04-10 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-01 cd5b1e6212a51142 official_x2 活動期間 2026/4/10–12/31。六大場景當月滿 1 萬元且消費 2 個場景以上另贈 750 元（每戶最多 3 份）未建成規則。達上限後官方以 1% 計，本站超過上限後回到基本回饋，國外場景交易可能多算。申請資格：年收入 100 萬元以上。第二份官方文件＝聯邦「一般消費定義」頁（不回饋項目）。2026-10-31 重新核對卡片頁：六大場景補上國內飯店",
+        "search": "ubot-m-world bank-ubot 聯邦 M 世界卡 credit mastercard Mastercard 世界卡 cashback overseas travel insurance streaming https://card.ubot.com.tw/CardDetail/cardDetail110 https://card.ubot.com.tw/CardDetail/cardDetail110 https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MW42.png 2026-10-20 年收入 NT$100 萬以上 card_credit 刷卡金 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-m-world-page 3600 3600 False 正卡 3,600、附卡 1,800 元，核卡後計收，沒有減免 official_only src-ubot-m-world-page ubot-m-world-welcome-insurance-2026 新戶保險加碼：刷國內保費贈 500 元刷卡金 2026-04-10 2026-12-31 1 核卡三個月內，一次付清單筆國內保費達 15,000 元，且申辦電子化帳單 15000 新戶（聯邦新戶定義為核卡前 6 個月內未曾持有任何一張聯邦信用卡者）。 每人每卡限領一次。 src-ubot-m-world-page ubot-m-world@2026q4 custom 2026/4/10–12/31 2026-04-10 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-01 cd5b1e6212a51142 official_x2 活動期間 2026/4/10–12/31。六大場景當月滿 1 萬元且消費 2 個場景以上另贈 750 元（每戶最多 3 份）未建成規則。達上限後官方以 1% 計，本站超過上限後回到基本回饋，國外場景交易可能多算。申請資格：年收入 100 萬元以上。第二份官方文件＝聯邦「一般消費定義」頁（不回饋項目）。2026-10-31 重新核對卡片頁：六大場景補上國內飯店 ubot-m-world@2027 custom 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。國內回饋 1%、海外實體消費 3.3%、海外網路消費 3%，無上限。七大通路最高 6%，每月上限 1,200 元。國內保險 1.2%，活動期間上限 2 萬元。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3727,7 +3727,7 @@
         "name": "聯邦 M 卡",
         "issuer": "bank-ubot",
         "summary": "聯邦 M 卡",
-        "search": "ubot-mcard bank-ubot 聯邦 M 卡 credit mastercard Mastercard 鈦商卡 cashback overseas travel https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail203.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail203.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MTB42.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-mcard-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 6 萬元或 6 次免年費。 official_only src-ubot-mcard-page ubot-mcard-welcome-insurance-2026 新戶保險加碼：刷保費贈 500 元刷卡金 2026-01-01 2026-12-31 1 核卡三個月內，保費單筆滿 15,000 元（含）以上，且申辦電子化帳單 15000 新戶（聯邦官網寫「新戶」，定義另見聯邦信用卡網站，本站未收錄）。 每戶限領一次，活動限量 1,000 名。 src-ubot-mcard-activity-20261031 ubot_ebill 電子化帳單 申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。 once ubot-mcard@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-01 e6f1c66828d045d9 official_only 未申辦電子化帳單時國內 0.5%、國外 1.5%。指定五大場景（航空、旅遊平台、訂房網、交通、旅行社）6%（月上限 300 元、達上限後 1%，115/4/10–12/31）依官網注意事項名單建成規則（QA r10）：以國內 1% 加碼 5%、加碼上限 250 元表示；萬達通、AsiaYo、葛瑪蘭、大都會計程車、聯邦租車、鳳凰旅遊本站沒有商店代碼；國外場景（",
+        "search": "ubot-mcard bank-ubot 聯邦 M 卡 credit mastercard Mastercard 鈦商卡 cashback overseas travel https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail203.htm https://card.ubot.com.tw/eCard_source/html/CardDetail/cardDetail203.htm https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MTB42.png 2026-10-20 cash 現金回饋 1 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-ubot-mcard-page 0 1000 True 正附卡各 1,000 元；首年免年費；第 2 年起電子化帳單（電子／行動／LINE 帳單）有效期間免年費，或前一年消費滿 6 萬元或 6 次免年費。 official_only src-ubot-mcard-page ubot-mcard-welcome-insurance-2026 新戶保險加碼：刷保費贈 500 元刷卡金 2026-01-01 2026-12-31 1 核卡三個月內，保費單筆滿 15,000 元（含）以上，且申辦電子化帳單 15000 新戶（聯邦官網寫「新戶」，定義另見聯邦信用卡網站，本站未收錄）。 每戶限領一次，活動限量 1,000 名。 src-ubot-mcard-activity-20261031 ubot_ebill 電子化帳單 申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。 once ubot-mcard@2026q4 half_year 2026 下半年 2026-07-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-01 e6f1c66828d045d9 official_only 未申辦電子化帳單時國內 0.5%、國外 1.5%。指定五大場景（航空、旅遊平台、訂房網、交通、旅行社）6%（月上限 300 元、達上限後 1%，115/4/10–12/31）依官網注意事項名單建成規則（QA r10）：以國內 1% 加碼 5%、加碼上限 250 元表示；萬達通、AsiaYo、葛瑪蘭、大都會計程車、聯邦租車、鳳凰旅遊本站沒有商店代碼；國外場景（ ubot-mcard@2027 half_year 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_x2 適用期間 2027-01-01 至 2027-12-31。使用電子化帳單時，國內回饋 1%、國外 3%；未使用則分別為 0.5% 與 1.5%。五大通路回饋最高 6%，每月上限 300 元。國內保險回饋 1.2%，活動期間上限 1 萬元。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3767,7 +3767,7 @@
         "name": "元大 鑽金悠遊聯名卡",
         "issuer": "bank-yuanta",
         "summary": "元大 鑽金悠遊聯名卡",
-        "search": "yuanta-diamond-easycard bank-yuanta 元大 鑽金悠遊聯名卡 credit mastercard 悠遊聯名卡 points overseas easycard https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=6851bfce6700000373e2 https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=6851bfce6700000373e2 points 鑽金紅利 1 官網寫鑽金紅利 1 點＝現金回饋 1 元。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-yuanta-diamond-easycard-page 0 1800 True 正卡 1,800、附卡 900 元；首年免年費；電子帳單或元大帳戶自扣卡費期間免年費；正卡每年消費 6 次或 3 萬元免次年年費 official_only src-yuanta-diamond-easycard-page yuanta-diamond-easycard@2026q4 annual 2026 全年 2026-01-01 2026-12-31 False active 2026-10-19 2026-10-31 2026-11-13 e30d0922f01e9823 official_only 國內 1.2%、海外 2.2% 鑽金紅利，無門檻、無上限；鑽金紅利 1 點＝1 元（官網）。悠遊卡自動加值不算一般消費。2026-10-31 對照元大官網卡片頁與「一般消費定義」：公用事業費、稅款規費、學雜費、醫療與公家機關、便利商店、小額支付特店、全支付綁卡、自動加值不算一般消費，已建成排除；保費照算（只排除元大銀行收單的元大人壽）；電信帳單：元大官網的「",
+        "search": "yuanta-diamond-easycard bank-yuanta 元大 鑽金悠遊聯名卡 credit mastercard 悠遊聯名卡 points overseas easycard https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=6851bfce6700000373e2 https://www.yuantabank.com.tw/bank/creditCard/creditCard/in.do?id=6851bfce6700000373e2 points 鑽金紅利 1 官網寫鑽金紅利 1 點＝現金回饋 1 元。 依官方條款入帳（本站未逐卡查證入帳時程）。 依官方條款（未查證）。 src-yuanta-diamond-easycard-page 0 1800 True 正卡 1,800、附卡 900 元；首年免年費；電子帳單或元大帳戶自扣卡費期間免年費；正卡每年消費 6 次或 3 萬元免次年年費 official_only src-yuanta-diamond-easycard-page yuanta-diamond-easycard@2026q4 annual 2026 全年 2026-01-01 2026-12-31 True active 2026-10-19 2026-10-31 2026-11-13 e30d0922f01e9823 official_only 國內 1.2%、海外 2.2% 鑽金紅利，無門檻、無上限；鑽金紅利 1 點＝1 元（官網）。悠遊卡自動加值不算一般消費。2026-10-31 對照元大官網卡片頁與「一般消費定義」：公用事業費、稅款規費、學雜費、醫療與公家機關、便利商店、小額支付特店、全支付綁卡、自動加值不算一般消費，已建成排除；保費照算（只排除元大銀行收單的元大人壽）；電信帳單：元大官網的「 yuanta-diamond-easycard@2027 annual 2027 2027-01-01 2027-12-31 False announced 2026-12-31 2026-12-31 official_only 適用期間 2027-01-01 至 2027-12-31。國內一般消費 1.2%、海外消費 2.2%，沒有消費門檻，也沒有回饋上限。悠遊卡自動加值不屬於一般消費。查證日期：2026-12-31。",
         "url": ""
       },
       {
@@ -3857,7 +3857,7 @@
         "name": "悠遊付",
         "issuer": "",
         "summary": "悠遊付",
-        "search": "easywallet 悠遊付 epay_account epay-easycard https://easywallet.easycard.com.tw/ https://easywallet.easycard.com.tw/ ew-rank 月級挑戰 銀級 2%／金級 2.5%／白金級 3% 悠遊付回饋金 300 True 每筆交易 等級看前一個月的筆數與金額：3 筆以上且 1 元以上為銀級、10 筆且 5000 元為金級、20 筆且 10000 元為白金級。限悠遊付錢包或綁定銀行帳戶扣款，綁信用卡不算。白金級在指定停車場、加油站再加 3%（每月上限 100 元）。活動實際到 2027/1/1 凌晨 01:59。 2026-10-01 2026-12-31 False 每月上限 銀級 150／金級 200／白金級 300 元，先到先得 official_only 2026-10-19 ew-friday 週五會員日 每筆 2% 悠遊付回饋金 200 每週五每筆交易 錢包、銀行帳戶或綁定信用卡扣款都算，可再疊月級挑戰（官方寫最高合計 5%）。儲值、轉帳、提領、菸品、基金等不算；繳地方稅在 10/30–11/27 不算。第一銀行帳戶加碼另列一項。悠遊付網站版（瀏覽器存檔）與悠遊卡公司網站內容一致；找不到同一期（10/2–12/25）的第二來源，所以仍標 official_only。 2026-10-02 2026-12-25 False 每週五每戶上限 100 元 official_only 2026-10-19 ew-firstbank-friday 週五 綁第一銀行帳戶 單筆滿 100 元 加碼 5% 悠遊付回饋金 500 每週五每筆交易 用悠遊付綁定第一銀行新臺幣存款帳戶（含 iLEO 數位帳戶）直接扣款；可和週五 2% 疊加。 2026-10-02 2026-12-25 False 每人每週五最多 20 元；每週五總額 2 萬元、活動總額 26 萬元 official_x2 2026-11-13 ew-ride-q4 雙北捷運公車 單月 11／21／30 趟送回饋券 悠遊付現金回饋券（20＋30＋50 元） 每月累計趟數 用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。 2026-10-01 2026-11-30 False 20 元券限量 3 萬份、30 元券 1.5 萬份；券須在次月 10 日前用掉 official_only 2026-10-19 ew-ride-dec2026 雙北捷運公車 單月 11／21／30 趟送回饋券（12 月–1 月） 悠遊付現金回饋券（20＋30＋50 元） 每月累計趟數 用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。官方頁沒寫限哪種付款來源。 2026-12-01 2027-01-31 False 20 元券限量 2.5 萬份、30 元券 1.5 萬份、50 元券 1.5 萬份；券須在次月 5 日前用掉 official_x2 2026-12-08",
+        "search": "easywallet 悠遊付 epay_account epay-easycard https://easywallet.easycard.com.tw/ https://easywallet.easycard.com.tw/ ew-rank 月級挑戰 銀級 2%／金級 2.5%／白金級 3% 悠遊付回饋金 300 True 每筆交易 等級看前一個月的筆數與金額：3 筆以上且 1 元以上為銀級、10 筆且 5000 元為金級、20 筆且 10000 元為白金級。限悠遊付錢包或綁定銀行帳戶扣款，綁信用卡不算。白金級在指定停車場、加油站再加 3%（每月上限 100 元）。活動實際到 2027/1/1 凌晨 01:59。 2026-10-01 2026-12-31 False 每月上限 銀級 150／金級 200／白金級 300 元，先到先得 official_only 2026-10-19 ew-rank-2027q1 月級挑戰 銀級 1%／金級 2%／白金級 3% 悠遊付回饋金 300 True 每筆交易 依上個月的交易決定當月等級：銀級須滿 3 筆及 2,000 元，金級須滿 10 筆及 5,000 元，白金級須滿 20 筆及 10,000 元。僅限錢包餘額或綁定銀行帳戶付款，信用卡付款不適用。白金級於指定停車場及加油站另加 3%，每月上限 200 元。實際活動時間為 2027/1/1 02:00 至 2027/4/1 01:59。查證日期 2026-12- 2027-01-01 2027-03-31 False 每月上限 銀級 100／金級 150／白金級 300 元 official_x2 2026-12-31 ew-friday 週五會員日 每筆 2% 悠遊付回饋金 200 每週五每筆交易 錢包、銀行帳戶或綁定信用卡扣款都算，可再疊月級挑戰（官方寫最高合計 5%）。儲值、轉帳、提領、菸品、基金等不算；繳地方稅在 10/30–11/27 不算。第一銀行帳戶加碼另列一項。悠遊付網站版（瀏覽器存檔）與悠遊卡公司網站內容一致；找不到同一期（10/2–12/25）的第二來源，所以仍標 official_only。 2026-10-02 2026-12-25 False 每週五每戶上限 100 元 official_only 2026-10-19 ew-firstbank-friday 週五 綁第一銀行帳戶 單筆滿 100 元 加碼 5% 悠遊付回饋金 500 每週五每筆交易 用悠遊付綁定第一銀行新臺幣存款帳戶（含 iLEO 數位帳戶）直接扣款；可和週五 2% 疊加。 2026-10-02 2026-12-25 False 每人每週五最多 20 元；每週五總額 2 萬元、活動總額 26 萬元 official_x2 2026-11-13 ew-ride-q4 雙北捷運公車 單月 11／21／30 趟送回饋券 悠遊付現金回饋券（20＋30＋50 元） 每月累計趟數 用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。 2026-10-01 2026-11-30 False 20 元券限量 3 萬份、30 元券 1.5 萬份；券須在次月 10 日前用掉 official_only 2026-10-19 ew-ride-dec2026 雙北捷運公車 單月 11／21／30 趟送回饋券（12 月–1 月） 悠遊付現金回饋券（20＋30＋50 元） 每月累計趟數 用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。官方頁沒寫限哪種付款來源。 2026-12-01 2027-01-31 False 20 元券限量 2.5 萬份、30 元券 1.5 萬份、50 元券 1.5 萬份；券須在次月 5 日前用掉 official_x2 2026-12-08",
         "url": "https://easywallet.easycard.com.tw/"
       },
       {
@@ -4873,6 +4873,38 @@
         "url": ""
       },
       {
+        "id": "ctbc-linepay-jcb-gu-2027h1",
+        "name": "中信 LINE Pay JCB 卡 GU LINE POINTS 10%（每季登錄）",
+        "issuer": "",
+        "summary": "每季登錄後，用中信 LINE Pay JCB 卡在GU消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+        "search": "ctbc-linepay-jcb-gu-2027h1 中信 LINE Pay JCB 卡 GU LINE POINTS 10%（每季登錄） bonus bank-ctbc ctbc-linepay credit 限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。 quarter 2027 上半年 2027-01-01 2027-06-30 announced True 2027-01-02T12:00+08:00 5000 1 月登錄（每季登錄一次就能參加 1–3 月） 2027-02-02T12:00+08:00 5000 2 月登錄名額 2027-03-02T12:00+08:00 5000 3 月登錄名額 每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。 stacks 官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。 gu GU 加碼 9%（限 JCB 卡） merchant True 900 True 200 quarter 限官方網路商店與國內指定直營店（ATT 4 FUN、LaLaport 南港、西門、Mitsui 林口、苗栗尚順、LaLaport 台中、台中崇德路、Mitsui 台中港、Mitsui 台南）；明曜百貨店限用 LINE Pay 付款。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實 200 2222 LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。 每季登錄後，用中信 LINE Pay JCB 卡在GU消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。 src-expiry1231-92d13ff1653a official_only 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
+        "id": "ctbc-linepay-jcb-uniqlo-2027h1",
+        "name": "中信 LINE Pay JCB 卡 UNIQLO LINE POINTS 10%（每季登錄）",
+        "issuer": "",
+        "summary": "每季登錄後，用中信 LINE Pay JCB 卡在UNIQLO消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+        "search": "ctbc-linepay-jcb-uniqlo-2027h1 中信 LINE Pay JCB 卡 UNIQLO LINE POINTS 10%（每季登錄） bonus bank-ctbc ctbc-linepay credit 限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。 quarter 2027 上半年 2027-01-01 2027-06-30 announced True 2027-01-02T12:00+08:00 5000 1 月登錄（每季登錄一次就能參加 1–3 月） 2027-02-02T12:00+08:00 5000 2 月登錄名額 2027-03-02T12:00+08:00 5000 3 月登錄名額 每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。 stacks 官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。 uniqlo UNIQLO 加碼 9%（限 JCB 卡） merchant True 900 True 200 quarter 帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 200 點。 200 2222 LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。 每季登錄後，用中信 LINE Pay JCB 卡在UNIQLO消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。 src-expiry1231-92d13ff1653a official_only 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
+        "id": "ctbc-linepay-overseas-5-2027q1",
+        "name": "中信 LINE Pay 信用卡 國外實體店最高 5%（每月 2 號、20 號登錄）",
+        "issuer": "",
+        "summary": "登錄後用中信 LINE Pay 信用卡在國外實體店消費，在原本 2.8% 之外再加 2.2%，整個活動期間最多 450 點。",
+        "search": "ctbc-linepay-overseas-5-2027q1 中信 LINE Pay 信用卡 國外實體店最高 5%（每月 2 號、20 號登錄） bonus bank-ctbc ctbc-linepay credit quarter 2027 第一季 2027-01-01 2027-03-31 announced True 2027-01-02T12:00+08:00 8000 每月 2 號、20 號 12:00 各開放 8,000 名（本站只列出 1 月 2 號，之後每月相同） 每月 2 號、20 號 12:00 各開放 8,000 名登錄，額滿為止；2.2% 加碼每季限量 25,000 名，額滿不再回饋；限信用卡，簽帳金融卡不適用。加碼 2.2% 活動期間每歸戶上限 450 點。 stacks 官網寫最高 5% 已含原本國外實體 2.8%，所以活動本身加 2.2%。 ovs22 國外實體店再加 2.2% general_overseas True 220 True 450 campaign 面對面交易（實體卡或 Apple Pay／Google Pay／Samsung Pay）；網路、條碼與第三方支付不算；排除中信不回饋交易項目列的歐洲經濟區與英國等 31 國實體商店（瑞士不在名單內）。上限為活動期間每歸戶 450 點。 450 20454 依中信活動辦法，以 LINE POINTS 回饋。 登錄後用中信 LINE Pay 信用卡在國外實體店消費，在原本 2.8% 之外再加 2.2%，整個活動期間最多 450 點。 src-expiry1231-d042a114339a official_only 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
+        "id": "ctbc-linepay-visa-coupang-2027h1",
+        "name": "中信 LINE Pay Visa 卡 酷澎 LINE POINTS 5%（每季登錄）",
+        "issuer": "",
+        "summary": "每季登錄後，用中信 LINE Pay Visa 卡在酷澎消費，在原本 1% 之外再加 4% LINE POINTS（合計 5%），每季最多加碼 100 點。",
+        "search": "ctbc-linepay-visa-coupang-2027h1 中信 LINE Pay Visa 卡 酷澎 LINE POINTS 5%（每季登錄） bonus bank-ctbc ctbc-linepay credit debit 限中信 LINE Pay Visa 卡（信用卡與簽帳金融卡都可以）；JCB 卡不適用。 quarter 2027 上半年 2027-01-01 2027-06-30 announced True 2027-01-02T12:00+08:00 8000 1 月登錄（每季登錄一次就能參加 1–3 月） 2027-02-02T12:00+08:00 8000 2 月登錄名額 2027-03-02T12:00+08:00 8000 3 月登錄名額 每月 2 日 12:00 開放登錄 8,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。 stacks 官網寫 LINE POINTS 5% = 活動加碼 4% + 國內外一般消費 1%，本站只把加碼的 4% 記在活動。 coupang 酷澎 加碼 4%（限 Visa 卡） merchant 400 True 100 quarter 每月限量登錄 8,000 名，額滿即關閉 含火箭速配與火箭跨境。另有酷澎單筆滿 5,000 元現折（每月限量）是另一個活動，本站未列入。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 100 點。 100 2500 LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。 每季登錄後，用中信 LINE Pay Visa 卡在酷澎消費，在原本 1% 之外再加 4% LINE POINTS（合計 5%），每季最多加碼 100 點。 src-expiry1231-92d13ff1653a official_only 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
         "id": "sinopac-dual-currency-newcard-pay-2pct-2027h1",
         "name": "永豐幣倍卡 新申辦優惠：Apple Pay／Google Pay 月月加碼 2%（未計入排名）",
         "issuer": "",
@@ -4881,11 +4913,43 @@
         "url": ""
       },
       {
+        "id": "sinopac-monthly-super-pay-2027q1",
+        "name": "永豐 月月超級Pay（指定行動支付月累積滿額送刷卡金）",
+        "issuer": "",
+        "summary": "每月用 Apple Pay、Google Pay、Samsung Pay、LINE Pay 或全支付刷永豐卡，累積滿 12,000 元送 100 元、滿 16,000 元送 150 元、滿 20,000 元送 200 元刷卡金。",
+        "search": "sinopac-monthly-super-pay-2027q1 永豐 月月超級Pay（指定行動支付月累積滿額送刷卡金） tiered_fixed bank-sinopac sinopac-sport sinopac-dual-currency credit 永豐信用卡可參加，但永豐SPORT卡、幣倍卡、八通卡、公司卡、配銷卡、承銷卡、Debit 卡不適用。 quarter 2027Q1 2027-01-01 2027-03-31 announced True 2027-01-20T15:00+08:00 5000 1 月 2027-02-20T15:00+08:00 3000 2 月 2027-03-20T15:00+08:00 2000 3 月 總限量 10,000 名；正卡人在永豐官網登錄，登錄後的消費才算；活動期間只需登錄一次。 stacks 刷卡金另計，與卡片本身回饋分開。 tier 當月用指定支付累積消費達門檻 wallet 0 True 200 month 正附卡合併計算、每月只取最高一級；外送 App 內建的 LINE Pay（帳單名稱不是「連加*」或「LINE Pay」開頭）不算；Google Pay 須為手機代碼化交易。 200 刷卡金在交易的次次月回饋（例如 2027 年 1 月消費、3 月回饋）。 每月用 Apple Pay、Google Pay、Samsung Pay、LINE Pay 或全支付刷永豐卡，累積滿 12,000 元送 100 元、滿 16,000 元送 150 元、滿 20,000 元送 200 元刷卡金。 src-expiry1231-52f8c07009f3 official_only 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
         "id": "sinopac-new-mobilepay-20pct-2027h1",
         "name": "永豐 DAWHO／幣倍 新戶優惠：核卡後 30 日綁定行動支付最高 20% 刷卡金（未計入排名）",
         "issuer": "",
         "summary": "2027 上半年永豐 DAWHO、幣倍卡新戶在核卡後 30 日內用行動支付付款，最高 20% 刷卡金（上限 500 元、限量）。",
         "search": "sinopac-new-mobilepay-20pct-2027h1 永豐 DAWHO／幣倍 新戶優惠：核卡後 30 日綁定行動支付最高 20% 刷卡金（未計入排名） new_customer bank-sinopac sinopac-dawho sinopac-dual-currency credit 新戶＝從未持有永豐銀行信用卡，或停卡已滿 6 個月（含）以上的客戶；2027/1/1–6/30 送件、2027/7/15 前核卡。 custom 2027/1/1–6/30 申辦（核卡後 30 日內） 2027-01-01 2027-06-30 announced False 回饋總限量 8,400 名（DAWHO 6,500、幣倍卡 1,900），額滿提前結束；每人刷卡金上限 500 元。 unknown 活動頁僅列出，不重複加總，也不計入任何排行分數。 new20 新戶核卡後 30 日 綁定行動支付一般消費 刷卡金最高 20% wallet new_customer 2000 True 500 campaign 另含 55688 APP、Mitsui Shopping Park Pay。帳單要明確顯示支付名稱。 500 2500 刷卡金，核卡 60 日之次月回饋。 2027 上半年永豐 DAWHO、幣倍卡新戶在核卡後 30 日內用行動支付付款，最高 20% 刷卡金（上限 500 元、限量）。 src-sinopac-dawho-card-r11-20261223 official_only 2026-12-23 2026-12-23",
+        "url": ""
+      },
+      {
+        "id": "taishin-richart-insurance-new-2027q1",
+        "name": "台新 Richart 卡 保險新戶首筆保費一次付清加碼 6%",
+        "issuer": "",
+        "summary": "保險新戶用 Richart 卡一次付清首筆保費，加碼 6% 台新Point，上限 500 點。活動期間 2027/1/1–3/31，要先在 Richart Life 領券（限量 30 萬張），並設定台新帳戶自動扣繳卡費。",
+        "search": "taishin-richart-insurance-new-2027q1 台新 Richart 卡 保險新戶首筆保費一次付清加碼 6% new_customer bank-taishin taishin-richart credit quarter 2027/1/1–3/31 2027-01-01 2027-03-31 announced True 2026-12-29T10:00+08:00 300000 在 Richart Life APP「優惠 > 優惠券 > Richart卡加碼」領「保費新戶最高8%」券，2026/12/29 10:00 起開放，限量 30 萬張、領完為止；活動期間任一天領一次即可。 要先領券，並設定用台新帳戶自動扣繳台新信用卡帳款，回饋時仍未取消。券限量 30 萬張。 stacks 官方試算：免切換原權益最高 1.3% 加 6%，合計最高 7.3%；切換「假日刷」原權益最高 2%，合計最高 8%。和「保費滿額贈」只能擇一。 ins6-2027q1 保險新戶首筆保費一次付清（2027 年 1–3 月） category insurance_new autodebit 600 True 500 campaign 2027-01-01 2027-03-31 保險新戶是指 2026/1/1–2026/12/31 沒用任何台新信用卡刷過保費，或刷的保費在 1,000 元以下。限首筆保費一次付清；交易日 2027/1/1–3/31，且 2027/4/15 前入帳。每歸戶上限 500 點。國外保險、躉繳、投資型、彈性繳、分期、健保費，以及透過台新銀行通路投保的新契約首期保費不算。限實體刷卡（含線上輸入卡號）或 Appl 500 8333 台新Point（信用卡），2027/6/30 前回饋。 保險新戶用 Richart 卡一次付清首筆保費，加碼 6% 台新Point，上限 500 點。活動期間 2027/1/1–3/31，要先在 Richart Life 領券（限量 30 萬張），並設定台新帳戶自動扣繳卡費。 src-expiry1231-428936f93d39 src-expiry1231-23ff133cf928 official_x2 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
+        "id": "ubot-hilife-2027h1",
+        "name": "聯邦信用卡／金融卡 萊爾富 5% 現折",
+        "issuer": "",
+        "summary": "2027/1/1–6/30 在萊爾富實體門市刷聯邦信用卡或金融卡（含 Apple Pay 等），天天現折 5%，無上限。",
+        "search": "ubot-hilife-2027h1 聯邦信用卡／金融卡 萊爾富 5% 現折 bonus bank-ubot credit debit half_year 2027 上半年 2027-01-01 2027-06-30 announced False stacks 萊爾富交易不算一般消費，沒有卡片原始回饋；現折是唯一的優惠，不能與其他折扣併用。 hilife5 萊爾富實體門市 天天現折 5% merchant True 500 True none 不限金額、現折無上限；HiPay 綁卡也適用。LINE Pay、街口、Pi 錢包、自動加值等不適用。排除菸品、代收代售、櫃台酒、折扣商品、禮券等。 結帳時直接現折。 2027/1/1–6/30 在萊爾富實體門市刷聯邦信用卡或金融卡（含 Apple Pay 等），天天現折 5%，無上限。 src-expiry1231-a8674395f2bd src-expiry1231-247c0f4451d4 official_x2 2026-12-31 2026-12-31",
+        "url": ""
+      },
+      {
+        "id": "ubot-jiho-new-japan-4pct-2027h1",
+        "name": "聯邦吉鶴卡 新戶優惠：日本實體商店消費加碼 4%（未計入排名）",
+        "issuer": "",
+        "summary": "聯邦吉鶴卡新戶（2027/1/1–6/30）在日本實體商店消費加碼 4%，活動期間上限 600 元；只列為新戶優惠，不計入排名。",
+        "search": "ubot-jiho-new-japan-4pct-2027h1 聯邦吉鶴卡 新戶優惠：日本實體商店消費加碼 4%（未計入排名） new_customer bank-ubot ubot-jiho credit 新戶＝核卡前 6 個月內未曾持有任一聯邦信用卡者；活動期間 2027/1/1–6/30。 custom 2027/1/1–6/30 2027-01-01 2027-06-30 announced False 活動期間歸戶回饋上限 600 元；次月 15 日回饋。 unknown 這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。 jp3 新戶 日本實體商店消費加碼 4% country True new_customer 400 True 600 campaign 日本實體商店指日本當地商店消費，排除網路、交通類交易；回饋金限折抵刷卡消費。 600 15000 次月 15 日回饋至信用卡帳上，限折抵刷卡消費。 聯邦吉鶴卡新戶（2027/1/1–6/30）在日本實體商店消費加碼 4%，活動期間上限 600 元；只列為新戶優惠，不計入排名。 src-expiry1231-c9ba2ef95152 src-expiry1231-803fa75f829b official_x2 2026-12-31 2026-12-31",
         "url": ""
       }
     ],
@@ -5217,7 +5281,7 @@
         "name": "酷澎 Coupang",
         "issuer": "",
         "summary": "",
-        "search": "coupang 酷澎 Coupang 62",
+        "search": "coupang 酷澎 Coupang 63",
         "url": ""
       },
       {
@@ -6001,7 +6065,7 @@
         "name": "2027 上半年優惠",
         "issuer": "",
         "summary": "",
-        "search": "half-2027h1 2027 上半年優惠 159",
+        "search": "half-2027h1 2027 上半年優惠 146",
         "url": ""
       },
       {

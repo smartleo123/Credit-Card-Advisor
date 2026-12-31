@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-30",
+  "data_date": "2026-12-31",
   "promos": [
     {
       "id": "cathay-cube-dining-2026",
@@ -4181,6 +4181,308 @@
       "verified_at": "2026-12-23"
     },
     {
+      "id": "ctbc-linepay-jcb-gu-2027h1",
+      "title_zh": "中信 LINE Pay JCB 卡 GU LINE POINTS 10%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。",
+      "rules": [
+        {
+          "id": "gu",
+          "label_zh": "GU 加碼 9%（限 JCB 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "gu"
+          ],
+          "domestic_only": true,
+          "rate_bp": 900,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "quarter",
+          "conditions_zh": "限官方網路商店與國內指定直營店（ATT 4 FUN、LaLaport 南港、西門、Mitsui 林口、苗栗尚順、LaLaport 台中、台中崇德路、Mitsui 台中港、Mitsui 台南）；明曜百貨店限用 LINE Pay 付款。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 200 點。",
+          "cap_twd_max": 200,
+          "max_spend_twd": 2222
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay JCB 卡在GU消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-jcb-uniqlo-2027h1",
+      "title_zh": "中信 LINE Pay JCB 卡 UNIQLO LINE POINTS 10%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay JCB 信用卡；Visa 卡與簽帳金融卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 5000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 5,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 10% = 活動加碼 9% + 國內外一般消費 1%，本站只把加碼的 9% 記在活動。",
+      "rules": [
+        {
+          "id": "uniqlo",
+          "label_zh": "UNIQLO 加碼 9%（限 JCB 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "uniqlo"
+          ],
+          "domestic_only": true,
+          "rate_bp": 900,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "quarter",
+          "conditions_zh": "帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 200 點。",
+          "cap_twd_max": 200,
+          "max_spend_twd": 2222
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay JCB 卡在UNIQLO消費，在原本 1% 之外再加 9% LINE POINTS（合計 10%），每季最多加碼 200 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-overseas-5-2027q1",
+      "title_zh": "中信 LINE Pay 信用卡 國外實體店最高 5%（每月 2 號、20 號登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "period_kind": "quarter",
+      "period_label": "2027 第一季",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "每月 2 號、20 號 12:00 各開放 8,000 名（本站只列出 1 月 2 號，之後每月相同）"
+        }
+      ],
+      "quota_note_zh": "每月 2 號、20 號 12:00 各開放 8,000 名登錄，額滿為止；2.2% 加碼每季限量 25,000 名，額滿不再回饋；限信用卡，簽帳金融卡不適用。加碼 2.2% 活動期間每歸戶上限 450 點。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫最高 5% 已含原本國外實體 2.8%，所以活動本身加 2.2%。",
+      "rules": [
+        {
+          "id": "ovs22",
+          "label_zh": "國外實體店再加 2.2%",
+          "scope": "general_overseas",
+          "exclude_country_codes": [
+            "AT",
+            "BE",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IE",
+            "IT",
+            "LV",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB",
+            "IS",
+            "LI",
+            "NO"
+          ],
+          "physical_store_only": true,
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "rate_bp": 220,
+          "incremental": true,
+          "cap_amount_twd": 450,
+          "cap_period": "campaign",
+          "conditions_zh": "面對面交易（實體卡或 Apple Pay／Google Pay／Samsung Pay）；網路、條碼與第三方支付不算；排除中信不回饋交易項目列的歐洲經濟區與英國等 31 國實體商店（瑞士不在名單內）。上限為活動期間每歸戶 450 點。",
+          "cap_twd_max": 450,
+          "max_spend_twd": 20454
+        }
+      ],
+      "payout_zh": "依中信活動辦法，以 LINE POINTS 回饋。",
+      "summary_zh": "登錄後用中信 LINE Pay 信用卡在國外實體店消費，在原本 2.8% 之外再加 2.2%，整個活動期間最多 450 點。",
+      "source_ids": [
+        "src-expiry1231-d042a114339a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ctbc-linepay-visa-coupang-2027h1",
+      "title_zh": "中信 LINE Pay Visa 卡 酷澎 LINE POINTS 5%（每季登錄）",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ctbc"
+      ],
+      "card_ids": [
+        "ctbc-linepay"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit",
+        "debit"
+      ],
+      "eligible_note_zh": "限中信 LINE Pay Visa 卡（信用卡與簽帳金融卡都可以）；JCB 卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "1 月登錄（每季登錄一次就能參加 1–3 月）"
+        },
+        {
+          "opens_at": "2027-02-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "2 月登錄名額"
+        },
+        {
+          "opens_at": "2027-03-02T12:00+08:00",
+          "quota": 8000,
+          "note_zh": "3 月登錄名額"
+        }
+      ],
+      "quota_note_zh": "每月 2 日 12:00 開放登錄 8,000 名，額滿即關閉；每季要重新登錄，1–3 月的登錄不能用在 4–6 月。加碼依登錄成功且消費先符合條件的順序回饋。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官網寫 LINE POINTS 5% = 活動加碼 4% + 國內外一般消費 1%，本站只把加碼的 4% 記在活動。",
+      "rules": [
+        {
+          "id": "coupang",
+          "label_zh": "酷澎 加碼 4%（限 Visa 卡）",
+          "scope": "merchant",
+          "merchant_ids": [
+            "coupang"
+          ],
+          "rate_bp": 400,
+          "incremental": true,
+          "cap_amount_twd": 100,
+          "cap_period": "quarter",
+          "quota_limited_zh": "每月限量登錄 8,000 名，額滿即關閉",
+          "conditions_zh": "含火箭速配與火箭跨境。另有酷澎單筆滿 5,000 元現折（每月限量）是另一個活動，本站未列入。帳單上要能看出是指定商店；設在百貨、商場、機場、車站、飯店、賣場或美食街內的店，可能因帳單名稱不同而不算。正附卡合併計算。不限實體卡，綁 LINE Pay、行動支付或第三方支付也算；分期交易沒有 LINE POINTS。每季每戶加碼上限 100 點。",
+          "cap_twd_max": 100,
+          "max_spend_twd": 2500
+        }
+      ],
+      "payout_zh": "LINE POINTS；一般消費 1% 約請款後 5–7 個工作天入點，活動加碼每季發一次（2027 年 1–6 月的加碼約 2027/6/1、2027/9/1 起陸續發送）。",
+      "summary_zh": "每季登錄後，用中信 LINE Pay Visa 卡在酷澎消費，在原本 1% 之外再加 4% LINE POINTS（合計 5%），每季最多加碼 100 點。",
+      "source_ids": [
+        "src-expiry1231-92d13ff1653a"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
       "id": "sinopac-dual-currency-newcard-pay-2pct-2027h1",
       "title_zh": "永豐幣倍卡 新申辦優惠：Apple Pay／Google Pay 月月加碼 2%（未計入排名）",
       "kind": "new_customer",
@@ -4233,6 +4535,93 @@
       "confidence": "official_only",
       "recorded_at": "2026-12-23",
       "verified_at": "2026-12-23"
+    },
+    {
+      "id": "sinopac-monthly-super-pay-2027q1",
+      "title_zh": "永豐 月月超級Pay（指定行動支付月累積滿額送刷卡金）",
+      "kind": "tiered_fixed",
+      "issuer_ids": [
+        "bank-sinopac"
+      ],
+      "card_ids": [],
+      "exclude_card_ids": [
+        "sinopac-sport",
+        "sinopac-dual-currency"
+      ],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "永豐信用卡可參加，但永豐SPORT卡、幣倍卡、八通卡、公司卡、配銷卡、承銷卡、Debit 卡不適用。",
+      "period_kind": "quarter",
+      "period_label": "2027Q1",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2027-01-20T15:00+08:00",
+          "quota": 5000,
+          "note_zh": "1 月"
+        },
+        {
+          "opens_at": "2027-02-20T15:00+08:00",
+          "quota": 3000,
+          "note_zh": "2 月"
+        },
+        {
+          "opens_at": "2027-03-20T15:00+08:00",
+          "quota": 2000,
+          "note_zh": "3 月"
+        }
+      ],
+      "quota_note_zh": "總限量 10,000 名；正卡人在永豐官網登錄，登錄後的消費才算；活動期間只需登錄一次。",
+      "stacking": "stacks",
+      "stacking_note_zh": "刷卡金另計，與卡片本身回饋分開。",
+      "rules": [
+        {
+          "id": "tier",
+          "label_zh": "當月用指定支付累積消費達門檻",
+          "scope": "wallet",
+          "payment_methods": [
+            "apple_pay",
+            "google_pay",
+            "samsung_pay",
+            "line_pay",
+            "pxpay_plus"
+          ],
+          "rate_bp": 0,
+          "incremental": true,
+          "cap_amount_twd": 200,
+          "cap_period": "month",
+          "tiered_fixed": [
+            {
+              "min_monthly_spend_twd": 12000,
+              "reward_twd": 100
+            },
+            {
+              "min_monthly_spend_twd": 16000,
+              "reward_twd": 150
+            },
+            {
+              "min_monthly_spend_twd": 20000,
+              "reward_twd": 200
+            }
+          ],
+          "conditions_zh": "正附卡合併計算、每月只取最高一級；外送 App 內建的 LINE Pay（帳單名稱不是「連加*」或「LINE Pay」開頭）不算；Google Pay 須為手機代碼化交易。",
+          "cap_twd_max": 200,
+          "max_spend_twd": null
+        }
+      ],
+      "payout_zh": "刷卡金在交易的次次月回饋（例如 2027 年 1 月消費、3 月回饋）。",
+      "summary_zh": "每月用 Apple Pay、Google Pay、Samsung Pay、LINE Pay 或全支付刷永豐卡，累積滿 12,000 元送 100 元、滿 16,000 元送 150 元、滿 20,000 元送 200 元刷卡金。",
+      "source_ids": [
+        "src-expiry1231-52f8c07009f3"
+      ],
+      "corroborating_source_ids": [],
+      "confidence": "official_only",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
     },
     {
       "id": "sinopac-new-mobilepay-20pct-2027h1",
@@ -4291,6 +4680,189 @@
       "confidence": "official_only",
       "recorded_at": "2026-12-23",
       "verified_at": "2026-12-23"
+    },
+    {
+      "id": "taishin-richart-insurance-new-2027q1",
+      "title_zh": "台新 Richart 卡 保險新戶首筆保費一次付清加碼 6%",
+      "kind": "new_customer",
+      "issuer_ids": [
+        "bank-taishin"
+      ],
+      "card_ids": [
+        "taishin-richart"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "period_kind": "quarter",
+      "period_label": "2027/1/1–3/31",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-03-31",
+      "status": "announced",
+      "requires_registration": true,
+      "registration_windows": [
+        {
+          "opens_at": "2026-12-29T10:00+08:00",
+          "quota": 300000,
+          "note_zh": "在 Richart Life APP「優惠 > 優惠券 > Richart卡加碼」領「保費新戶最高8%」券，2026/12/29 10:00 起開放，限量 30 萬張、領完為止；活動期間任一天領一次即可。"
+        }
+      ],
+      "quota_note_zh": "要先領券，並設定用台新帳戶自動扣繳台新信用卡帳款，回饋時仍未取消。券限量 30 萬張。",
+      "stacking": "stacks",
+      "stacking_note_zh": "官方試算：免切換原權益最高 1.3% 加 6%，合計最高 7.3%；切換「假日刷」原權益最高 2%，合計最高 8%。和「保費滿額贈」只能擇一。",
+      "rules": [
+        {
+          "id": "ins6-2027q1",
+          "label_zh": "保險新戶首筆保費一次付清（2027 年 1–3 月）",
+          "scope": "category",
+          "category_ids": [
+            "insurance"
+          ],
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "user_tier": "insurance_new",
+          "requires_task": "autodebit",
+          "rate_bp": 600,
+          "incremental": true,
+          "cap_amount_twd": 500,
+          "cap_period": "campaign",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "conditions_zh": "保險新戶是指 2026/1/1–2026/12/31 沒用任何台新信用卡刷過保費，或刷的保費在 1,000 元以下。限首筆保費一次付清；交易日 2027/1/1–3/31，且 2027/4/15 前入帳。每歸戶上限 500 點。國外保險、躉繳、投資型、彈性繳、分期、健保費，以及透過台新銀行通路投保的新契約首期保費不算。限實體刷卡（含線上輸入卡號）或 Apple Pay、Google 錢包、Samsung Pay；LINE Pay、街口、台灣Pay、全支付等不算。",
+          "cap_twd_max": 500,
+          "max_spend_twd": 8333
+        }
+      ],
+      "payout_zh": "台新Point（信用卡），2027/6/30 前回饋。",
+      "summary_zh": "保險新戶用 Richart 卡一次付清首筆保費，加碼 6% 台新Point，上限 500 點。活動期間 2027/1/1–3/31，要先在 Richart Life 領券（限量 30 萬張），並設定台新帳戶自動扣繳卡費。",
+      "source_ids": [
+        "src-expiry1231-428936f93d39"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-23ff133cf928"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ubot-hilife-2027h1",
+      "title_zh": "聯邦信用卡／金融卡 萊爾富 5% 現折",
+      "kind": "bonus",
+      "issuer_ids": [
+        "bank-ubot"
+      ],
+      "card_ids": [],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit",
+        "debit"
+      ],
+      "period_kind": "half_year",
+      "period_label": "2027 上半年",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": false,
+      "registration_windows": [],
+      "stacking": "stacks",
+      "stacking_note_zh": "萊爾富交易不算一般消費，沒有卡片原始回饋；現折是唯一的優惠，不能與其他折扣併用。",
+      "rules": [
+        {
+          "id": "hilife5",
+          "label_zh": "萊爾富實體門市 天天現折 5%",
+          "scope": "merchant",
+          "merchant_ids": [
+            "hilife"
+          ],
+          "physical_store_only": true,
+          "payment_methods": [
+            "physical",
+            "apple_pay",
+            "google_pay",
+            "samsung_pay"
+          ],
+          "rate_bp": 500,
+          "incremental": true,
+          "cap_period": "none",
+          "override_exclusions": [
+            "x-cvs"
+          ],
+          "conditions_zh": "不限金額、現折無上限；HiPay 綁卡也適用。LINE Pay、街口、Pi 錢包、自動加值等不適用。排除菸品、代收代售、櫃台酒、折扣商品、禮券等。"
+        }
+      ],
+      "payout_zh": "結帳時直接現折。",
+      "summary_zh": "2027/1/1–6/30 在萊爾富實體門市刷聯邦信用卡或金融卡（含 Apple Pay 等），天天現折 5%，無上限。",
+      "source_ids": [
+        "src-expiry1231-a8674395f2bd"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-247c0f4451d4"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
+    },
+    {
+      "id": "ubot-jiho-new-japan-4pct-2027h1",
+      "title_zh": "聯邦吉鶴卡 新戶優惠：日本實體商店消費加碼 4%（未計入排名）",
+      "kind": "new_customer",
+      "issuer_ids": [
+        "bank-ubot"
+      ],
+      "card_ids": [
+        "ubot-jiho"
+      ],
+      "exclude_card_ids": [],
+      "product_types": [
+        "credit"
+      ],
+      "eligible_note_zh": "新戶＝核卡前 6 個月內未曾持有任一聯邦信用卡者；活動期間 2027/1/1–6/30。",
+      "period_kind": "custom",
+      "period_label": "2027/1/1–6/30",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-06-30",
+      "status": "announced",
+      "requires_registration": false,
+      "registration_windows": [],
+      "quota_note_zh": "活動期間歸戶回饋上限 600 元；次月 15 日回饋。",
+      "stacking": "unknown",
+      "stacking_note_zh": "這筆優惠已另以「新戶才計入」的卡片規則給引擎計算；活動頁僅列出，不重複加總，也不計入任何排行分數。",
+      "rules": [
+        {
+          "id": "jp3",
+          "label_zh": "新戶 日本實體商店消費加碼 4%",
+          "scope": "country",
+          "country_codes": [
+            "JP"
+          ],
+          "physical_store_only": true,
+          "user_tier": "new_customer",
+          "rate_bp": 400,
+          "incremental": true,
+          "cap_amount_twd": 600,
+          "cap_period": "campaign",
+          "conditions_zh": "日本實體商店指日本當地商店消費，排除網路、交通類交易；回饋金限折抵刷卡消費。",
+          "cap_twd_max": 600,
+          "max_spend_twd": 15000
+        }
+      ],
+      "payout_zh": "次月 15 日回饋至信用卡帳上，限折抵刷卡消費。",
+      "summary_zh": "聯邦吉鶴卡新戶（2027/1/1–6/30）在日本實體商店消費加碼 4%，活動期間上限 600 元；只列為新戶優惠，不計入排名。",
+      "source_ids": [
+        "src-expiry1231-c9ba2ef95152"
+      ],
+      "corroborating_source_ids": [
+        "src-expiry1231-803fa75f829b"
+      ],
+      "confidence": "official_x2",
+      "recorded_at": "2026-12-31",
+      "verified_at": "2026-12-31"
     }
   ]
 }

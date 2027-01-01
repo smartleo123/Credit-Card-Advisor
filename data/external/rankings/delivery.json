@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "delivery",
   "title_zh": "外送（Uber Eats、foodpanda）",
   "amount_twd": 1000,
@@ -16,11 +16,92 @@
   "ranking_sort_zh": "每張卡有三個數字：basic＝不用做任何事（基本條件：最低等級、不登錄、不做任務、不設薪轉、不算月消費門檻）；once＝做一次就好（同 basic，但活動登錄、只做一次的任務算做完；限量、月消費門檻、每月任務仍不算，once.requirements 列出要做的事）；best＝最佳情況（最高等級、登錄與條件全部達成，best.requirements 列出需要的條件）。陣列預設依 once.net_twd_per_1000 由高到低排序（沒有 once 時用 basic）；有 monthly 的排行改依 monthly.once 的中間檔位（monthly_twd[1]）月回饋排序，差距小於該檔金額 0.05%（以該組第一名為準）標為並列（tie＝true），並列只是標籤、不改次序（只有數字完全相等時才依序再比 basic、best、卡名；expired＝true 的已過期項目一律排在最後）。best 有 threshold_twd 時，表示這個最佳情況要當月或當期帳單累積刷滿 threshold_twd 元才拿得到：best.net_rate_bp 是「刷到門檻那麼多、總共拿多少」的回饋率（這一筆照最佳情況算，為了達到門檻另外要刷的金額照 basic 的回饋率算，加起來除以 threshold_twd），txn_rate_bp 是只看這一筆的回饋率，net_twd_per_1000 仍是這一筆的回饋金額。monthly.best 在小於 threshold_twd 的檔位，光靠這個通路刷不到門檻，數字改用 monthly.once 的同一檔位（沒有 once 用 basic）；大於等於門檻的檔位照原本算。better_at 是同一類別裡回饋比較高的其他商店（例：超商排行用 7-ELEVEN、全家裡比較低的那家排名，萊爾富比較高就寫在這裡），只是附註，不影響名次。only_at 出現時，表示該欄（scenario）的 net_rate_bp 只有 merchant_names 這幾家商店拿得到（最多列 3 家，count＝拿得到的家數，total＝這個類別收錄的商店數），其他商店拿不到這個數字；只有依類別排的排行會有這個欄位，類別內每家商店都拿得到時不會出現。reviewed＝true 是照官網原文二次核對過（90 天內、來源沒有出入）的卡，排在前面、有名次；reviewed＝false 是還沒二次核對的卡，排在後面、沒有名次（各自依上面的規則排序；免年費、活動、期間這類清單不分前後）；有卡回饋大於 0 時，回饋是 0 的卡不列入（免年費清單、以及有 better_at 的卡除外）。",
   "entries": [
     {
+      "card_id": "dbs-aov",
+      "card_name": "星展傳說對決聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "regular",
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": "autopay",
+        "net_twd_per_1000": 100,
+        "net_rate_bp": 1000,
+        "cap_twd_max": 500,
+        "max_spend_twd": 5555,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「存戶升級（自動轉帳）」：以指定星展帳戶（活期存款、活儲、星禧數位帳戶等）設定信用卡自動轉帳付款。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": "autopay",
+        "net_twd_per_1000": 100,
+        "net_rate_bp": 1000,
+        "cap_twd_max": 500,
+        "max_spend_twd": 5555,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「存戶升級（自動轉帳）」：以指定星展帳戶（活期存款、活儲、星禧數位帳戶等）設定信用卡自動轉帳付款。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          2,
+          6,
+          20
+        ],
+        "best": [
+          100,
+          300,
+          600
+        ],
+        "once": [
+          100,
+          300,
+          600
+        ]
+      },
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 1000
+      },
+      "reviewed": false
+    },
+    {
       "card_id": "sunny-jcb-precious",
       "card_name": "陽信 JCB 晶緻卡（原哆啦A夢晶緻卡）",
       "confidence": "official_only",
       "basic": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -33,7 +114,7 @@
         "needs_registration": false
       },
       "once": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -46,7 +127,7 @@
         "needs_registration": false
       },
       "best": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -58,7 +139,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -92,14 +172,14 @@
         "scenario": "best",
         "net_rate_bp": 500
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "sunny-penguin-jcb",
       "card_name": "陽信彭大家族聯名晶緻卡",
       "confidence": "official_only",
       "basic": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -112,7 +192,7 @@
         "needs_registration": false
       },
       "once": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -125,7 +205,7 @@
         "needs_registration": false
       },
       "best": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 50,
@@ -137,7 +217,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -171,7 +250,165 @@
         "scenario": "best",
         "net_rate_bp": 500
       },
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-55688",
+      "card_name": "永豐 55688 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 40,
+        "net_rate_bp": 400,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": true,
+        "cap_points_max": 200,
+        "requirements": [
+          "需完成「永豐或京城帳戶自動扣繳」：帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功（2027/1/1 起官網只寫永豐帳戶）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 40,
+        "net_rate_bp": 400,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": true,
+        "cap_points_max": 200,
+        "requirements": [
+          "需完成「永豐或京城帳戶自動扣繳」：帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功（2027/1/1 起官網只寫永豐帳戶）。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          40,
+          120,
+          300
+        ],
+        "once": [
+          40,
+          120,
+          300
+        ]
+      },
+      "only_at": {
+        "merchant_names": [
+          "foodpanda"
+        ],
+        "count": 1,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 400
+      },
       "reviewed": true
+    },
+    {
+      "card_id": "scsb-teresa",
+      "card_name": "上海商銀 TeresaCard 悠遊極緻卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 38,
+        "net_rate_bp": 380,
+        "cap_twd_max": 300,
+        "max_spend_twd": 10000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 38,
+        "net_rate_bp": 380,
+        "cap_twd_max": 300,
+        "max_spend_twd": 10000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 38,
+        "net_rate_bp": 380,
+        "cap_twd_max": 300,
+        "max_spend_twd": 10000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          38,
+          114,
+          380
+        ],
+        "best": [
+          38,
+          114,
+          380
+        ],
+        "once": [
+          38,
+          114,
+          380
+        ]
+      },
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 380
+      },
+      "reviewed": false
     },
     {
       "card_id": "taishin-jkopay",
@@ -307,13 +544,13 @@
         "cap_points_max": null,
         "requirements": [
           "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。",
-          "需完成「UP選 訂閱條件」：上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 149 點 e point 訂閱（2027/1/1 起 199 點）。",
+          "需完成「UP選 訂閱條件」：上個月 Unicard 刷卡滿 3 萬元且上個月玉山平均資產滿 30 萬元可免費升級；否則每月用 199 點 e point 訂閱。",
           "今天切到「UP選」方案",
           "前提：百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。"
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "verified_ai": "2027-01-01",
       "monthly": {
         "twd": [
           1000,
@@ -350,49 +587,230 @@
       "reviewed": true
     },
     {
-      "card_id": "rakuten-panda-j",
-      "card_name": "樂天 Panda J 卡",
+      "card_id": "taishin-richart",
+      "card_name": "台新 Richart 卡",
       "confidence": "official_only",
       "basic": {
-        "method": "line_pay",
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level1",
+        "net_twd_per_1000": 13,
+        "net_rate_bp": 130,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          13,
+          39,
+          130
+        ],
+        "best": [
+          33,
+          99,
+          330
+        ],
+        "once": [
+          33,
+          99,
+          330
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 330
+      },
+      "reviewed": true
+    },
+    {
+      "card_id": "taishin-familymart-richart",
+      "card_name": "台新 全家Richart 聯名卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level1",
+        "net_twd_per_1000": 13,
+        "net_rate_bp": 130,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "chill",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「Chill刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          13,
+          39,
+          130
+        ],
+        "best": [
+          33,
+          99,
+          330
+        ],
+        "once": [
+          33,
+          99,
+          330
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 330
+      },
+      "reviewed": true
+    },
+    {
+      "card_id": "ctbc-cht",
+      "card_name": "中信 中華電信聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 30,
         "net_rate_bp": 300,
-        "cap_twd_max": 250,
-        "max_spend_twd": 10000,
+        "cap_twd_max": 600,
+        "max_spend_twd": 30000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [],
         "needs_registration": false
       },
       "once": {
-        "method": "line_pay",
+        "method": "physical",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 30,
         "net_rate_bp": 300,
-        "cap_twd_max": 250,
-        "max_spend_twd": 10000,
+        "cap_twd_max": 600,
+        "max_spend_twd": 30000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [],
         "needs_registration": false
       },
       "best": {
-        "method": "line_pay",
+        "method": "physical",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 30,
         "net_rate_bp": 300,
-        "cap_twd_max": 250,
-        "max_spend_twd": 10000,
+        "cap_twd_max": 600,
+        "max_spend_twd": 30000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -425,6 +843,252 @@
         "total": 3,
         "scenario": "best",
         "net_rate_bp": 300
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "rakuten-panda-j",
+      "card_name": "樂天 Panda J 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 200,
+        "max_spend_twd": 8000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 200,
+        "max_spend_twd": 8000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 200,
+        "max_spend_twd": 8000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          30,
+          90,
+          250
+        ],
+        "best": [
+          30,
+          90,
+          250
+        ],
+        "once": [
+          30,
+          90,
+          250
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 300
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "hsbc-diamond",
+      "card_name": "滙豐 匯鑽卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 2000,
+        "max_spend_twd": 66666,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 2000,
+        "max_spend_twd": 66666,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 2000,
+        "max_spend_twd": 66666,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          30,
+          90,
+          300
+        ],
+        "best": [
+          30,
+          90,
+          300
+        ],
+        "once": [
+          30,
+          90,
+          300
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats"
+        ],
+        "count": 1,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 300
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "cathay-cube",
+      "card_name": "國泰世華 CUBE 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level1",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：持有 CUBE 正卡即是。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level2",
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：用 CUBE App 繳本人 CUBE 卡費，或申請以本人國泰世華帳戶自動扣繳卡費，次月升級。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": "dining_shopping",
+        "tier": "level3",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 3」：成為國泰世華財富管理貴賓，次月升級。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          20,
+          60,
+          200
+        ],
+        "best": [
+          33,
+          99,
+          330
+        ],
+        "once": [
+          30,
+          90,
+          300
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 330
       },
       "reviewed": true
     },
@@ -482,7 +1146,6 @@
         "threshold_twd": 5000,
         "txn_rate_bp": 750
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -516,7 +1179,7 @@
         "scenario": "best",
         "net_rate_bp": 310
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "mega-bt21",
@@ -555,19 +1218,20 @@
         "method": "line_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 200,
-        "max_spend_twd": 10000,
+        "net_twd_per_1000": 40,
+        "net_rate_bp": 400,
+        "cap_twd_max": 350,
+        "max_spend_twd": 15000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
           "需完成「電子帳單」：使用電子帳單（不含行動帳單）並取消紙本帳單。",
-          "需完成「電子帳單＋帳戶自動扣繳」：使用電子帳單（不含行動帳單）並取消紙本，且上一期帳單已用本行或他行帳戶自動扣繳成功（至少扣足最低應繳金額）；完成後次期起才有指定支付加碼。"
+          "需完成「電子帳單＋帳戶自動扣繳」：使用電子帳單（不含行動帳單）並取消紙本，且上一期帳單已用本行或他行帳戶自動扣繳成功（至少扣足最低應繳金額）；完成後次期起才有指定支付加碼。",
+          "總量有限：每個通路每月限 2,500 名，額滿為止",
+          "每月登錄：月月登優惠 國內吃住 再加 1%"
         ],
-        "needs_registration": false
+        "needs_registration": true
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -580,9 +1244,9 @@
           30
         ],
         "best": [
-          30,
-          90,
-          300
+          40,
+          120,
+          400
         ],
         "once": [
           30,
@@ -599,9 +1263,9 @@
         "count": 2,
         "total": 3,
         "scenario": "best",
-        "net_rate_bp": 300
+        "net_rate_bp": 400
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "esun-ubear",
@@ -652,7 +1316,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           1000,
@@ -676,177 +1339,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-laidian",
-      "card_name": "聯邦賴點卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 200,
-        "max_spend_twd": 20000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "單筆滿 100 元才有加碼",
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 200,
-        "max_spend_twd": 20000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "單筆滿 100 元才有加碼",
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": 400,
-        "max_spend_twd": 20000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "單筆滿 100 元才有加碼",
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          20,
-          60,
-          200
-        ],
-        "best": [
-          50,
-          150,
-          400
-        ],
-        "once": [
-          20,
-          60,
-          200
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 500
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "cathay-cube",
-      "card_name": "國泰世華 CUBE 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": "dining_shopping",
-        "tier": "level1",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：持有 CUBE 正卡即是。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "dining_shopping",
-        "tier": "level1",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：持有 CUBE 正卡即是。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "dining_shopping",
-        "tier": "level3",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 3」：成為國泰世華財富管理貴賓，次月升級。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          20,
-          60,
-          200
-        ],
-        "best": [
-          33,
-          99,
-          330
-        ],
-        "once": [
-          20,
-          60,
-          200
-        ]
-      },
-      "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "dbs-eco-plus",
@@ -891,7 +1384,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           1000,
@@ -915,7 +1407,253 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-jiho",
+      "card_name": "聯邦 吉鶴卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+        ],
+        "needs_registration": true
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          20,
+          60,
+          200
+        ],
+        "once": [
+          20,
+          60,
+          200
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-laidian",
+      "card_name": "聯邦賴點卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "regular",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "regular",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": 600,
+        "max_spend_twd": 60000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "單筆滿 100 元才有加碼",
+          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。",
+          "登錄：國內 LINE Pay 加碼 1%"
+        ],
+        "needs_registration": true
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "regular",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": 600,
+        "max_spend_twd": 60000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "單筆滿 100 元才有加碼",
+          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。",
+          "登錄：國內 LINE Pay 加碼 1%"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          20,
+          60,
+          200
+        ],
+        "once": [
+          20,
+          60,
+          200
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 200
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-daway",
+      "card_name": "永豐 DAWAY 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "daway_go",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": true,
+        "cap_points_max": 300,
+        "requirements": [
+          "需符合「DAWAY GO」：① 設定永豐帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。",
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "daway_go",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": true,
+        "cap_points_max": 300,
+        "requirements": [
+          "需符合「DAWAY GO」：① 設定永豐帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。",
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          20,
+          60,
+          200
+        ],
+        "once": [
+          20,
+          60,
+          200
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 200
+      },
+      "reviewed": false
     },
     {
       "card_id": "hsbc-live-plus",
@@ -1239,7 +1977,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-23",
       "monthly": {
         "twd": [
           1000,
@@ -1273,2480 +2010,6 @@
         "scenario": "best",
         "net_rate_bp": 150
       },
-      "reviewed": true
-    },
-    {
-      "card_id": "yuanta-diamond-easycard",
-      "card_name": "元大 鑽金悠遊聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 120,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 120,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 120,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          12,
-          36,
-          120
-        ],
-        "best": [
-          12,
-          36,
-          120
-        ],
-        "once": [
-          12,
-          36,
-          120
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "obank-debit",
-      "card_name": "王道銀行 簽帳金融卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "general",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「一般戶」：預設。",
-          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "general",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「一般戶」：預設。",
-          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "payroll",
-        "net_twd_per_1000": 63,
-        "net_rate_bp": 630,
-        "cap_twd_max": 1200,
-        "max_spend_twd": 24000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「薪轉戶」：任職單位與王道簽約代發薪資，且連續兩個月內有撥薪紀錄。",
-          "單筆滿 300 元才有加碼",
-          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。",
-          "每月登錄：王道 刷支付給利就是王道（簽帳金融卡綁行動支付加碼 5%）"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          63,
-          189,
-          630
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "foodpanda"
-        ],
-        "count": 1,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 630
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-hospital",
-      "card_name": "合庫 一般醫院卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 233,
-        "cap_twd_max": 100,
-        "max_spend_twd": 2500,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 500
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          130,
-          200
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 233
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-kanahei",
-      "card_name": "合庫 卡娜赫拉的小動物悠遊聯名卡（環保綠能卡）",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          130,
-          200
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 433
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-kanahei-virtual",
-      "card_name": "合庫 卡娜赫拉的小動物無實體卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          130,
-          200
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 433
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-ntuh",
-      "card_name": "合庫 台大醫院卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 233,
-        "cap_twd_max": 100,
-        "max_spend_twd": 2500,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 500
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          130,
-          200
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 233
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-linebank",
-      "card_name": "聯邦 LINE Bank 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-m-world",
-      "card_name": "聯邦 M 世界卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$100 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$100 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$100 萬以上",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-jiho",
-      "card_name": "聯邦 吉鶴卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ctbc-linepay",
-      "card_name": "中信 LINE Pay 信用卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": 100,
-        "max_spend_twd": 2500,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "登錄：中信 LINE Pay Visa 卡 Uber Eats LINE POINTS 5%（每季登錄）"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          43.33,
-          63.33,
-          133.33
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats"
-        ],
-        "count": 1,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 500
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-house-loan",
-      "card_name": "合庫 愛家卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "none",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "none",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": "mortgagor",
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 120,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「房貸繳款中」：正在繳合庫房屋貸款。",
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          12,
-          36,
-          120
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ctbc-allme",
-      "card_name": "中信 ALL ME 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ctbc-uniopen",
-      "card_name": "中信 uniopen 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ctbc-hae",
-      "card_name": "中信 寰遊美國運通卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "taishin-everrich-infinite",
-      "card_name": "台新昇恆昌無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "taishin-dual-currency",
-      "card_name": "台新雙幣信用卡（美元／日圓／歐元）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-mcard",
-      "card_name": "聯邦 M 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「電子化帳單」：申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「電子化帳單」：申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "esun-pi",
-      "card_name": "玉山 Pi 拍錢包信用卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 39,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": 3000,
-        "requirements": [
-          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
-          "當月累積消費滿 30,000 元才有加碼",
-          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
-          "登錄：月累積 3 萬元以上加碼"
-        ],
-        "needs_registration": true,
-        "threshold_twd": 30000,
-        "txn_rate_bp": 300
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          3,
-          9,
-          30
-        ],
-        "best": [
-          10,
-          30,
-          100
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-green",
-      "card_name": "聯邦 綠卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          10,
-          30,
-          100
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "kgi-more-buy",
-      "card_name": "凱基魔BUY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 180,
-        "cap_twd_max": 300,
-        "max_spend_twd": 9090,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當月累積消費滿 3,000 元才有加碼",
-          "每月登錄：行動支付國內消費加碼 3.3%"
-        ],
-        "needs_registration": true,
-        "threshold_twd": 3000,
-        "txn_rate_bp": 400
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          7,
-          21,
-          70
-        ],
-        "best": [
-          7,
-          120,
-          370
-        ],
-        "once": [
-          7,
-          21,
-          70
-        ]
-      },
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 180
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-maicoin",
-      "card_name": "聯邦 MaiCoin 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 75,
-        "net_rate_bp": 750,
-        "cap_twd_max": 1400,
-        "max_spend_twd": 30000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前月新增消費滿 30,001 元，當月才有加碼",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          75,
-          225,
-          650
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 750
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-ipass",
-      "card_name": "臺企 永續生活一卡通卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          5,
-          15,
-          150
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-easy",
-      "card_name": "臺企 永續生活悠遊卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          5,
-          15,
-          150
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tcbbank-mysense",
-      "card_name": "台中銀行 MySense 悠遊御璽卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 100,
-        "net_rate_bp": 500,
-        "cap_twd_max": 300,
-        "max_spend_twd": 3000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2000,
-        "txn_rate_bp": 1000
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          0,
-          300,
-          300
-        ],
-        "once": [
-          0,
-          0,
-          0
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 500
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "feib-happy-premium",
-      "card_name": "遠東快樂無限卡／快樂世界商務卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 8,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 100000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「遠銀帳戶自扣卡費＋綁定 HAPPY+ LINE 個人化服務」：未完成時台幣滿額回饋為每 2 萬 200 元。",
-          "當月累積消費滿 20,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 20000,
-        "txn_rate_bp": 150
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          0,
-          0,
-          0
-        ],
-        "once": [
-          0,
-          0,
-          0
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "sinopac-55688",
-      "card_name": "永豐 55688 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": 200,
-        "requirements": [
-          "需完成「永豐或京城帳戶自動扣繳」：帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功（2027/1/1 起官網只寫永豐帳戶）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 400,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": 200,
-        "requirements": [
-          "需完成「永豐或京城帳戶自動扣繳」：帳單結帳日前設定正卡人本人的永豐或京城銀行新臺幣帳戶自動扣繳永豐信用卡帳款，並扣款成功（2027/1/1 起官網只寫永豐帳戶）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          10,
-          30,
-          100
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          40,
-          120,
-          300
-        ]
-      },
-      "only_at": {
-        "merchant_names": [
-          "foodpanda"
-        ],
-        "count": 1,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 400
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "scsb-teresa",
-      "card_name": "上海商銀 TeresaCard 悠遊極緻卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 38,
-        "net_rate_bp": 380,
-        "cap_twd_max": 300,
-        "max_spend_twd": 10000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 38,
-        "net_rate_bp": 380,
-        "cap_twd_max": 300,
-        "max_spend_twd": 10000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 38,
-        "net_rate_bp": 380,
-        "cap_twd_max": 300,
-        "max_spend_twd": 10000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          38,
-          114,
-          380
-        ],
-        "best": [
-          38,
-          114,
-          380
-        ],
-        "once": [
-          38,
-          114,
-          380
-        ]
-      },
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 380
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ctbc-cht",
-      "card_name": "中信 中華電信聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 600,
-        "max_spend_twd": 30000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 600,
-        "max_spend_twd": 30000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 600,
-        "max_spend_twd": 30000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          30,
-          90,
-          300
-        ],
-        "best": [
-          30,
-          90,
-          300
-        ],
-        "once": [
-          30,
-          90,
-          300
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 300
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "hsbc-diamond",
-      "card_name": "滙豐 匯鑽卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 2000,
-        "max_spend_twd": 66666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 2000,
-        "max_spend_twd": 66666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 2000,
-        "max_spend_twd": 66666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          30,
-          90,
-          300
-        ],
-        "best": [
-          30,
-          90,
-          300
-        ],
-        "once": [
-          30,
-          90,
-          300
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats"
-        ],
-        "count": 1,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 300
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-richart",
-      "card_name": "台新 Richart 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level2",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          13,
-          39,
-          130
-        ],
-        "best": [
-          33,
-          99,
-          330
-        ],
-        "once": [
-          13,
-          39,
-          130
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 330
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-familymart-richart",
-      "card_name": "台新 全家Richart 聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": "chill",
-        "tier": "level2",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「Chill刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          13,
-          39,
-          130
-        ],
-        "best": [
-          33,
-          99,
-          330
-        ],
-        "once": [
-          13,
-          39,
-          130
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 330
-      },
       "reviewed": false
     },
     {
@@ -3759,8 +2022,8 @@
         "tier": null,
         "net_twd_per_1000": 12.34,
         "net_rate_bp": 123,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
+        "cap_twd_max": 1000,
+        "max_spend_twd": 81037,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [],
@@ -3772,8 +2035,8 @@
         "tier": null,
         "net_twd_per_1000": 12.34,
         "net_rate_bp": 123,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
+        "cap_twd_max": 1000,
+        "max_spend_twd": 81037,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [],
@@ -3785,8 +2048,8 @@
         "tier": null,
         "net_twd_per_1000": 12.34,
         "net_rate_bp": 123,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
+        "cap_twd_max": 1000,
+        "max_spend_twd": 81037,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [],
@@ -3954,6 +2217,74 @@
       "reviewed": false
     },
     {
+      "card_id": "yuanta-diamond-easycard",
+      "card_name": "元大 鑽金悠遊聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          12,
+          36,
+          120
+        ],
+        "best": [
+          12,
+          36,
+          120
+        ],
+        "once": [
+          12,
+          36,
+          120
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "yuanta-securities",
       "card_name": "元大證券聯名卡",
       "confidence": "official_only",
@@ -4028,6 +2359,168 @@
       "reviewed": false
     },
     {
+      "card_id": "esun-traveler",
+      "card_name": "玉山公務人員國民旅遊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「玉山帳戶自動扣繳」：設定玉山銀行帳戶自動扣繳信用卡費。",
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「玉山帳戶自動扣繳」：設定玉山銀行帳戶自動扣繳信用卡費。",
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          12,
+          36,
+          120
+        ],
+        "once": [
+          12,
+          36,
+          120
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "obank-debit",
+      "card_name": "王道銀行 簽帳金融卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "general",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": "general",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": "general",
+        "net_twd_per_1000": 60,
+        "net_rate_bp": 600,
+        "cap_twd_max": 1200,
+        "max_spend_twd": 24000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "單筆滿 300 元才有加碼",
+          "總量有限：每月 1 日 14:00 開放登錄（遇假日順延），每月限量 5,000 名（財富無限卡免登錄）",
+          "前提：需開立王道銀行存款帳戶；刷卡金額直接從帳戶扣款。",
+          "每月登錄：王道支付趣 指定行動支付單筆滿 300 元登錄加碼 5%（LINE Pay）"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          60,
+          180,
+          600
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "foodpanda"
+        ],
+        "count": 1,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 600
+      },
+      "reviewed": false
+    },
+    {
       "card_id": "sinopac-dawho",
       "card_name": "永豐 DAWHO 現金回饋信用卡",
       "confidence": "official_only",
@@ -4078,6 +2571,7 @@
         ],
         "needs_registration": false
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           1000,
@@ -4093,6 +2587,504 @@
           50,
           150,
           500
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "tcb-hospital",
+      "card_name": "合庫 一般醫院卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
+          "前提：限合作醫院員工"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
+          "前提：限合作醫院員工"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 233,
+        "cap_twd_max": 100,
+        "max_spend_twd": 2500,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 2,999 元才有加碼",
+          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
+          "前提：限合作醫院員工"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 2999,
+        "txn_rate_bp": 500
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          130,
+          200
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 233
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "tcb-kanahei",
+      "card_name": "合庫 卡娜赫拉的小動物悠遊聯名卡（環保綠能卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 110,
+        "net_rate_bp": 433,
+        "cap_twd_max": 100,
+        "max_spend_twd": 1000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 2,999 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 2999,
+        "txn_rate_bp": 1100
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          130,
+          200
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 433
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "tcb-kanahei-virtual",
+      "card_name": "合庫 卡娜赫拉的小動物無實體卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "line_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 110,
+        "net_rate_bp": 433,
+        "cap_twd_max": 100,
+        "max_spend_twd": 1000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 2,999 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 2999,
+        "txn_rate_bp": 1100
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          130,
+          200
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 433
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "tcb-ntuh",
+      "card_name": "合庫 台大醫院卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
+          "前提：限台大醫院員工"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
+          "前提：限台大醫院員工"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 233,
+        "cap_twd_max": 100,
+        "max_spend_twd": 2500,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 2,999 元才有加碼",
+          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
+          "前提：限台大醫院員工"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 2999,
+        "txn_rate_bp": 500
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          130,
+          200
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 233
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "ctbc-linepay",
+      "card_name": "中信 LINE Pay 信用卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 500,
+        "cap_twd_max": 100,
+        "max_spend_twd": 2500,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：中信 LINE Pay Visa 卡 Uber Eats LINE POINTS 5%（每季登錄）"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          43.33,
+          63.33,
+          133.33
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats"
+        ],
+        "count": 1,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 500
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "tcb-house-loan",
+      "card_name": "合庫 愛家卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "none",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": "none",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": "mortgagor",
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「房貸繳款中」：正在繳合庫房屋貸款。",
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          12,
+          36,
+          120
         ],
         "once": [
           10,
@@ -4240,6 +3232,74 @@
       "reviewed": false
     },
     {
+      "card_id": "ctbc-allme",
+      "card_name": "中信 ALL ME 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "ctbc-agoda",
       "card_name": "中信 Agoda 聯名卡",
       "confidence": "official_only",
@@ -4308,9 +3368,151 @@
       "reviewed": false
     },
     {
+      "card_id": "ctbc-uniopen",
+      "card_name": "中信 uniopen 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須在中信 App 連結 uniopen 會員才能累積 OPENPOINT。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ctbc-hae",
+      "card_name": "中信 寰遊美國運通卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "yuanta-allnew-visa",
       "card_name": "元大 All New Visa 樂遊卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4378,7 +3580,7 @@
     {
       "card_id": "mega-gogoro",
       "card_name": "兆豐 Gogoro 聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4512,9 +3714,147 @@
       "reviewed": false
     },
     {
+      "card_id": "taishin-everrich-infinite",
+      "card_name": "台新昇恆昌無限卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "taishin-dual-currency",
+      "card_name": "台新雙幣信用卡（美元／日圓／歐元）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          10,
+          30,
+          100
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
       "card_id": "tcb-lihigh",
       "card_name": "合庫 利High卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4582,7 +3922,7 @@
     {
       "card_id": "tcb-dream-cash",
       "card_name": "合庫 卡娜赫拉的小動物 icash 聯名卡（夢想鑽現卡）",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4648,20 +3988,22 @@
       "reviewed": false
     },
     {
-      "card_id": "mega-dual-currency",
-      "card_name": "兆豐 雙幣鈦金商旅卡",
+      "card_id": "esun-pi",
+      "card_name": "玉山 Pi 拍錢包信用卡",
       "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [],
+        "requirements": [
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
+        ],
         "needs_registration": false
       },
       "once": {
@@ -4675,7 +4017,8 @@
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需完成「電子帳單」：綁定電子帳單（不含行動帳單）並取消紙本。"
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。"
         ],
         "needs_registration": false
       },
@@ -4683,16 +4026,19 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 10,
+        "net_twd_per_1000": 30,
         "net_rate_bp": 100,
         "cap_twd_max": null,
         "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
+        "base_uncapped": true,
+        "cap_points_max": 3000,
         "requirements": [
-          "需完成「電子帳單」：綁定電子帳單（不含行動帳單）並取消紙本。"
+          "需完成「帳單 e 化」：申請電子帳單後，基本回饋從 0.3% 提高到 1%。",
+          "當月累積消費滿 30,000 元才有加碼",
+          "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
+          "登錄：月累積 3 萬元以上加碼"
         ],
-        "needs_registration": false
+        "needs_registration": true
       },
       "monthly": {
         "twd": [
@@ -4701,14 +4047,14 @@
           10000
         ],
         "base": [
-          5,
-          15,
-          50
+          3,
+          9,
+          30
         ],
         "best": [
-          10,
           30,
-          100
+          90,
+          300
         ],
         "once": [
           10,
@@ -4722,7 +4068,7 @@
     {
       "card_id": "ctbc-foodpanda",
       "card_name": "中信 foodpanda 聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4764,7 +4110,7 @@
         "requirements": [
           "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。",
           "單筆滿 288 元才有加碼",
-          "總量有限：胖達幣全體每月總回饋上限 250 萬元，額滿停止加碼並於中信網頁公告"
+          "總量有限：胖達幣加碼總回饋上限 250 萬元，額滿停止"
         ],
         "needs_registration": false
       },
@@ -4856,6 +4202,7 @@
         ],
         "needs_registration": false
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           1000,
@@ -4879,12 +4226,12 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "ctbc-hotai",
       "card_name": "中信 和泰聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -4954,56 +4301,51 @@
       "reviewed": false
     },
     {
-      "card_id": "ubot-infinite",
-      "card_name": "聯邦 無限卡",
-      "confidence": "official_x2",
+      "card_id": "kgi-more-buy",
+      "card_name": "凱基魔BUY 卡",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
+        "net_twd_per_1000": 7,
+        "net_rate_bp": 70,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "once": {
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
+        "net_twd_per_1000": 7,
+        "net_rate_bp": 70,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "best": {
-        "method": "physical",
+        "method": "line_pay",
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 40,
-        "net_rate_bp": 93,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
+        "net_rate_bp": 180,
+        "cap_twd_max": 300,
+        "max_spend_twd": 9090,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "當月累積消費滿 25,000 元才有加碼",
-          "前提：年收入 NT$200 萬以上",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
+          "當月累積消費滿 3,000 元才有加碼",
+          "每月登錄：行動支付國內消費加碼 3.3%"
         ],
         "needs_registration": true,
-        "threshold_twd": 25000,
+        "threshold_twd": 3000,
         "txn_rate_bp": 400
       },
       "monthly": {
@@ -5013,19 +4355,19 @@
           10000
         ],
         "base": [
-          8,
-          24,
-          80
+          7,
+          21,
+          70
         ],
         "best": [
-          8,
-          24,
-          80
+          7,
+          120,
+          370
         ],
         "once": [
-          8,
-          24,
-          80
+          7,
+          21,
+          70
         ]
       },
       "only_at": {
@@ -5036,14 +4378,14 @@
         "count": 2,
         "total": 3,
         "scenario": "best",
-        "net_rate_bp": 93
+        "net_rate_bp": 180
       },
       "reviewed": false
     },
     {
       "card_id": "sinopac-dream",
       "card_name": "永豐夢行卡（商務御璽／商務鈦金）",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -5087,11 +4429,12 @@
         "requirements": [
           "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。",
           "需完成「設定電子或行動帳單」：未設定時一般消費只有 0.3%。",
-          "需完成「電子帳單＋永豐或京城自扣＋登錄」：同時完成：帳單設成電子或行動帳單；帳單結帳日前一個工作日設定正卡人本人的永豐或京城帳戶自動扣繳並扣款成功；完成「2026H2夢行卡生活特選通路加碼活動」登錄（不限名額）。2027/1/1 起官網只寫永豐帳戶，並要另外登錄新一期活動。",
+          "需完成「電子帳單＋永豐自扣＋登錄」：同時完成：帳單設成電子或行動帳單；帳單結帳日前一個工作日設定正卡人本人的永豐帳戶自動扣繳並扣款成功；完成 2027 上半年特選通路加碼活動登錄（2026 年登錄過的要重新登錄）。",
           "登錄：生活特選通路 加碼 3%（需登錄＋任務）"
         ],
         "needs_registration": true
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           1000,
@@ -5124,98 +4467,12 @@
         "scenario": "best",
         "net_rate_bp": 400
       },
-      "reviewed": false
+      "reviewed": true
     },
     {
-      "card_id": "nextbank-jiangjiang",
-      "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+      "card_id": "ubot-maicoin",
+      "card_name": "聯邦 MaiCoin 聯名卡",
       "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立將來銀行數位存款帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立將來銀行數位存款帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": 225,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "單筆滿 1,000 元才有加碼",
-          "前提：須開立將來銀行數位存款帳戶。",
-          "每月登錄：理想生活 餐飲、Uber Eats、foodpanda 單筆滿 1,000 送 45 點"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          50,
-          150,
-          275
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 500
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-omamori",
-      "card_name": "聯邦 幸福御守卡",
-      "confidence": "official_x2",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -5246,17 +4503,18 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 35,
-        "net_rate_bp": 350,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
+        "net_twd_per_1000": 45,
+        "net_rate_bp": 450,
+        "cap_twd_max": 1200,
+        "max_spend_twd": 30000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
+          "前月新增消費滿 30,001 元，當月才有加碼"
         ],
-        "needs_registration": true
+        "needs_registration": false
       },
+      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           1000,
@@ -5269,9 +4527,9 @@
           50
         ],
         "best": [
-          35,
-          105,
-          250
+          45,
+          135,
+          450
         ],
         "once": [
           5,
@@ -5280,107 +4538,12 @@
         ]
       },
       "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 350
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-daway",
-      "card_name": "永豐 DAWAY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "line_pay",
-        "plan": null,
-        "tier": "daway_go",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": true,
-        "cap_points_max": 300,
-        "requirements": [
-          "需符合「DAWAY GO」：① 設定永豐或京城帳戶自動扣繳永豐卡款 ② 設定電子或行動帳單 ③ 成為永豐網銀會員並完成投資屬性問卷；在帳單結帳當月底前達成。",
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          5,
-          15,
-          50
-        ],
-        "best": [
-          20,
-          60,
-          200
-        ],
-        "once": [
-          5,
-          15,
-          50
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 200
-      },
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "nextbank-dajiang",
       "card_name": "將來銀行 大將卡（簽帳金融商務御璽卡）",
-      "confidence": "conflict",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -5427,7 +4590,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-23",
       "monthly": {
         "twd": [
           1000,
@@ -5454,9 +4616,230 @@
       "reviewed": false
     },
     {
+      "card_id": "nextbank-jiangjiang",
+      "card_name": "將來銀行 將將卡（Visa 簽帳金融卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須開立將來銀行數位存款帳戶。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須開立將來銀行數位存款帳戶。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「前月指定任務（三選一）」：前月新臺幣活存日均 30 萬元；或前月美元活存主帳戶日均 5,000 美元；或前月投資帳戶月均資產 10 萬元並完成投資屬性測驗。",
+          "前提：須開立將來銀行數位存款帳戶。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          15,
+          45,
+          150
+        ],
+        "once": [
+          5,
+          15,
+          50
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "tbb-greenlife-ipass",
+      "card_name": "臺企 永續生活一卡通卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          5,
+          15,
+          150
+        ],
+        "once": [
+          5,
+          15,
+          50
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "tbb-greenlife-easy",
+      "card_name": "臺企 永續生活悠遊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          5,
+          15,
+          150
+        ],
+        "once": [
+          5,
+          15,
+          50
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "firstbank-yixiang",
       "card_name": "第一銀行 義享天地聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -5500,6 +4883,7 @@
         ],
         "needs_registration": true
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           1000,
@@ -5522,102 +4906,18 @@
           40
         ]
       },
-      "reviewed": false
+      "reviewed": true
     },
     {
-      "card_id": "ubot-bafu",
-      "card_name": "聯邦 八福公益認同卡",
+      "card_id": "tbb-chaotiangong",
+      "card_name": "臺企 北港朝天宮認同卡",
       "confidence": "official_x2",
       "basic": {
         "method": "physical",
         "plan": null,
-        "tier": "platinum",
+        "tier": null,
         "net_twd_per_1000": 3,
         "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "platinum",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「白金卡／普卡」：持白金卡或普卡。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 35,
-        "net_rate_bp": 350,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「鈦金卡」：持鈦金卡。",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          3,
-          9,
-          30
-        ],
-        "best": [
-          35,
-          105,
-          250
-        ],
-        "once": [
-          3,
-          9,
-          30
-        ]
-      },
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 350
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "dbs-aov",
-      "card_name": "星展傳說對決聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -5628,9 +4928,9 @@
       "once": {
         "method": "physical",
         "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -5641,17 +4941,20 @@
       "best": {
         "method": "physical",
         "plan": null,
-        "tier": "autopay",
-        "net_twd_per_1000": 100,
-        "net_rate_bp": 1000,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 75,
         "cap_twd_max": 500,
-        "max_spend_twd": 5555,
+        "max_spend_twd": 18518,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "需符合「存戶升級（自動轉帳）」：以指定星展帳戶（活期存款、活儲、星禧數位帳戶等）設定信用卡自動轉帳付款。"
+          "當期帳單累積消費滿 6,000 元才有加碼",
+          "登錄：外送、電商、台鐵、叫車租車 加碼 2.7%（合計 3%）"
         ],
-        "needs_registration": false
+        "needs_registration": true,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 300
       },
       "monthly": {
         "twd": [
@@ -5660,32 +4963,95 @@
           10000
         ],
         "base": [
-          2,
-          6,
-          20
+          3,
+          9,
+          30
         ],
         "best": [
-          100,
-          300,
-          600
+          3,
+          9,
+          300
         ],
         "once": [
-          2,
-          6,
-          20
+          3,
+          9,
+          30
         ]
       },
       "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 1000
+      "reviewed": false
+    },
+    {
+      "card_id": "tbb-temple",
+      "card_name": "臺企 宮廟認同卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
       },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 75,
+        "cap_twd_max": 500,
+        "max_spend_twd": 18518,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 6,000 元才有加碼",
+          "登錄：外送、電商、台鐵 加碼 2.7%（合計 3%）"
+        ],
+        "needs_registration": true,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 300
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          3,
+          9,
+          30
+        ],
+        "best": [
+          3,
+          9,
+          300
+        ],
+        "once": [
+          3,
+          9,
+          30
+        ]
+      },
+      "tie": true,
       "reviewed": false
     },
     {
@@ -5833,423 +5199,8 @@
       "reviewed": false
     },
     {
-      "card_id": "ubot-npc",
-      "card_name": "聯邦 全國加油聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 31.67,
-        "net_rate_bp": 317,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          1.67,
-          5.01,
-          16.7
-        ],
-        "best": [
-          31.67,
-          95.01,
-          216.7
-        ],
-        "once": [
-          1.67,
-          5.01,
-          16.7
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 317
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-breeze-diamond",
-      "card_name": "聯邦 微風晶鑽無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 31.67,
-        "net_rate_bp": 317,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          1.67,
-          5.01,
-          16.7
-        ],
-        "best": [
-          31.67,
-          95.01,
-          216.7
-        ],
-        "once": [
-          1.67,
-          5.01,
-          16.7
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 317
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-breeze-infinite",
-      "card_name": "聯邦 微風無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 31.67,
-        "net_rate_bp": 317,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          1.67,
-          5.01,
-          16.7
-        ],
-        "best": [
-          31.67,
-          95.01,
-          216.7
-        ],
-        "once": [
-          1.67,
-          5.01,
-          16.7
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 317
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-breeze",
-      "card_name": "聯邦 微風聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 31.67,
-        "net_rate_bp": 317,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          1.67,
-          5.01,
-          16.7
-        ],
-        "best": [
-          31.67,
-          95.01,
-          216.7
-        ],
-        "once": [
-          1.67,
-          5.01,
-          16.7
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 317
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-breeze-black",
-      "card_name": "聯邦 微風黑鑽無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 1.67,
-        "net_rate_bp": 17,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 31.67,
-        "net_rate_bp": 317,
-        "cap_twd_max": 200,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上",
-          "每月登錄：聯邦信用卡 Uber Eats、foodpanda 每月登錄筆筆 3%"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          1000,
-          3000,
-          10000
-        ],
-        "base": [
-          1.67,
-          5.01,
-          16.7
-        ],
-        "best": [
-          31.67,
-          95.01,
-          216.7
-        ],
-        "once": [
-          1.67,
-          5.01,
-          16.7
-        ]
-      },
-      "tie": true,
-      "only_at": {
-        "merchant_names": [
-          "Uber Eats",
-          "foodpanda"
-        ],
-        "count": 2,
-        "total": 3,
-        "scenario": "best",
-        "net_rate_bp": 317
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "fubon-guardians-braves",
-      "card_name": "富邦 悍將勇士聯名卡",
+      "card_id": "tcbbank-mysense",
+      "card_name": "台中銀行 MySense 悠遊御璽卡",
       "confidence": "official_only",
       "basic": {
         "method": "physical",
@@ -6281,17 +5232,18 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 50,
+        "net_twd_per_1000": 100,
         "net_rate_bp": 500,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 20000,
+        "cap_twd_max": 300,
+        "max_spend_twd": 3000,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "總量有限：每月限量 5,000 名、每季 15,000 名，額滿提前截止",
-          "登錄：Uber Eats、foodpanda 5% 刷卡金（須登錄）"
+          "當期帳單累積消費滿 2,000 元才有加碼"
         ],
-        "needs_registration": true
+        "needs_registration": false,
+        "threshold_twd": 2000,
+        "txn_rate_bp": 1000
       },
       "monthly": {
         "twd": [
@@ -6305,9 +5257,9 @@
           0
         ],
         "best": [
-          50,
-          150,
-          333.33
+          0,
+          300,
+          300
         ],
         "once": [
           0,
@@ -6316,6 +5268,16 @@
         ]
       },
       "tie": true,
+      "only_at": {
+        "merchant_names": [
+          "Uber Eats",
+          "foodpanda"
+        ],
+        "count": 2,
+        "total": 3,
+        "scenario": "best",
+        "net_rate_bp": 500
+      },
       "reviewed": false
     },
     {
@@ -6352,17 +5314,20 @@
         "method": "line_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
+        "net_twd_per_1000": 60,
+        "net_rate_bp": 120,
         "cap_twd_max": 300,
-        "max_spend_twd": 6000,
+        "max_spend_twd": 5000,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "總量有限：每月限登錄 10,000 名",
-          "每月登錄：LINE Pay 最高 5%（每月登錄）"
+          "當月累積消費滿 5,000 元才有加碼",
+          "總量有限：每月限登錄 15,000 名",
+          "每月登錄：LINE Pay 國內消費滿 5,000 元回饋 300 元（最高 6%，每月登錄）"
         ],
-        "needs_registration": true
+        "needs_registration": true,
+        "threshold_twd": 5000,
+        "txn_rate_bp": 600
       },
       "monthly": {
         "twd": [
@@ -6376,8 +5341,8 @@
           0
         ],
         "best": [
-          50,
-          150,
+          0,
+          0,
           300
         ],
         "once": [
@@ -6395,7 +5360,366 @@
         "count": 2,
         "total": 3,
         "scenario": "best",
-        "net_rate_bp": 500
+        "net_rate_bp": 120
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "feib-happy-premium",
+      "card_name": "遠東快樂無限卡／快樂世界商務卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 8,
+        "cap_twd_max": 1500,
+        "max_spend_twd": 100000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「遠銀帳戶自扣卡費＋綁定 HAPPY+ LINE 個人化服務」：未完成時台幣滿額回饋為每 2 萬 200 元。",
+          "當月累積消費滿 20,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 20000,
+        "txn_rate_bp": 150
+      },
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          0,
+          0,
+          0
+        ],
+        "once": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "bot-greengo",
+      "card_name": "臺銀綠行卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申辦電子帳單＋臺銀帳戶自動授扣卡款」：兩項都做到國內才是 1%。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申辦電子帳單＋臺銀帳戶自動授扣卡款」：兩項都做到國內才是 1%。"
+        ],
+        "needs_registration": false
+      },
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          5,
+          15,
+          50
+        ],
+        "best": [
+          10,
+          30,
+          100
+        ],
+        "once": [
+          10,
+          30,
+          100
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "yuanta-fugui-infinite",
+      "card_name": "元大富貴無限卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-11-13",
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          6,
+          18,
+          60
+        ],
+        "best": [
+          6,
+          18,
+          60
+        ],
+        "once": [
+          6,
+          18,
+          60
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "skbank-skm",
+      "card_name": "新光 新光三越聯名卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-11-13",
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          3,
+          9,
+          30
+        ],
+        "best": [
+          3,
+          9,
+          30
+        ],
+        "once": [
+          3,
+          9,
+          30
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-woodpeckers",
+      "card_name": "玉山啄木鳥悠遊聯名卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
+      "monthly": {
+        "twd": [
+          1000,
+          3000,
+          10000
+        ],
+        "base": [
+          2,
+          6,
+          20
+        ],
+        "best": [
+          2,
+          6,
+          20
+        ],
+        "once": [
+          2,
+          6,
+          20
+        ]
       },
       "reviewed": false
     }

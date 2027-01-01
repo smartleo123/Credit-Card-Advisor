@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "telecom",
   "title_zh": "電信帳單",
   "amount_twd": 1000,
@@ -58,7 +58,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           3000,
@@ -82,7 +81,79 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "ctbc-cht",
+      "card_name": "中信 中華電信聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": 300,
+        "max_spend_twd": 15000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「中華電信帳單代扣繳」：在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": 300,
+        "max_spend_twd": 15000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「中華電信帳單代扣繳」：在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          60,
+          200,
+          300
+        ],
+        "once": [
+          60,
+          200,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "sinopac-sea-mastercard",
@@ -203,7 +274,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-23",
       "monthly": {
         "twd": [
           3000,
@@ -226,7 +296,7 @@
           450
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "fubon-open-possible",
@@ -276,7 +346,6 @@
         "threshold_twd": 5000,
         "txn_rate_bp": 350
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           3000,
@@ -300,7 +369,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "firstbank-ipass",
@@ -345,7 +414,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           3000,
@@ -369,7 +437,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ubot-green",
@@ -418,7 +486,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           3000,
@@ -442,7 +509,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "firstbank-titanium-travel",
@@ -487,7 +554,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           3000,
@@ -511,12 +577,12 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "firstbank-dual-titanium",
       "card_name": "第一銀行 雙幣鈦金商旅卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -556,7 +622,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           3000,
@@ -580,7 +645,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "bot-debit",
@@ -661,6 +726,80 @@
       },
       "tie": true,
       "reviewed": true
+    },
+    {
+      "card_id": "linebank-debit",
+      "card_name": "LINE Bank 快點卡（簽帳金融卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          15,
+          50,
+          150
+        ],
+        "best": [
+          15,
+          50,
+          150
+        ],
+        "once": [
+          15,
+          50,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "landbank-debit",
@@ -815,7 +954,7 @@
     {
       "card_id": "firstbank-glory",
       "card_name": "第一銀行 GLORY+ 世界卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -855,7 +994,75 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          12,
+          40,
+          120
+        ],
+        "best": [
+          12,
+          40,
+          120
+        ],
+        "once": [
+          12,
+          40,
+          120
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "firstbank-yixiang",
+      "card_name": "第一銀行 義享天地聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "world",
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": "world",
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": "world",
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           3000,
@@ -880,6 +1087,78 @@
       },
       "tie": true,
       "reviewed": true
+    },
+    {
+      "card_id": "firstbank-ifun",
+      "card_name": "第一銀行 i-Fun 愛玩樂卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 34,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 5,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 5000,
+        "txn_rate_bp": 50
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          9,
+          30,
+          90
+        ],
+        "best": [
+          9,
+          50,
+          150
+        ],
+        "once": [
+          9,
+          30,
+          90
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "yuanta-debit",
@@ -957,6 +1236,153 @@
       "reviewed": true
     },
     {
+      "card_id": "yuanta-world",
+      "card_name": "元大世界卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": 500,
+        "max_spend_twd": 166666,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": 500,
+        "max_spend_twd": 166666,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 100,
+        "net_rate_bp": 79,
+        "cap_twd_max": 500,
+        "max_spend_twd": 5000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "當期帳單累積消費滿 20,000 元才有加碼"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 20000,
+        "txn_rate_bp": 1000
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          9,
+          30,
+          90
+        ],
+        "best": [
+          9,
+          30,
+          500
+        ],
+        "once": [
+          9,
+          30,
+          90
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "tcb-house-loan",
+      "card_name": "合庫 愛家卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": "mortgagor",
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": "mortgagor",
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": 300,
+        "max_spend_twd": 150000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「公用事業費代扣繳」：以 VISA 御璽愛家卡設定代扣中華電信、台電、自來水、瓦斯費；沒設代扣時公用事業費不回饋。",
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": "mortgagor",
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": 300,
+        "max_spend_twd": 150000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「公用事業費代扣繳」：以 VISA 御璽愛家卡設定代扣中華電信、台電、自來水、瓦斯費；沒設代扣時公用事業費不回饋。",
+          "前提：限合庫房貸客戶"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          6,
+          20,
+          60
+        ],
+        "once": [
+          6,
+          20,
+          60
+        ]
+      },
+      "reviewed": false
+    },
+    {
       "card_id": "skbank-skm",
       "card_name": "新光 新光三越聯名卡",
       "confidence": "official_x2",
@@ -1000,6 +1426,9 @@
         "needs_registration": false
       },
       "verified_ai": "2026-11-13",
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
       "monthly": {
         "twd": [
           3000,
@@ -1022,441 +1451,6 @@
           90
         ]
       },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tcb-house-loan",
-      "card_name": "合庫 愛家卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "mortgagor",
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "mortgagor",
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 300,
-        "max_spend_twd": 150000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「公用事業費代扣繳」：以 VISA 御璽愛家卡設定代扣中華電信、台電、自來水、瓦斯費；沒設代扣時公用事業費不回饋。",
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": "mortgagor",
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 300,
-        "max_spend_twd": 150000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「公用事業費代扣繳」：以 VISA 御璽愛家卡設定代扣中華電信、台電、自來水、瓦斯費；沒設代扣時公用事業費不回饋。",
-          "前提：限合庫房貸客戶"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          6,
-          20,
-          60
-        ],
-        "once": [
-          6,
-          20,
-          60
-        ]
-      },
-      "reviewed": true
-    },
-    {
-      "card_id": "ctbc-cht",
-      "card_name": "中信 中華電信聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 300,
-        "max_spend_twd": 15000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「中華電信帳單代扣繳」：在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 300,
-        "max_spend_twd": 15000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「中華電信帳單代扣繳」：在中華電信設定以本卡定期代扣繳中華電信資費（行動、市話、HiNet 等）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          60,
-          200,
-          300
-        ],
-        "once": [
-          60,
-          200,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "linebank-debit",
-      "card_name": "LINE Bank 快點卡（簽帳金融卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          15,
-          50,
-          150
-        ],
-        "best": [
-          15,
-          50,
-          150
-        ],
-        "once": [
-          15,
-          50,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "firstbank-yixiang",
-      "card_name": "第一銀行 義享天地聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": "world",
-        "net_twd_per_1000": 4,
-        "net_rate_bp": 40,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": "world",
-        "net_twd_per_1000": 4,
-        "net_rate_bp": 40,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": "world",
-        "net_twd_per_1000": 4,
-        "net_rate_bp": 40,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          12,
-          40,
-          120
-        ],
-        "best": [
-          12,
-          40,
-          120
-        ],
-        "once": [
-          12,
-          40,
-          120
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "firstbank-ifun",
-      "card_name": "第一銀行 i-Fun 愛玩樂卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 34,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 5,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 5000,
-        "txn_rate_bp": 50
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          9,
-          30,
-          90
-        ],
-        "best": [
-          9,
-          50,
-          150
-        ],
-        "once": [
-          9,
-          30,
-          90
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "yuanta-world",
-      "card_name": "元大世界卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": 500,
-        "max_spend_twd": 166666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": 500,
-        "max_spend_twd": 166666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 100,
-        "net_rate_bp": 79,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 166666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 20,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 20000,
-        "txn_rate_bp": 1000
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          9,
-          30,
-          90
-        ],
-        "best": [
-          9,
-          30,
-          590
-        ],
-        "once": [
-          9,
-          30,
-          90
-        ]
-      },
-      "tie": true,
       "reviewed": false
     }
   ],

@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "utilities",
   "title_zh": "水電瓦斯",
   "amount_twd": 1000,
@@ -62,7 +62,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           3000,
@@ -85,7 +84,7 @@
           100
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "bot-debit",
@@ -165,6 +164,80 @@
         ]
       },
       "reviewed": true
+    },
+    {
+      "card_id": "linebank-debit",
+      "card_name": "LINE Bank 快點卡（簽帳金融卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "physical",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          3000,
+          10000,
+          30000
+        ],
+        "base": [
+          15,
+          50,
+          150
+        ],
+        "best": [
+          15,
+          50,
+          150
+        ],
+        "once": [
+          15,
+          50,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "landbank-debit",
@@ -318,7 +391,7 @@
     {
       "card_id": "tcb-house-loan",
       "card_name": "合庫 愛家卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -366,7 +439,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           3000,
@@ -389,80 +461,6 @@
           60
         ]
       },
-      "reviewed": true
-    },
-    {
-      "card_id": "linebank-debit",
-      "card_name": "LINE Bank 快點卡（簽帳金融卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "physical",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先開立 LINE Bank 帳戶；刷卡時從帳戶圈存，商店請款後扣款。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          3000,
-          10000,
-          30000
-        ],
-        "base": [
-          15,
-          50,
-          150
-        ],
-        "best": [
-          15,
-          50,
-          150
-        ],
-        "once": [
-          15,
-          50,
-          150
-        ]
-      },
-      "tie": true,
       "reviewed": false
     }
   ],

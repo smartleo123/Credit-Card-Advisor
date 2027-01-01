@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "wallets": [
     {
       "id": "physical",
@@ -21,55 +21,8 @@
       "official_url": "https://pay.line.me/portal/tw/main",
       "promo_index": "https://pay.line.me/portal/tw/about/promotions",
       "cross_border": [],
-      "notes_zh": "綁定信用卡付款時，多數銀行以帳單商店名稱「連加*」「LINE Pay」等判定；外送或叫車 App 內建的 LINE Pay 結帳，常被銀行排除在加碼之外。 LINE Pay 官網活動頁（瀏覽器存檔 2026-10-19）只有一張卡片連到只在手機 LINE 打開的活動清單，第四季自營活動的完整清單網頁上看不到（app-only，無法查證）。本站只收單一活動頁讀得到、又有第二來源的活動。",
-      "own_rewards": [
-        {
-          "id": "lpm-transit",
-          "label_zh": "LINE Pay Money 乘車碼 前 10 趟 10%＋滿 30 趟再 20%",
-          "funding": [
-            "balance"
-          ],
-          "reward_zh": "LINE POINTS",
-          "rate_bp": 3000,
-          "max_rate": true,
-          "unit_zh": "每月趟數",
-          "conditions_zh": "限 LINE Pay Money 帳戶（不是綁信用卡）用乘車碼；30 趟都要實付大於 0 元。要先在 LINE Pay 設定裡同意「行銷資訊提供政策」。適用範圍照官方活動頁：台北捷運（棕、橘、紅、藍、綠線）、新北捷運環狀線、台北市聯營公車、新北市區公車，2026/11/1 起加入基隆市公車；貓空纜車、三鶯線、淡水輕軌、安坑輕軌不適用。",
-          "valid_from": "2026-10-01",
-          "valid_to": "2026-12-31",
-          "requires_registration": false,
-          "quota_zh": "每月前 10 趟、每筆最多 5 點；滿 30 趟的 20% 每月最多 200 點；每月總回饋量有限（前 10 趟 70 萬點、滿 30 趟 80 萬點），發完為止",
-          "confidence": "official_only",
-          "source_ids": [
-            "src-linepaymoney-transit-q4",
-            "src-linepaymoney-transit-r12"
-          ],
-          "corroborating_source_ids": [],
-          "verified_at": "2026-11-13"
-        },
-        {
-          "id": "lp-poya-wed",
-          "label_zh": "寶雅門市 每週三 單筆滿 650 元 3%",
-          "funding": [
-            "balance",
-            "card"
-          ],
-          "reward_zh": "LINE POINTS",
-          "rate_bp": 300,
-          "unit_zh": "每筆交易",
-          "conditions_zh": "限寶雅實體獨立門市、LINE Pay 條碼付款（綁定的信用卡、簽帳金融卡或 LINE Pay Money）；要先在 LINE Pay 設定裡同意「行銷資訊提供政策」。點數與優惠券折抵的金額不算。",
-          "valid_from": "2026-10-07",
-          "valid_to": "2026-12-30",
-          "requires_registration": false,
-          "confidence": "official_only",
-          "source_ids": [
-            "src-linepay-poya-q4"
-          ],
-          "corroborating_source_ids": [
-            "src-poya-linepay-q4"
-          ],
-          "verified_at": "2026-10-30"
-        }
-      ]
+      "notes_zh": "綁定信用卡付款時，多數銀行以帳單商店名稱「連加*」「LINE Pay」等判定；外送或叫車 App 內建的 LINE Pay 結帳，常被銀行排除在加碼之外。 LINE Pay 官網活動頁（瀏覽器存檔 2026-10-19）只有一張卡片連到只在手機 LINE 打開的活動清單，自營活動的完整清單網頁上看不到，只在手機裡能看。本站只收單一活動頁讀得到、又有第二來源的活動。",
+      "own_rewards": []
     },
     {
       "id": "jkopay",
@@ -116,7 +69,7 @@
           "reward_zh": "街口幣",
           "rate_bp": 3000,
           "unit_zh": "每筆交易",
-          "conditions_zh": "所有會員都可在每月 1–5 號先到活動頁登記，再於當月 5 號 10:00–23:59 到適用通路消費，單筆實付須滿 100 元。可在網購、便利商店、百貨、量販店等地使用；生活繳費、車道服務、高速公路休息站、機場、百貨館內門市及星巴克隨行卡儲值不適用。官方本次活動頁未寫明限定哪種付款來源。金牌以上會員另有其他加碼，本項只列基本會員日回饋。",
+          "conditions_zh": "所有會員都可在每月 1–5 號先到活動頁登記，再於當月 5 號 10:00–23:59 到適用通路消費，單筆實付須滿 100 元。可在網購、便利商店、百貨、量販店等地使用；生活繳費、車道服務、高速公路休息站、機場、百貨館內門市及星巴克隨行卡儲值不適用。每人每週限回饋一次。官方本次活動頁未寫明限定哪種付款來源。金牌以上會員另有其他加碼，本項只列基本會員日回饋。",
           "valid_from": "2027-01-01",
           "valid_to": "2027-06-05",
           "requires_registration": true,
@@ -129,48 +82,6 @@
           "verified_at": "2026-12-29"
         },
         {
-          "id": "jko-bill-hncb",
-          "label_zh": "繳費 用華南銀行帳戶付款 10%",
-          "funding": [
-            "bank_account"
-          ],
-          "reward_zh": "街口幣",
-          "rate_bp": 1000,
-          "unit_zh": "每筆繳費",
-          "conditions_zh": "限街口 App 繳費、華南銀行帳戶扣款。可繳水電瓦斯、中華電信與台灣大電信、路邊停車、有線電視、保費、醫療費、地方稅、綜所稅、臺北市學雜費等；罰鍰、北市以外學雜費、國民年金、健保費不算。要先在活動頁登記（官方頁存檔）。",
-          "valid_from": "2026-10-06",
-          "valid_to": "2026-12-31",
-          "requires_registration": true,
-          "quota_zh": "單筆最多 30 元，每人每月最多 200 元",
-          "confidence": "official_only",
-          "source_ids": [
-            "src-jko-ebill-browser"
-          ],
-          "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
-        },
-        {
-          "id": "jko-bill-coupon",
-          "label_zh": "當月繳費滿 1,000 元 送 20 元 7-ELEVEN 街口券（2%）",
-          "funding": [
-            "any"
-          ],
-          "reward_zh": "街口券（限 7-ELEVEN 折抵）",
-          "rate_bp": 200,
-          "unit_zh": "每月繳費累計",
-          "conditions_zh": "要手動領券；所有付款工具合併計算。",
-          "valid_from": "2026-07-01",
-          "valid_to": "2026-12-31",
-          "requires_registration": true,
-          "quota_zh": "每人每月一張 20 元券；每月限量 55,000 名；10–11 月領的券用到 12/31",
-          "confidence": "official_only",
-          "source_ids": [
-            "src-jko-ebill-browser"
-          ],
-          "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
-        },
-        {
           "id": "jko-bill-jielicun",
           "label_zh": "街利存新戶 繳費筆筆 3%",
           "funding": [
@@ -179,7 +90,7 @@
           "reward_zh": "街口幣",
           "rate_bp": 300,
           "unit_zh": "每筆繳費",
-          "conditions_zh": "限街利存新戶、用街利存帳戶付款繳費。",
+          "conditions_zh": "限街利存新戶（用街口的指定連結新開 Richart 帳戶和街利存帳戶，並首次登入 Richart APP），用街利存帳戶付款繳費。2027/1/1 查官網，活動還在。",
           "valid_from": "2026-07-01",
           "valid_to": "2027-03-31",
           "requires_registration": false,
@@ -201,7 +112,7 @@
       "official_url": "https://www.pxpayplus.com/",
       "promo_index": null,
       "cross_border": [],
-      "notes_zh": "全支付自己的第四季活動（新聞報導的火鍋季 12%、55688 10%、foodpanda 1%＋週五 4% 等）在官網、最新消息與活動頁都讀不到：官網活動頁存檔只剩 2022 年舊活動，個別活動頁只在 App 或 JavaScript 載入（app-only，無法查證），所以本站沒有收錄。經濟日報 10/5 的報導（標示全支付提供）可當線索。"
+      "notes_zh": "全支付自己的活動多半只在 App 裡顯示，網頁讀不到完整條件，所以本站沒有收錄。"
     },
     {
       "id": "pluspay",
@@ -211,7 +122,7 @@
       "official_url": "https://www.pluspay.com.tw/",
       "promo_index": "https://www.pluspay.com.tw/News/activity",
       "cross_border": [],
-      "notes_zh": "第四季官方活動頁（瀏覽器存檔）讀得到；全盈帳戶付款的一般回饋與第四季乘車碼活動，官網都沒有顯示。會員日（每月 1 號）是全家隨買跨店取的商品優惠，不是 % 回饋，未收錄。",
+      "notes_zh": "下面列的自有回饋是 2026 年第四季的活動，都在 2026/12/31 結束；2027/1/1 官網連不上，2027 年第一季有沒有新活動還沒確認。會員日（每月 1 號）是全家隨買跨店取的商品優惠，不是 % 回饋，未收錄。",
       "own_rewards": [
         {
           "id": "pp-q4-select",
@@ -366,73 +277,25 @@
         },
         {
           "id": "ew-friday",
-          "label_zh": "週五會員日 每筆 2%",
+          "label_zh": "週五會員日 單筆滿 100 元 2%",
           "funding": [
             "balance",
-            "bank_account",
-            "card"
+            "bank_account"
           ],
           "reward_zh": "悠遊付回饋金",
           "rate_bp": 200,
           "unit_zh": "每週五每筆交易",
-          "conditions_zh": "錢包、銀行帳戶或綁定信用卡扣款都算，可再疊月級挑戰（官方寫最高合計 5%）。儲值、轉帳、提領、菸品、基金等不算；繳地方稅在 10/30–11/27 不算。第一銀行帳戶加碼另列一項。悠遊付網站版（瀏覽器存檔）與悠遊卡公司網站內容一致；找不到同一期（10/2–12/25）的第二來源，所以仍標 official_only。",
-          "valid_from": "2026-10-02",
-          "valid_to": "2026-12-25",
+          "conditions_zh": "2027/1/1–3/26 的每週五，單筆滿 100 元享 2%，可再疊月級挑戰（官方寫最高合計 5%）。活動內容寫錢包、綁定銀行帳戶或綁定信用卡都算，注意事項卻只寫錢包與綁定銀行帳戶，本站只列錢包與銀行帳戶。儲值、轉帳、提領、菸品、基金等不算；3/26 繳地方稅不算。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-26",
           "requires_registration": false,
-          "quota_zh": "每週五每戶上限 100 元",
+          "quota_zh": "每週五每戶上限 100 元；每日回饋總額 50 萬元，先扣款先得",
           "confidence": "official_only",
           "source_ids": [
-            "src-easycard-friday-q4",
-            "src-easywallet-friday-browser"
+            "src-easywallet-friday-2027q1"
           ],
           "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
-        },
-        {
-          "id": "ew-firstbank-friday",
-          "label_zh": "週五 綁第一銀行帳戶 單筆滿 100 元 加碼 5%",
-          "funding": [
-            "bank_account"
-          ],
-          "reward_zh": "悠遊付回饋金",
-          "rate_bp": 500,
-          "unit_zh": "每週五每筆交易",
-          "conditions_zh": "用悠遊付綁定第一銀行新臺幣存款帳戶（含 iLEO 數位帳戶）直接扣款；可和週五 2% 疊加。",
-          "valid_from": "2026-10-02",
-          "valid_to": "2026-12-25",
-          "requires_registration": false,
-          "quota_zh": "每人每週五最多 20 元；每週五總額 2 萬元、活動總額 26 萬元",
-          "confidence": "official_x2",
-          "source_ids": [
-            "src-easywallet-friday-browser",
-            "src-easycard-friday-q4"
-          ],
-          "corroborating_source_ids": [
-            "src-easycard-firstbank-friday-r12"
-          ],
-          "verified_at": "2026-11-13"
-        },
-        {
-          "id": "ew-ride-q4",
-          "label_zh": "雙北捷運公車 單月 11／21／30 趟送回饋券",
-          "funding": [
-            "balance",
-            "bank_account",
-            "card"
-          ],
-          "reward_zh": "悠遊付現金回饋券（20＋30＋50 元）",
-          "unit_zh": "每月累計趟數",
-          "conditions_zh": "用悠遊付乘車碼或嗶乘車搭台北捷運（不含貓纜）、新北環狀線、雙北聯營公車；0 元扣款不計趟數。券有最低消費（滿 50／100／200 元）。可同享北捷常客與轉乘優惠。",
-          "valid_from": "2026-10-01",
-          "valid_to": "2026-11-30",
-          "requires_registration": false,
-          "quota_zh": "20 元券限量 3 萬份、30 元券 1.5 萬份；券須在次月 10 日前用掉",
-          "confidence": "official_only",
-          "source_ids": [
-            "src-easycard-ride-q4"
-          ],
-          "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
+          "verified_at": "2026-12-31"
         },
         {
           "id": "ew-ride-dec2026",
@@ -488,18 +351,17 @@
           "reward_zh": "OPENPOINT",
           "rate_bp": 700,
           "unit_zh": "週日單筆滿 200 元",
-          "conditions_zh": "限 icash Pay 帳戶直接扣款或連結銀行帳戶付款，綁信用卡不算；全通路適用。官網兩期活動總覽寫法一致，但沒找到官方以外的來源。",
-          "valid_from": "2026-07-01",
-          "valid_to": "2026-12-31",
+          "conditions_zh": "2027/1/1–3/31 的每週日，限 icash Pay 帳戶餘額或連結銀行帳戶付款，單筆滿 200 元享 7%。全通路適用；自動加值、代收代售不算。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
           "requires_registration": false,
-          "quota_zh": "每戶每月上限 200 點",
+          "quota_zh": "每戶每月上限 150 點，每月總贈點上限 100 萬點",
           "confidence": "official_only",
           "source_ids": [
-            "src-icash-promo-2540",
-            "src-icash-promo-2481"
+            "src-icash-sunday-2027q1"
           ],
           "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
+          "verified_at": "2026-12-31"
         },
         {
           "id": "icash-taiya-25",
@@ -511,39 +373,17 @@
           "reward_zh": "OPENPOINT",
           "rate_bp": 250,
           "unit_zh": "每筆不限金額",
-          "conditions_zh": "限台亞人工加油島；要先完成 icash Pay 註冊並連結指定銀行帳戶。",
-          "valid_from": "2026-10-01",
-          "valid_to": "2026-12-31",
+          "conditions_zh": "2027/1/1–3/31，限台亞人工加油島用 icash Pay 支付，筆筆 2.5%。要先完成 icash Pay 註冊並連結指定銀行帳戶。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
           "requires_registration": false,
-          "quota_zh": "每戶每月上限 100 點，活動總量 50 萬點",
+          "quota_zh": "每戶每月上限 100 點，活動總量 10 萬點",
           "confidence": "official_only",
           "source_ids": [
-            "src-icash-taiya-2527",
-            "src-icash-promo-2540"
+            "src-icash-taiya-2027q1"
           ],
           "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
-        },
-        {
-          "id": "icash-transit-30",
-          "label_zh": "乘車碼用點數折抵車資 再回 30%",
-          "funding": [
-            "balance"
-          ],
-          "reward_zh": "OPENPOINT",
-          "rate_bp": 3000,
-          "unit_zh": "以點數折抵的金額計",
-          "conditions_zh": "只針對「用 OPENPOINT 折抵」的那部分車資回 30%（例：車資 40 元、折抵 30 點 → 回 9 點）；限 icash Pay 帳戶餘額付款。",
-          "valid_from": "2026-10-01",
-          "valid_to": "2026-12-31",
-          "requires_registration": false,
-          "quota_zh": "每戶每月上限 100 點，活動總量 30 萬點",
-          "confidence": "official_only",
-          "source_ids": [
-            "src-icash-transit-2544"
-          ],
-          "corroborating_source_ids": [],
-          "verified_at": "2026-10-19"
+          "verified_at": "2026-12-31"
         }
       ]
     },

@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "premium",
   "title_zh": "頂級卡（貴賓室）",
   "amount_twd": 1000,
@@ -64,7 +64,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -87,7 +86,7 @@
           280
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "taishin-everrich-infinite",
@@ -207,7 +206,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -231,7 +229,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "fubon-imperial",
@@ -284,7 +282,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -308,18 +305,18 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
-      "card_id": "yuanta-fugui-infinite",
-      "card_name": "元大富貴無限卡",
+      "card_id": "chb-mc-world",
+      "card_name": "彰銀 MasterCard 世界卡",
       "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -331,8 +328,8 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -344,8 +341,8 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -353,7 +350,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -361,22 +357,22 @@
           30000
         ],
         "base": [
-          30,
-          90,
-          180
+          40,
+          120,
+          240
         ],
         "best": [
-          30,
-          90,
-          180
+          40,
+          120,
+          240
         ],
         "once": [
-          30,
-          90,
-          180
+          40,
+          120,
+          240
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "taishin-benz-infinite",
@@ -456,7 +452,7 @@
     {
       "card_id": "taishin-wealth-infinite",
       "card_name": "台新財富無限卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
@@ -496,7 +492,7 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "verified_ai": "2027-01-01",
       "monthly": {
         "twd": [
           5000,
@@ -570,7 +566,6 @@
         "threshold_twd": 20000,
         "txn_rate_bp": 150
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -593,18 +588,18 @@
           0
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
-      "card_id": "chb-mc-world",
-      "card_name": "彰銀 MasterCard 世界卡",
-      "confidence": "official_x2",
+      "card_id": "yuanta-fugui-infinite",
+      "card_name": "元大富貴無限卡",
+      "confidence": "official_only",
       "basic": {
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -616,8 +611,8 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -629,8 +624,8 @@
         "method": "physical",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -638,6 +633,10 @@
         "requirements": [],
         "needs_registration": false
       },
+      "verified_ai": "2026-11-13",
+      "expired": true,
+      "expired_on": "2026-12-31",
+      "expired_zh": "已過期，等待新方案中",
       "monthly": {
         "twd": [
           5000,
@@ -645,19 +644,19 @@
           30000
         ],
         "base": [
-          40,
-          120,
-          240
+          30,
+          90,
+          180
         ],
         "best": [
-          40,
-          120,
-          240
+          30,
+          90,
+          180
         ],
         "once": [
-          40,
-          120,
-          240
+          30,
+          90,
+          180
         ]
       },
       "reviewed": false

@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "issuers": [
     {
       "id": "bank-bok",
@@ -314,7 +314,7 @@
           "applies_to": [
             "credit"
           ],
-          "source_id": "src-ctbc-nofeedback-2026",
+          "source_id": "src-ctbc-nofeedback-2027",
           "exclusions": [
             {
               "id": "x-tuition",
@@ -322,7 +322,7 @@
               "category_ids": [
                 "tuition"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "學費、稅款、社區管理費"
             },
             {
@@ -331,7 +331,7 @@
               "category_ids": [
                 "tax"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "稅款、社區管理費、違規罰緩、政府規費"
             },
             {
@@ -340,7 +340,7 @@
               "category_ids": [
                 "utilities"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "公用事業費用代扣繳"
             },
             {
@@ -349,7 +349,7 @@
               "category_ids": [
                 "medical"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "公務機關及公立 醫療機構之相關費用"
             },
             {
@@ -358,7 +358,7 @@
               "category_ids": [
                 "street_parking"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "縣市路邊停車費"
             },
             {
@@ -367,14 +367,14 @@
               "category_ids": [
                 "stored_value"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "儲值卡、儲值金(含自動儲值)"
             },
             {
               "id": "x-micro",
               "label_zh": "聯合信用卡處理中心小額支付平台",
               "micropay": true,
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "聯合信用卡處理中心小額支付平台等"
             },
             {
@@ -385,7 +385,7 @@
                 "cht-bill",
                 "taiwanmobile-bill"
               ],
-              "source_id": "src-ctbc-nofeedback-2026",
+              "source_id": "src-ctbc-nofeedback-2027",
               "quote": "電信費用(含實體刷卡、網際網路、行動支付 APP、約定扣繳等各型態繳費方式)"
             }
           ]
@@ -1380,7 +1380,7 @@
           "applies_to": [
             "credit"
           ],
-          "source_id": "src-sinopac-general-def-2026h2-r14",
+          "source_id": "src-sinopac-general-def-2027h1-20261223",
           "exclusions": [
             {
               "id": "x-util",
@@ -1388,7 +1388,7 @@
               "category_ids": [
                 "utilities"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "公共事業費用"
             },
             {
@@ -1397,7 +1397,7 @@
               "category_ids": [
                 "stored_value"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "信用卡自動儲值金"
             },
             {
@@ -1406,7 +1406,7 @@
               "category_ids": [
                 "tax"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "稅款、公路養管費（原汽燃費）"
             },
             {
@@ -1415,7 +1415,7 @@
               "category_ids": [
                 "medical"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "稅款、公路養管費（原汽燃費）、醫療費、學費、規費、罰款"
             },
             {
@@ -1424,7 +1424,7 @@
               "category_ids": [
                 "tuition"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "稅款、公路養管費（原汽燃費）、醫療費、學費、規費、罰款"
             },
             {
@@ -1435,14 +1435,14 @@
                 "cht-bill",
                 "taiwanmobile-bill"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "透過各繳費及支付平台（舉例說明：有無繳納手續費之 i 繳費"
             },
             {
               "id": "x-micro",
               "label_zh": "聯合信用卡處理中心小額支付平台特約商店",
               "micropay": true,
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "透過「聯合信用卡處理中心」提供之小額支付平台特約商店"
             },
             {
@@ -1451,7 +1451,7 @@
               "category_ids": [
                 "parking"
               ],
-              "source_id": "src-sinopac-general-def-2026h2-r14",
+              "source_id": "src-sinopac-general-def-2027h1-20261223",
               "quote": "停車場等各型態付款之消費、 eTag 自動儲值、 eTag 智慧停車費用"
             }
           ]

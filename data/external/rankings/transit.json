@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "transit",
   "title_zh": "交通（捷運、公車、悠遊卡與一卡通自動加值）",
   "amount_twd": 1000,
@@ -66,6 +66,7 @@
         ],
         "needs_registration": false
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           1000,
@@ -99,7 +100,7 @@
         "scenario": "best",
         "net_rate_bp": 500
       },
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "promo_ids": []

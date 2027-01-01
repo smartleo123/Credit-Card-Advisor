@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "slug": "google-pay",
   "title_zh": "Google Pay",
   "amount_twd": 1000,
@@ -15,6 +15,322 @@
   "default_sort": "once",
   "ranking_sort_zh": "每張卡有三個數字：basic＝不用做任何事（基本條件：最低等級、不登錄、不做任務、不設薪轉、不算月消費門檻）；once＝做一次就好（同 basic，但活動登錄、只做一次的任務算做完；限量、月消費門檻、每月任務仍不算，once.requirements 列出要做的事）；best＝最佳情況（最高等級、登錄與條件全部達成，best.requirements 列出需要的條件）。陣列預設依 once.net_twd_per_1000 由高到低排序（沒有 once 時用 basic）；有 monthly 的排行改依 monthly.once 的中間檔位（monthly_twd[1]）月回饋排序，差距小於該檔金額 0.05%（以該組第一名為準）標為並列（tie＝true），並列只是標籤、不改次序（只有數字完全相等時才依序再比 basic、best、卡名；expired＝true 的已過期項目一律排在最後）。best 有 threshold_twd 時，表示這個最佳情況要當月或當期帳單累積刷滿 threshold_twd 元才拿得到：best.net_rate_bp 是「刷到門檻那麼多、總共拿多少」的回饋率（這一筆照最佳情況算，為了達到門檻另外要刷的金額照 basic 的回饋率算，加起來除以 threshold_twd），txn_rate_bp 是只看這一筆的回饋率，net_twd_per_1000 仍是這一筆的回饋金額。monthly.best 在小於 threshold_twd 的檔位，光靠這個通路刷不到門檻，數字改用 monthly.once 的同一檔位（沒有 once 用 basic）；大於等於門檻的檔位照原本算。better_at 是同一類別裡回饋比較高的其他商店（例：超商排行用 7-ELEVEN、全家裡比較低的那家排名，萊爾富比較高就寫在這裡），只是附註，不影響名次。only_at 出現時，表示該欄（scenario）的 net_rate_bp 只有 merchant_names 這幾家商店拿得到（最多列 3 家，count＝拿得到的家數，total＝這個類別收錄的商店數），其他商店拿不到這個數字；只有依類別排的排行會有這個欄位，類別內每家商店都拿得到時不會出現。reviewed＝true 是照官網原文二次核對過（90 天內、來源沒有出入）的卡，排在前面、有名次；reviewed＝false 是還沒二次核對的卡，排在後面、沒有名次（各自依上面的規則排序；免年費、活動、期間這類清單不分前後）；有卡回饋大於 0 時，回饋是 0 的卡不列入（免年費清單、以及有 better_at 的卡除外）。",
   "entries": [
+    {
+      "card_id": "taishin-richart",
+      "card_name": "台新 Richart 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level1",
+        "net_twd_per_1000": 13,
+        "net_rate_bp": 130,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          65,
+          195,
+          390
+        ],
+        "best": [
+          165,
+          495,
+          990
+        ],
+        "once": [
+          165,
+          495,
+          990
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "taishin-familymart-richart",
+      "card_name": "台新 全家Richart 聯名卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level1",
+        "net_twd_per_1000": 13,
+        "net_rate_bp": 130,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": "dining",
+        "tier": "level2",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用。Chill刷 3.3%～10%、Pay著刷 3.8% 或 2.3%、其他方案 3.3%、假日刷 2%。",
+          "今天切到「好饗刷」方案",
+          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          65,
+          195,
+          390
+        ],
+        "best": [
+          165,
+          495,
+          990
+        ],
+        "once": [
+          165,
+          495,
+          990
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "cathay-cube",
+      "card_name": "國泰世華 CUBE 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": "dining_shopping",
+        "tier": "level1",
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 1」：持有 CUBE 正卡即是。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": "dining_shopping",
+        "tier": "level2",
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 2」：用 CUBE App 繳本人 CUBE 卡費，或申請以本人國泰世華帳戶自動扣繳卡費，次月升級。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": "dining_shopping",
+        "tier": "level3",
+        "net_twd_per_1000": 33,
+        "net_rate_bp": 330,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「Level 3」：成為國泰世華財富管理貴賓，次月升級。",
+          "今天切到「樂饗購」方案",
+          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          100,
+          300,
+          600
+        ],
+        "best": [
+          165,
+          495,
+          990
+        ],
+        "once": [
+          150,
+          450,
+          900
+        ]
+      },
+      "reviewed": true
+    },
+    {
+      "card_id": "chb-my-cash",
+      "card_name": "彰銀鈦金商旅卡（My樂現金回饋卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 25,
+        "net_rate_bp": 250,
+        "cap_twd_max": 400,
+        "max_spend_twd": 20000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。2027 年起還要先綁定彰銀 LINE 個人化服務並開啟「訂閱我的通知-信用卡」。",
+          "需完成「綁定彰銀 LINE 個人化服務」：2027 年起，綁定彰銀 LINE 個人化服務並開啟「訂閱我的通知-信用卡」，才有指定通路加碼。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 30,
+        "net_rate_bp": 300,
+        "cap_twd_max": 500,
+        "max_spend_twd": 20000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。2027 年起還要先綁定彰銀 LINE 個人化服務並開啟「訂閱我的通知-信用卡」。",
+          "需完成「綁定彰銀 LINE 個人化服務」：2027 年起，綁定彰銀 LINE 個人化服務並開啟「訂閱我的通知-信用卡」，才有指定通路加碼。",
+          "需完成「數位存款月平均 2 萬」：正卡人開立彰銀數位存款帳戶，當月臺／外幣活期存款月平均餘額達 20,000 元。2027 年起還要先綁定彰銀 LINE 個人化服務並開啟「訂閱我的通知-信用卡」。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          150,
+          450,
+          650
+        ],
+        "once": [
+          125,
+          375,
+          550
+        ]
+      },
+      "reviewed": false
+    },
     {
       "card_id": "mega-bt21",
       "card_name": "兆豐 宇宙明星BT21信用卡",
@@ -64,7 +380,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -87,88 +402,7 @@
           500
         ]
       },
-      "reviewed": true
-    },
-    {
-      "card_id": "cathay-cube",
-      "card_name": "國泰世華 CUBE 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": "dining_shopping",
-        "tier": "level1",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：持有 CUBE 正卡即是。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": "dining_shopping",
-        "tier": "level1",
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：持有 CUBE 正卡即是。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": "dining_shopping",
-        "tier": "level3",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 3」：成為國泰世華財富管理貴賓，次月升級。",
-          "今天切到「樂饗購」方案",
-          "前提：消費當天（以授權日為準）要先在 CUBE App 切到對應方案；每位正卡人每天只能切一次，附卡跟著正卡的設定。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          100,
-          300,
-          600
-        ],
-        "best": [
-          165,
-          495,
-          990
-        ],
-        "once": [
-          100,
-          300,
-          600
-        ]
-      },
-      "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "dbs-eco-plus",
@@ -213,7 +447,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -237,7 +470,79 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-jiho",
+      "card_name": "聯邦 吉鶴卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+        ],
+        "needs_registration": true
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          100,
+          300,
+          600
+        ],
+        "once": [
+          100,
+          300,
+          600
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "firstbank-ileo",
@@ -288,7 +593,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -311,6 +615,158 @@
           350
         ]
       },
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-traveler",
+      "card_name": "玉山公務人員國民旅遊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「玉山帳戶自動扣繳」：設定玉山銀行帳戶自動扣繳信用卡費。",
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 12,
+        "net_rate_bp": 120,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「玉山帳戶自動扣繳」：設定玉山銀行帳戶自動扣繳信用卡費。",
+          "前提：限公務人員"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          60,
+          180,
+          360
+        ],
+        "once": [
+          60,
+          180,
+          360
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-dawho",
+      "card_name": "永豐 DAWHO 現金回饋信用卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "dada",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "dada",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "plus",
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 500,
+        "cap_twd_max": 1000,
+        "max_spend_twd": 25000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「大戶Plus」：當月平均財富 100 萬元以上，且（單筆台幣換外幣 5,000 元以上，或以永豐金證券交割帳戶完成台股交易）。",
+          "需完成「指定任務」：設定 DAWHO 帳戶自動扣繳信用卡款並扣款成功，且使用電子或行動帳單並取消實體帳單；兩項都要達成。",
+          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          250,
+          750,
+          1300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
       "reviewed": true
     },
     {
@@ -356,7 +812,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -380,7 +835,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ctbc-linepay",
@@ -425,7 +880,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -449,7 +903,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ctbc-uniopen",
@@ -500,7 +954,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -524,7 +977,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "fubon-costco",
@@ -569,7 +1022,7 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "verified_ai": "2027-01-01",
       "monthly": {
         "twd": [
           5000,
@@ -644,7 +1097,144 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-55688",
+      "card_name": "永豐 55688 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "sinopac-dual-currency",
+      "card_name": "永豐 幣倍卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
       "monthly": {
         "twd": [
           5000,
@@ -713,7 +1303,7 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -782,7 +1372,7 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -857,7 +1447,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -881,7 +1470,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "firstbank-ipass",
@@ -926,7 +1515,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -950,7 +1538,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ubot-linebank",
@@ -1070,7 +1658,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           5000,
@@ -1094,76 +1681,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-jiho",
-      "card_name": "聯邦 吉鶴卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ubot-laidian",
@@ -1214,7 +1732,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -1238,85 +1755,12 @@
         ]
       },
       "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "fubon-open-possible",
-      "card_name": "富邦台灣大哥大 Open Possible 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「富邦帳戶自動扣繳卡費」：未設定時一般消費降為 0.5%。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「富邦帳戶自動扣繳卡費」：未設定時一般消費降為 0.5%。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ubot-mcard",
       "card_name": "聯邦 M 卡",
-      "confidence": "official_only",
+      "confidence": "official_x2",
       "basic": {
         "method": "google_pay",
         "plan": null,
@@ -1360,7 +1804,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           5000,
@@ -1384,7 +1827,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "esun-pi",
@@ -1426,7 +1869,7 @@
         "plan": null,
         "tier": null,
         "net_twd_per_1000": 30,
-        "net_rate_bp": 39,
+        "net_rate_bp": 100,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": true,
@@ -1437,11 +1880,8 @@
           "前提：須註冊並綁定 Pi 拍錢包 App（身分資料相符），綁卡成功並申請帳單 e 化才有 P 幣回饋。",
           "登錄：月累積 3 萬元以上加碼"
         ],
-        "needs_registration": true,
-        "threshold_twd": 30000,
-        "txn_rate_bp": 300
+        "needs_registration": true
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -1454,8 +1894,8 @@
           90
         ],
         "best": [
-          50,
           150,
+          450,
           900
         ],
         "once": [
@@ -1465,11 +1905,11 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
-      "card_id": "esun-ubear",
-      "card_name": "玉山 U Bear 信用卡",
+      "card_id": "sinopac-sport",
+      "card_name": "永豐 SPORT 卡",
       "confidence": "official_only",
       "basic": {
         "method": "google_pay",
@@ -1481,7 +1921,9 @@
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [],
+        "requirements": [
+          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
+        ],
         "needs_registration": false
       },
       "once": {
@@ -1495,7 +1937,9 @@
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需完成「帳單 e 化＋自動扣繳」：綁定帳單 e 化並申請玉山臺幣帳戶自動扣繳卡費，各給 0.5%。"
+          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
+          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
+          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
         ],
         "needs_registration": false
       },
@@ -1503,18 +1947,21 @@
         "method": "google_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
+        "net_twd_per_1000": 50,
+        "net_rate_bp": 500,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需完成「帳單 e 化＋自動扣繳」：綁定帳單 e 化並申請玉山臺幣帳戶自動扣繳卡費，各給 0.5%。"
+          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
+          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
+          "需完成「運動目標 + 自動扣繳」：當月在大咖 DACARD App 累積 10,000 大卡或 Apple Watch 圓滿畫圈 10 次，並在回饋前設定永豐或京城帳戶自動扣繳。",
+          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -1527,9 +1974,9 @@
           0
         ],
         "best": [
-          50,
-          150,
-          300
+          250,
+          750,
+          1500
         ],
         "once": [
           50,
@@ -1579,6 +2026,67 @@
         "method": "google_pay",
         "plan": null,
         "tier": null,
+        "net_twd_per_1000": 40,
+        "net_rate_bp": 100,
+        "cap_twd_max": 300,
+        "max_spend_twd": 10000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。",
+          "當月累積消費滿 5,000 元才有加碼",
+          "前提：百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。",
+          "每月登錄：國內餐飲加碼 3%（當月滿 5,000 元、每月領取）"
+        ],
+        "needs_registration": true
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          200,
+          450,
+          600
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "ctbc-foodpanda",
+      "card_name": "中信 foodpanda 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
         "net_twd_per_1000": 10,
         "net_rate_bp": 100,
         "cap_twd_max": null,
@@ -1586,12 +2094,25 @@
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山臺幣帳戶自動扣繳卡費，一般消費才從 0.3% 提高到 1%。",
-          "前提：百大指定消費加碼分三種方案，在玉山 Wallet 切換；整個月的加碼看「當月最後一天」用的是哪個方案。"
+          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-13",
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
+        ],
+        "needs_registration": false
+      },
       "monthly": {
         "twd": [
           5000,
@@ -1615,7 +2136,79 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-ubear",
+      "card_name": "玉山 U Bear 信用卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化＋自動扣繳」：綁定帳單 e 化並申請玉山臺幣帳戶自動扣繳卡費，各給 0.5%。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化＋自動扣繳」：綁定帳單 e 化並申請玉山臺幣帳戶自動扣繳卡費，各給 0.5%。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "ubot-green",
@@ -1664,7 +2257,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           5000,
@@ -1688,7 +2280,152 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "chb-my-shopping",
+      "card_name": "彰銀鈦金商旅卡（My購卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          40,
+          120,
+          240
+        ],
+        "best": [
+          40,
+          120,
+          240
+        ],
+        "once": [
+          40,
+          120,
+          240
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-infinite",
+      "card_name": "聯邦 無限卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 8,
+        "net_rate_bp": 80,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 81,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "當月累積消費滿 25,000 元才有加碼",
+          "前提：年收入 NT$200 萬以上"
+        ],
+        "needs_registration": false,
+        "threshold_twd": 25000,
+        "txn_rate_bp": 100
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          40,
+          120,
+          240
+        ],
+        "best": [
+          40,
+          120,
+          300
+        ],
+        "once": [
+          40,
+          120,
+          240
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "kgi-more-buy",
@@ -1738,7 +2475,6 @@
         "threshold_twd": 3000,
         "txn_rate_bp": 400
       },
-      "verified_ai": "2026-11-13",
       "monthly": {
         "twd": [
           5000,
@@ -1762,7 +2498,75 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-braille",
+      "card_name": "永豐點字金融信用卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6.66,
+        "net_rate_bp": 67,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6.66,
+        "net_rate_bp": 67,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6.66,
+        "net_rate_bp": 67,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          33.3,
+          99.9,
+          199.8
+        ],
+        "best": [
+          33.3,
+          99.9,
+          199.8
+        ],
+        "once": [
+          33.3,
+          99.9,
+          199.8
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "sinopac-sea-mastercard",
@@ -1840,77 +2644,8 @@
       "reviewed": true
     },
     {
-      "card_id": "firstbank-titanium-travel",
-      "card_name": "第一銀行 鈦金商旅卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          30,
-          90,
-          180
-        ],
-        "best": [
-          30,
-          90,
-          180
-        ],
-        "once": [
-          30,
-          90,
-          180
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "firstbank-dual-titanium",
-      "card_name": "第一銀行 雙幣鈦金商旅卡",
+      "card_id": "tbb-visa-infinite",
+      "card_name": "臺企 福企無限卡",
       "confidence": "official_x2",
       "basic": {
         "method": "google_pay",
@@ -1951,7 +2686,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           5000,
@@ -1967,6 +2701,82 @@
           30,
           90,
           180
+        ],
+        "once": [
+          30,
+          90,
+          180
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-dream",
+      "card_name": "永豐夢行卡（商務御璽／商務鈦金）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "titanium",
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "signature",
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「商務御璽卡」：一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "titanium",
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。",
+          "需完成「設定電子或行動帳單」：未設定時一般消費只有 0.3%。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2026-12-23",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          15,
+          45,
+          90
+        ],
+        "best": [
+          50,
+          150,
+          300
         ],
         "once": [
           30,
@@ -2049,8 +2859,8 @@
       "reviewed": true
     },
     {
-      "card_id": "firstbank-wonderful",
-      "card_name": "第一銀行 Wonderful 星璨卡",
+      "card_id": "tbb-greenlife-ipass",
+      "card_name": "臺企 永續生活一卡通卡",
       "confidence": "official_only",
       "basic": {
         "method": "google_pay",
@@ -2082,904 +2892,19 @@
         "method": "google_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-23",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "firstbank-ileo-debit",
-      "card_name": "第一銀行 iLEO VISA 金融卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 200000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立 iLEO 數位帳戶；回饋存入 iLEO 數位帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 200000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立 iLEO 數位帳戶；回饋存入 iLEO 數位帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 200000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須開立 iLEO 數位帳戶；回饋存入 iLEO 數位帳戶。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-13",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "chb-my-cash",
-      "card_name": "彰銀鈦金商旅卡（My樂現金回饋卡）",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": 100,
-        "max_spend_twd": 20000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 25,
-        "net_rate_bp": 250,
-        "cap_twd_max": 400,
-        "max_spend_twd": 20000,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
         "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 500,
-        "max_spend_twd": 20000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「電子帳單或彰銀帳戶自扣」：使用彰銀信用卡電子帳單，或約定以彰銀存款帳戶自動扣繳卡費（以當期結帳日的狀態認定）。",
-          "需完成「數位存款月平均 2 萬」：正卡人開立彰銀數位存款帳戶，當月臺／外幣活期存款月平均餘額達 20,000 元。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          250
-        ],
-        "best": [
-          150,
-          450,
-          650
-        ],
-        "once": [
-          125,
-          375,
-          550
-        ]
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-richart",
-      "card_name": "台新 Richart 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level2",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          65,
-          195,
-          390
-        ],
-        "best": [
-          165,
-          495,
-          990
-        ],
-        "once": [
-          65,
-          195,
-          390
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-familymart-richart",
-      "card_name": "台新 全家Richart 聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level1",
-        "net_twd_per_1000": 13,
-        "net_rate_bp": 130,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 1」：核卡後即適用，各方案最高 1.3%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": "dining",
-        "tier": "level2",
-        "net_twd_per_1000": 33,
-        "net_rate_bp": 330,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「Level 2」：設定台新銀行帳戶自動扣繳台新信用卡帳款；下一期帳單結帳後的消費適用，最高 3.8%。",
-          "今天切到「好饗刷」方案",
-          "前提：每天可在 Richart Life App 切換方案，消費當下的方案決定回饋。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          65,
-          195,
-          390
-        ],
-        "best": [
-          165,
-          495,
-          990
-        ],
-        "once": [
-          65,
-          195,
-          390
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-dawho",
-      "card_name": "永豐 DAWHO 現金回饋信用卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": "dada",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": "dada",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": "plus",
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": 1000,
-        "max_spend_twd": 25000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「大戶Plus」：當月平均財富 100 萬元以上，且（單筆台幣換外幣 5,000 元以上，或以永豐金證券交割帳戶完成台股交易）。",
-          "需完成「指定任務」：設定 DAWHO 帳戶自動扣繳信用卡款並扣款成功，且使用電子或行動帳單並取消實體帳單；兩項都要達成。",
-          "前提：須先有永豐 DAWHO 數位存款帳戶；不提供附卡。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          250,
-          750,
-          1300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "chb-my-shopping",
-      "card_name": "彰銀鈦金商旅卡（My購卡）",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-55688",
-      "card_name": "永豐 55688 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-dual-currency",
-      "card_name": "永豐 幣倍卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "esun-traveler",
-      "card_name": "玉山公務人員國民旅遊卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限公務人員"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限公務人員"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：限公務人員"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-sport",
-      "card_name": "永豐 SPORT 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
-          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
-          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
-          "需完成「運動目標 + 自動扣繳」：當月在大咖 DACARD App 累積 10,000 大卡或 Apple Watch 圓滿畫圈 10 次，並在回饋前設定永豐或京城帳戶自動扣繳。",
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          250,
-          750,
-          1500
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "ctbc-foodpanda",
-      "card_name": "中信 foodpanda 聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-infinite",
-      "card_name": "聯邦 無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 81,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當月累積消費滿 25,000 元才有加碼",
-          "前提：年收入 NT$200 萬以上"
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
         ],
         "needs_registration": false,
-        "threshold_twd": 25000,
-        "txn_rate_bp": 100
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
       },
       "monthly": {
         "twd": [
@@ -2988,140 +2913,71 @@
           30000
         ],
         "base": [
-          40,
-          120,
-          240
+          25,
+          75,
+          150
         ],
         "best": [
-          40,
-          120,
-          300
+          25,
+          225,
+          450
         ],
         "once": [
-          40,
-          120,
-          240
-        ]
-      },
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-braille",
-      "card_name": "永豐點字金融信用卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "google_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "best": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "once": [
-          33.3,
-          99.9,
-          199.8
+          25,
+          75,
+          150
         ]
       },
       "tie": true,
       "reviewed": false
     },
     {
-      "card_id": "sinopac-dream",
-      "card_name": "永豐夢行卡（商務御璽／商務鈦金）",
-      "confidence": "official_x2",
+      "card_id": "tbb-greenlife-easy",
+      "card_name": "臺企 永續生活悠遊卡",
+      "confidence": "official_only",
       "basic": {
         "method": "google_pay",
         "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "once": {
         "method": "google_pay",
         "plan": null,
-        "tier": "signature",
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「商務御璽卡」：一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "best": {
         "method": "google_pay",
         "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 67,
+        "cap_twd_max": 350,
+        "max_spend_twd": 35000,
+        "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。",
-          "需完成「設定電子或行動帳單」：未設定時一般消費只有 0.3%。"
+          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
+          "當期帳單累積消費滿 6,000 元才有加碼"
         ],
-        "needs_registration": false
+        "needs_registration": false,
+        "threshold_twd": 6000,
+        "txn_rate_bp": 150
       },
       "monthly": {
         "twd": [
@@ -3130,19 +2986,19 @@
           30000
         ],
         "base": [
-          15,
-          45,
-          90
+          25,
+          75,
+          150
         ],
         "best": [
-          50,
-          150,
-          300
+          25,
+          225,
+          450
         ],
         "once": [
-          30,
-          90,
-          180
+          25,
+          75,
+          150
         ]
       },
       "tie": true,
@@ -3151,7 +3007,7 @@
     {
       "card_id": "ctbc-sogo",
       "card_name": "中信 遠東SOGO聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "google_pay",
         "plan": null,
@@ -3287,7 +3143,7 @@
     {
       "card_id": "mega-young2",
       "card_name": "兆豐 e秒刷卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "google_pay",
         "plan": null,
@@ -3355,7 +3211,7 @@
     {
       "card_id": "mega-young-combo",
       "card_name": "兆豐 e秒萬事通金融信用卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "google_pay",
         "plan": null,
@@ -3427,8 +3283,150 @@
       "reviewed": false
     },
     {
+      "card_id": "sinopac-daway",
+      "card_name": "永豐 DAWAY 卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "daway",
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "esun-eztravel",
       "card_name": "玉山 易遊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "firstbank-wonderful",
+      "card_name": "第一銀行 Wonderful 星璨卡",
       "confidence": "official_only",
       "basic": {
         "method": "google_pay",
@@ -3563,9 +3561,230 @@
       "reviewed": false
     },
     {
+      "card_id": "tbb-artfun",
+      "card_name": "臺企 藝FUN悠遊御璽卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-ecard",
+      "card_name": "玉山數位e卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申請帳單e化＋玉山臺幣帳戶自動扣繳卡費」：兩項都要做到才有 0.5% 回饋。",
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申請帳單e化＋玉山臺幣帳戶自動扣繳卡費」：兩項都要做到才有 0.5% 回饋。",
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-kumamon",
+      "card_name": "玉山熊本熊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山帳戶自動扣繳卡費。",
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山帳戶自動扣繳卡費。",
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
       "card_id": "firstbank-yixiang",
       "card_name": "第一銀行 義享天地聯名卡",
-      "confidence": "official_x2",
+      "confidence": "official_only",
       "basic": {
         "method": "google_pay",
         "plan": null,
@@ -3609,6 +3828,7 @@
         ],
         "needs_registration": true
       },
+      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -3629,6 +3849,153 @@
           20,
           60,
           120
+        ]
+      },
+      "reviewed": true
+    },
+    {
+      "card_id": "tbb-yilan",
+      "card_name": "臺企 宜蘭悠遊認同卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "lt30k",
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "lt30k",
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "ge30k",
+        "net_twd_per_1000": 6.5,
+        "net_rate_bp": 65,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期一般消費滿 3 萬元」：依當期帳單可計回饋的消費合計。",
+          "需完成「當期悠遊卡自動加值 3 次以上」：同一期帳單內，用這張卡的悠遊卡自動加值 3 次以上。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          15,
+          45,
+          90
+        ],
+        "best": [
+          32.5,
+          97.5,
+          195
+        ],
+        "once": [
+          15,
+          45,
+          90
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "card_id": "tbb-visa-platinum",
+      "card_name": "臺企 VISA 白金卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "t1",
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": 1500,
+        "max_spend_twd": 750000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期刷卡 1～49,999 元」：0.2%"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "t1",
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": 1500,
+        "max_spend_twd": 750000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期刷卡 1～49,999 元」：0.2%"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "google_pay",
+        "plan": null,
+        "tier": "t5",
+        "net_twd_per_1000": 7.5,
+        "net_rate_bp": 75,
+        "cap_twd_max": 1500,
+        "max_spend_twd": 200000,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需符合「當期刷卡 20 萬元以上」：0.75%（白金卡限定）"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          10,
+          30,
+          60
+        ],
+        "best": [
+          37.5,
+          112.5,
+          225
+        ],
+        "once": [
+          10,
+          30,
+          60
         ]
       },
       "reviewed": false

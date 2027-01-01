@@ -1,7 +1,5 @@
 CHANGED https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html
-CHANGED https://event.esunbank.com.tw/credit/unicard/index.html
-CHANGED https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html
-CHANGED https://www.hsbc.com.tw/credit-cards/products/liveplus/
 CHANGED https://www.taishinbank.com.tw/TSB/personal/credit/
 FAILED https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list: HTTP Error 403: Forbidden
+FAILED https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html: <urlopen error timed out>
 FAILED https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html: HTTP Error 403: Forbidden

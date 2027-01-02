@@ -1,5 +1,4 @@
-CHANGED https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html
-CHANGED https://www.taishinbank.com.tw/TSB/personal/credit/
+FAILED https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html: <urlopen error [Errno 111] Connection refused>
 FAILED https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list: HTTP Error 403: Forbidden
 FAILED https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html: <urlopen error timed out>
 FAILED https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html: HTTP Error 403: Forbidden

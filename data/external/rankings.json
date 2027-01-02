@@ -2,78 +2,78 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "default_sort": "once",
   "rankings": [
     {
       "slug": "general",
       "title_zh": "無腦一卡（不限通路）",
-      "entries": 78
+      "entries": 53
     },
     {
       "slug": "general-uncapped",
       "title_zh": "國內一般消費・回饋無上限",
-      "entries": 65
+      "entries": 51
     },
     {
       "slug": "online",
       "title_zh": "網購總排行",
-      "entries": 87
+      "entries": 57
     },
     {
       "slug": "shopee",
       "title_zh": "蝦皮",
-      "entries": 73
+      "entries": 52
     },
     {
       "slug": "momo",
       "title_zh": "momo",
-      "entries": 76
+      "entries": 51
     },
     {
       "slug": "pchome",
       "title_zh": "PChome",
-      "entries": 91
+      "entries": 54
     },
     {
       "slug": "coupang",
       "title_zh": "酷澎 Coupang",
-      "entries": 73
+      "entries": 51
     },
     {
       "slug": "taobao",
       "title_zh": "淘寶",
-      "entries": 71
+      "entries": 38
     },
     {
       "slug": "amazon",
       "title_zh": "Amazon",
-      "entries": 71
+      "entries": 37
     },
     {
       "slug": "convenience",
       "title_zh": "超商（7-11、全家、萊爾富、OK）",
-      "entries": 105
+      "entries": 45
     },
     {
       "slug": "seven-eleven",
       "title_zh": "7-ELEVEN",
-      "entries": 62
+      "entries": 27
     },
     {
       "slug": "familymart",
       "title_zh": "全家",
-      "entries": 49
+      "entries": 23
     },
     {
       "slug": "supermarket",
       "title_zh": "量販（全聯、大全聯、家樂福、Costco、愛買）",
-      "entries": 73
+      "entries": 52
     },
     {
       "slug": "pxmart",
       "title_zh": "全聯",
-      "entries": 6
+      "entries": 4
     },
     {
       "slug": "costco",
@@ -83,57 +83,57 @@
     {
       "slug": "carrefour",
       "title_zh": "家樂福",
-      "entries": 68
+      "entries": 53
     },
     {
       "slug": "delivery",
       "title_zh": "外送（Uber Eats、foodpanda）",
-      "entries": 75
+      "entries": 51
     },
     {
       "slug": "uber-eats",
       "title_zh": "Uber Eats",
-      "entries": 73
+      "entries": 51
     },
     {
       "slug": "foodpanda",
       "title_zh": "foodpanda",
-      "entries": 74
+      "entries": 51
     },
     {
       "slug": "dining",
       "title_zh": "餐廳",
-      "entries": 86
+      "entries": 62
     },
     {
       "slug": "drinks-coffee",
       "title_zh": "手搖飲和咖啡",
-      "entries": 80
+      "entries": 51
     },
     {
       "slug": "fast-food",
       "title_zh": "速食",
-      "entries": 76
+      "entries": 55
     },
     {
       "slug": "hotpot",
       "title_zh": "火鍋燒肉",
-      "entries": 77
+      "entries": 51
     },
     {
       "slug": "fuel",
       "title_zh": "加油",
-      "entries": 92
+      "entries": 57
     },
     {
       "slug": "ev-charging",
       "title_zh": "充電",
-      "entries": 71
+      "entries": 58
     },
     {
       "slug": "parking",
       "title_zh": "停車與 eTag",
-      "entries": 61
+      "entries": 49
     },
     {
       "slug": "transit",
@@ -143,47 +143,47 @@
     {
       "slug": "thsr",
       "title_zh": "高鐵",
-      "entries": 78
+      "entries": 56
     },
     {
       "slug": "tra",
       "title_zh": "台鐵",
-      "entries": 89
+      "entries": 60
     },
     {
       "slug": "taxi",
       "title_zh": "計程車（Uber、LINE GO、台灣大車隊）",
-      "entries": 74
+      "entries": 52
     },
     {
       "slug": "department",
       "title_zh": "百貨（含週年慶）",
-      "entries": 73
+      "entries": 49
     },
     {
       "slug": "drugstore",
       "title_zh": "藥妝",
-      "entries": 67
+      "entries": 55
     },
     {
       "slug": "electronics",
       "title_zh": "3C（Apple、燦坤、全國電子）",
-      "entries": 70
+      "entries": 55
     },
     {
       "slug": "telecom",
       "title_zh": "電信帳單",
-      "entries": 20
+      "entries": 12
     },
     {
       "slug": "streaming",
       "title_zh": "串流訂閱（Netflix、Disney+、YouTube、Spotify、ChatGPT）",
-      "entries": 71
+      "entries": 55
     },
     {
       "slug": "insurance",
       "title_zh": "保費",
-      "entries": 47
+      "entries": 34
     },
     {
       "slug": "tax",
@@ -193,7 +193,7 @@
     {
       "slug": "utilities",
       "title_zh": "水電瓦斯",
-      "entries": 6
+      "entries": 3
     },
     {
       "slug": "tuition",
@@ -208,17 +208,17 @@
     {
       "slug": "pet",
       "title_zh": "寵物",
-      "entries": 67
+      "entries": 53
     },
     {
       "slug": "movie",
       "title_zh": "電影",
-      "entries": 70
+      "entries": 56
     },
     {
       "slug": "ktv",
       "title_zh": "KTV",
-      "entries": 69
+      "entries": 53
     },
     {
       "slug": "new-customer",
@@ -228,7 +228,7 @@
     {
       "slug": "annual-fee-free",
       "title_zh": "免年費",
-      "entries": 132
+      "entries": 59
     },
     {
       "slug": "student",
@@ -238,12 +238,12 @@
     {
       "slug": "debit",
       "title_zh": "簽帳金融卡",
-      "entries": 9
+      "entries": 4
     },
     {
       "slug": "cashback",
       "title_zh": "現金回饋",
-      "entries": 64
+      "entries": 49
     },
     {
       "slug": "miles",
@@ -253,17 +253,17 @@
     {
       "slug": "points",
       "title_zh": "點數卡",
-      "entries": 42
+      "entries": 18
     },
     {
       "slug": "cobrand",
       "title_zh": "聯名卡",
-      "entries": 9
+      "entries": 7
     },
     {
       "slug": "premium",
       "title_zh": "頂級卡（貴賓室）",
-      "entries": 9
+      "entries": 4
     },
     {
       "slug": "business",
@@ -273,217 +273,217 @@
     {
       "slug": "mobile-pay",
       "title_zh": "行動支付總排行",
-      "entries": 118
+      "entries": 61
     },
     {
       "slug": "apple-pay",
       "title_zh": "Apple Pay",
-      "entries": 66
+      "entries": 55
     },
     {
       "slug": "google-pay",
       "title_zh": "Google Pay",
-      "entries": 55
+      "entries": 43
     },
     {
       "slug": "samsung-pay",
       "title_zh": "Samsung Pay",
-      "entries": 54
+      "entries": 44
     },
     {
       "slug": "line-pay",
       "title_zh": "LINE Pay",
-      "entries": 70
+      "entries": 51
     },
     {
       "slug": "jkopay",
       "title_zh": "街口支付",
-      "entries": 18
+      "entries": 21
     },
     {
       "slug": "pxpay-plus",
       "title_zh": "全支付",
-      "entries": 33
+      "entries": 20
     },
     {
       "slug": "pluspay",
       "title_zh": "全盈+PAY",
-      "entries": 26
+      "entries": 13
     },
     {
       "slug": "icash-pay",
       "title_zh": "icash Pay",
-      "entries": 42
+      "entries": 15
     },
     {
       "slug": "easywallet",
       "title_zh": "悠遊付",
-      "entries": 16
+      "entries": 9
     },
     {
       "slug": "ipass-money",
       "title_zh": "iPASS MONEY",
-      "entries": 6
+      "entries": 3
     },
     {
       "slug": "pi-wallet",
       "title_zh": "Pi 拍錢包",
-      "entries": 6
+      "entries": 8
     },
     {
       "slug": "taiwan-pay",
       "title_zh": "台灣 Pay",
-      "entries": 30
+      "entries": 15
     },
     {
       "slug": "wallet-best-card",
       "title_zh": "各錢包綁哪張卡最好",
-      "entries": 117
+      "entries": 60
     },
     {
       "slug": "overseas",
       "title_zh": "海外消費總排行",
-      "entries": 55
+      "entries": 23
     },
     {
       "slug": "overseas-uncapped",
       "title_zh": "海外消費・回饋無上限",
-      "entries": 49
+      "entries": 18
     },
     {
       "slug": "japan",
       "title_zh": "日本",
-      "entries": 72
+      "entries": 52
     },
     {
       "slug": "korea",
       "title_zh": "韓國",
-      "entries": 69
+      "entries": 45
     },
     {
       "slug": "thailand",
       "title_zh": "泰國",
-      "entries": 68
+      "entries": 44
     },
     {
       "slug": "singapore",
       "title_zh": "新加坡",
-      "entries": 66
+      "entries": 40
     },
     {
       "slug": "hong-kong",
       "title_zh": "香港",
-      "entries": 65
+      "entries": 38
     },
     {
       "slug": "macau",
       "title_zh": "澳門",
-      "entries": 66
+      "entries": 37
     },
     {
       "slug": "china",
       "title_zh": "中國",
-      "entries": 66
+      "entries": 37
     },
     {
       "slug": "vietnam",
       "title_zh": "越南",
-      "entries": 66
+      "entries": 37
     },
     {
       "slug": "malaysia",
       "title_zh": "馬來西亞",
-      "entries": 66
+      "entries": 37
     },
     {
       "slug": "philippines",
       "title_zh": "菲律賓",
-      "entries": 66
+      "entries": 37
     },
     {
       "slug": "indonesia",
       "title_zh": "印尼",
-      "entries": 74
+      "entries": 36
     },
     {
       "slug": "uk",
       "title_zh": "英國",
-      "entries": 55
+      "entries": 24
     },
     {
       "slug": "usa",
       "title_zh": "美國",
-      "entries": 66
+      "entries": 40
     },
     {
       "slug": "canada",
       "title_zh": "加拿大",
-      "entries": 66
+      "entries": 40
     },
     {
       "slug": "australia",
       "title_zh": "澳洲",
-      "entries": 65
+      "entries": 37
     },
     {
       "slug": "new-zealand",
       "title_zh": "紐西蘭",
-      "entries": 65
+      "entries": 37
     },
     {
       "slug": "france",
       "title_zh": "法國",
-      "entries": 55
+      "entries": 24
     },
     {
       "slug": "germany",
       "title_zh": "德國",
-      "entries": 55
+      "entries": 24
     },
     {
       "slug": "italy",
       "title_zh": "義大利",
-      "entries": 55
+      "entries": 24
     },
     {
       "slug": "spain",
       "title_zh": "西班牙",
-      "entries": 55
+      "entries": 23
     },
     {
       "slug": "switzerland",
       "title_zh": "瑞士",
-      "entries": 66
+      "entries": 38
     },
     {
       "slug": "europe",
       "title_zh": "歐洲（另標出排除歐洲的卡）",
-      "entries": 54
+      "entries": 21
     },
     {
       "slug": "overseas-online",
       "title_zh": "海外網購",
-      "entries": 65
+      "entries": 34
     },
     {
       "slug": "hotel-booking",
       "title_zh": "訂房（Agoda、Booking）",
-      "entries": 78
+      "entries": 54
     },
     {
       "slug": "airline",
       "title_zh": "航空公司官網",
-      "entries": 72
+      "entries": 53
     },
     {
       "slug": "travel-agency",
       "title_zh": "旅行社",
-      "entries": 72
+      "entries": 52
     },
     {
       "slug": "duty-free",
       "title_zh": "免稅店",
-      "entries": 69
+      "entries": 53
     },
     {
       "slug": "travel-insurance",
@@ -503,17 +503,17 @@
     {
       "slug": "monthly-2027-01",
       "title_zh": "2027 年 1 月優惠整理",
-      "entries": 79
+      "entries": 55
     },
     {
       "slug": "quarter-2027q1",
       "title_zh": "2027 第一季優惠",
-      "entries": 79
+      "entries": 55
     },
     {
       "slug": "half-2027h1",
       "title_zh": "2027 上半年優惠",
-      "entries": 79
+      "entries": 55
     },
     {
       "slug": "monthly-2026-10",

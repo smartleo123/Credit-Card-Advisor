@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "slug": "jkopay",
   "title_zh": "街口支付",
   "amount_twd": 1000,
@@ -447,6 +447,81 @@
       "reviewed": false
     },
     {
+      "card_id": "ubot-jiho",
+      "card_name": "聯邦 吉鶴卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 20,
+        "net_rate_bp": 200,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+        ],
+        "needs_registration": true
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 40,
+        "net_rate_bp": 200,
+        "cap_twd_max": 600,
+        "max_spend_twd": 30000,
+        "base_uncapped": true,
+        "cap_points_max": null,
+        "requirements": [
+          "當月累積消費滿 20,000 元才有加碼",
+          "總量有限：每月 15 日 10:00 起登錄，每月限量 20,000 名",
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）",
+          "每月登錄：國內一般消費 當月滿 2 萬元登錄再加 2%（最高 4%）"
+        ],
+        "needs_registration": true
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          200,
+          600,
+          1200
+        ],
+        "once": [
+          100,
+          300,
+          600
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
       "card_id": "esun-ubear",
       "card_name": "玉山 U Bear 信用卡",
       "confidence": "official_only",
@@ -517,6 +592,7 @@
           450
         ]
       },
+      "tie": true,
       "reviewed": false
     },
     {
@@ -562,6 +638,7 @@
         "requirements": [],
         "needs_registration": false
       },
+      "verified_ai": "2027-01-01",
       "monthly": {
         "twd": [
           5000,
@@ -584,7 +661,7 @@
           350
         ]
       },
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "firstbank-wonderful",
@@ -731,310 +808,6 @@
       "reviewed": false
     },
     {
-      "card_id": "tcb-hospital",
-      "card_name": "合庫 一般醫院卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 233,
-        "cap_twd_max": 100,
-        "max_spend_twd": 2500,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "申辦資格限制：需為榮民總醫院、長庚醫院、成大醫院、三軍總醫院及所屬院區的在職員工才能申請（依合庫官網卡片頁）。",
-          "前提：限合作醫院員工"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 500
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tcb-kanahei",
-      "card_name": "合庫 卡娜赫拉的小動物悠遊聯名卡（環保綠能卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tcb-kanahei-virtual",
-      "card_name": "合庫 卡娜赫拉的小動物無實體卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tcb-ntuh",
-      "card_name": "合庫 台大醫院卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "jkopay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 233,
-        "cap_twd_max": 100,
-        "max_spend_twd": 2500,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "申辦資格限制：需為台大醫院在職員工才能申請；另須成年、在合庫開立活期性存款且無不良信用紀錄（依合庫官網卡片頁）。",
-          "前提：限台大醫院員工"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 500
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "taishin-jkopay",
       "card_name": "台新街口聯名卡",
       "confidence": "official_only",
@@ -1083,7 +856,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-23",
       "monthly": {
         "twd": [
           5000,
@@ -1107,7 +879,75 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
+    },
+    {
+      "card_id": "dbs-eco",
+      "card_name": "星展 eco 永續極簡卡（原 eco 永續卡）",
+      "confidence": "official_only",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
     },
     {
       "card_id": "sino-cashcard-jcb",
@@ -1152,7 +992,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -1176,18 +1015,18 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
-      "card_id": "kgi-more-buy",
-      "card_name": "凱基魔BUY 卡",
+      "card_id": "firstbank-ipass",
+      "card_name": "第一銀行一卡通聯名卡",
       "confidence": "official_only",
       "basic": {
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -1199,8 +1038,8 @@
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -1212,19 +1051,14 @@
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 180,
-        "cap_twd_max": 300,
-        "max_spend_twd": 9090,
-        "base_uncapped": true,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "當月累積消費滿 3,000 元才有加碼",
-          "每月登錄：行動支付國內消費加碼 3.3%"
-        ],
-        "needs_registration": true,
-        "threshold_twd": 3000,
-        "txn_rate_bp": 400
+        "requirements": [],
+        "needs_registration": false
       },
       "monthly": {
         "twd": [
@@ -1233,33 +1067,387 @@
           30000
         ],
         "base": [
-          35,
-          105,
-          210
+          50,
+          150,
+          300
         ],
         "best": [
-          200,
-          405,
-          510
+          50,
+          150,
+          300
         ],
         "once": [
-          35,
-          105,
-          210
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-linebank",
+      "card_name": "聯邦 LINE Bank 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-m-world",
+      "card_name": "聯邦 M 世界卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：年收入 NT$100 萬以上"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：年收入 NT$100 萬以上"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：年收入 NT$100 萬以上"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          50,
+          150,
+          300
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-mcard",
+      "card_name": "聯邦 M 卡",
+      "confidence": "official_x2",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子化帳單」：申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「電子化帳單」：申辦電子化帳單；未申辦則國內 0.5%、國外 1.5%。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          25,
+          75,
+          150
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "ubot-green",
+      "card_name": "聯邦 綠卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 10,
+        "net_rate_bp": 100,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申辦電子化帳單」：成功申辦聯邦電子化帳單（電子、行動或 LINE 帳單），且回饋時仍有效。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          50,
+          150,
+          300
+        ],
+        "once": [
+          50,
+          150,
+          300
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "firstbank-titanium-travel",
+      "card_name": "第一銀行 鈦金商旅卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "jkopay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 6,
+        "net_rate_bp": 60,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          30,
+          90,
+          180
+        ],
+        "best": [
+          30,
+          90,
+          180
+        ],
+        "once": [
+          30,
+          90,
+          180
         ]
       },
       "reviewed": false
     },
     {
-      "card_id": "tcbbank-mysense",
-      "card_name": "台中銀行 MySense 悠遊御璽卡",
+      "card_id": "firstbank-glory",
+      "card_name": "第一銀行 GLORY+ 世界卡",
       "confidence": "official_only",
       "basic": {
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -1271,8 +1459,8 @@
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
@@ -1284,18 +1472,14 @@
         "method": "jkopay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 100,
-        "net_rate_bp": 500,
-        "cap_twd_max": 300,
-        "max_spend_twd": 3000,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2000,
-        "txn_rate_bp": 1000
+        "requirements": [],
+        "needs_registration": false
       },
       "monthly": {
         "twd": [
@@ -1304,19 +1488,19 @@
           30000
         ],
         "base": [
-          0,
-          0,
-          0
+          20,
+          60,
+          120
         ],
         "best": [
-          300,
-          300,
-          300
+          20,
+          60,
+          120
         ],
         "once": [
-          0,
-          0,
-          0
+          20,
+          60,
+          120
         ]
       },
       "reviewed": false

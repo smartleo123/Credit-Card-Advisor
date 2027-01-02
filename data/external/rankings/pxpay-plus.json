@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "slug": "pxpay-plus",
   "title_zh": "全支付",
   "amount_twd": 1000,
@@ -70,7 +70,7 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2027-01-01",
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -142,7 +142,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -165,7 +164,7 @@
           600
         ]
       },
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "esun-ubear",
@@ -587,7 +586,6 @@
         ],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-23",
       "monthly": {
         "twd": [
           5000,
@@ -611,76 +609,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "taishin-dual-currency",
-      "card_name": "台新雙幣信用卡（美元／日圓／歐元）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "sinopac-55688",
@@ -752,75 +681,6 @@
       "reviewed": true
     },
     {
-      "card_id": "sinopac-dual-currency",
-      "card_name": "永豐 幣倍卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2027-01-01",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
       "card_id": "sino-green",
       "card_name": "永豐 現金回饋 Green 卡",
       "confidence": "official_only",
@@ -863,7 +723,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -887,7 +746,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "sinopac-wbfu",
@@ -1036,147 +895,6 @@
       "reviewed": false
     },
     {
-      "card_id": "kgi-more-buy",
-      "card_name": "凱基魔BUY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 7,
-        "net_rate_bp": 70,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 40,
-        "net_rate_bp": 180,
-        "cap_twd_max": 300,
-        "max_spend_twd": 9090,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當月累積消費滿 3,000 元才有加碼",
-          "每月登錄：行動支付國內消費加碼 3.3%"
-        ],
-        "needs_registration": true,
-        "threshold_twd": 3000,
-        "txn_rate_bp": 400
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          35,
-          105,
-          210
-        ],
-        "best": [
-          200,
-          405,
-          510
-        ],
-        "once": [
-          35,
-          105,
-          210
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-braille",
-      "card_name": "永豐點字金融信用卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "best": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "once": [
-          33.3,
-          99.9,
-          199.8
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "sinopac-sea-mastercard",
       "card_name": "永豐 SEA 萬事達卡（限外籍人士）",
       "confidence": "official_x2",
@@ -1248,88 +966,11 @@
           180
         ]
       },
-      "tie": true,
       "reviewed": true
     },
     {
-      "card_id": "sinopac-dream",
-      "card_name": "永豐夢行卡（商務御璽／商務鈦金）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "signature",
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務御璽卡」：一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。",
-          "需完成「設定電子或行動帳單」：未設定時一般消費只有 0.3%。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          15,
-          45,
-          90
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          30,
-          90,
-          180
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-ipass",
-      "card_name": "臺企 永續生活一卡通卡",
+      "card_id": "taishin-friday",
+      "card_name": "台新 遠傳 friDay 聯名卡",
       "confidence": "official_only",
       "basic": {
         "method": "pxpay_plus",
@@ -1361,156 +1002,10 @@
         "method": "pxpay_plus",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          225,
-          450
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-greenlife-easy",
-      "card_name": "臺企 永續生活悠遊卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
         "net_twd_per_1000": 5,
         "net_rate_bp": 50,
         "cap_twd_max": null,
         "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          225,
-          450
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-everrich",
-      "card_name": "台新昇恆昌聯名卡（御璽／白金／普卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 2500,
-        "max_spend_twd": 500000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 2500,
-        "max_spend_twd": 500000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": 2500,
-        "max_spend_twd": 500000,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [],
@@ -1538,81 +1033,6 @@
           150
         ]
       },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-daway",
-      "card_name": "永豐 DAWAY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
       "reviewed": false
     },
     {
@@ -1766,74 +1186,6 @@
       "reviewed": true
     },
     {
-      "card_id": "taishin-skm-park",
-      "card_name": "台新 SKM Park Outlets 聯名卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          15,
-          45,
-          90
-        ],
-        "best": [
-          15,
-          45,
-          90
-        ],
-        "once": [
-          15,
-          45,
-          90
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "taishin-familymart-richart",
       "card_name": "台新 全家Richart 聯名卡",
       "confidence": "official_x2",
@@ -1909,74 +1261,6 @@
       "reviewed": true
     },
     {
-      "card_id": "taishin-skm",
-      "card_name": "台新 新光三越聯名卡（無限／世界卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          15,
-          45,
-          90
-        ],
-        "best": [
-          15,
-          45,
-          90
-        ],
-        "once": [
-          15,
-          45,
-          90
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "taishin-skm-std",
       "card_name": "台新新光三越聯名卡",
       "confidence": "official_only",
@@ -2043,75 +1327,6 @@
       },
       "tie": true,
       "reviewed": false
-    },
-    {
-      "card_id": "taishin-wealth-infinite",
-      "card_name": "台新財富無限卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "wm",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "wm",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": "wm",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2027-01-01",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          15,
-          45,
-          90
-        ],
-        "best": [
-          15,
-          45,
-          90
-        ],
-        "once": [
-          15,
-          45,
-          90
-        ]
-      },
-      "tie": true,
-      "reviewed": true
     },
     {
       "card_id": "cathay-cube",
@@ -2251,150 +1466,6 @@
           15,
           45,
           90
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-sun",
-      "card_name": "台新太陽卡（指定套餐）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 23,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 30,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 30000,
-        "txn_rate_bp": 120
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          10,
-          30,
-          60
-        ],
-        "best": [
-          10,
-          30,
-          360
-        ],
-        "once": [
-          10,
-          30,
-          60
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "taishin-rose",
-      "card_name": "台新玫瑰卡（指定套餐）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 2,
-        "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "pxpay_plus",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 12,
-        "net_rate_bp": 23,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 30,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 30000,
-        "txn_rate_bp": 120
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          10,
-          30,
-          60
-        ],
-        "best": [
-          10,
-          30,
-          360
-        ],
-        "once": [
-          10,
-          30,
-          60
         ]
       },
       "tie": true,

@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "slug": "samsung-pay",
   "title_zh": "Samsung Pay",
   "amount_twd": 1000,
@@ -434,14 +434,17 @@
         "method": "samsung_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 20,
+        "net_twd_per_1000": 40,
         "net_rate_bp": 200,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
+        "cap_twd_max": 600,
+        "max_spend_twd": 30000,
+        "base_uncapped": true,
         "cap_points_max": null,
         "requirements": [
-          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）"
+          "當月累積消費滿 20,000 元才有加碼",
+          "總量有限：每月 15 日 10:00 起登錄，每月限量 20,000 名",
+          "登錄：聯邦帳戶自動扣繳 國內加碼 1%（合計 2%）",
+          "每月登錄：國內一般消費 當月滿 2 萬元登錄再加 2%（最高 4%）"
         ],
         "needs_registration": true
       },
@@ -457,9 +460,9 @@
           300
         ],
         "best": [
-          100,
-          300,
-          600
+          200,
+          600,
+          1200
         ],
         "once": [
           100,
@@ -883,6 +886,7 @@
         "requirements": [],
         "needs_registration": false
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -906,7 +910,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "ctbc-uniopen",
@@ -1263,75 +1267,6 @@
       "reviewed": true
     },
     {
-      "card_id": "sinopac-dual-currency",
-      "card_name": "永豐 幣倍卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "verified_ai": "2027-01-01",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
       "card_id": "sino-green",
       "card_name": "永豐 現金回饋 Green 卡",
       "confidence": "official_only",
@@ -1374,7 +1309,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -1398,7 +1332,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "sino-cashcard-jcb",
@@ -1443,7 +1377,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -1467,7 +1400,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "sinopac-wbfu",
@@ -1654,7 +1587,6 @@
         "requirements": [],
         "needs_registration": false
       },
-      "verified_ai": "2026-11-01",
       "monthly": {
         "twd": [
           5000,
@@ -1678,7 +1610,7 @@
         ]
       },
       "tie": true,
-      "reviewed": true
+      "reviewed": false
     },
     {
       "card_id": "ubot-m-world",
@@ -1726,80 +1658,6 @@
         "cap_points_max": null,
         "requirements": [
           "前提：年收入 NT$100 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-laidian",
-      "card_name": "聯邦賴點卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "regular",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：要拿 LINE POINTS 回饋，須申辦電子化帳單（電子、行動或 LINE 帳單），並把卡綁定在台灣的 LINE Pay 帳號。"
         ],
         "needs_registration": false
       },
@@ -2051,86 +1909,6 @@
       "reviewed": false
     },
     {
-      "card_id": "sinopac-sport",
-      "card_name": "永豐 SPORT 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
-          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 50,
-        "net_rate_bp": 500,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「大咖 DACARD App」：先下載並註冊大咖 DACARD App、串接運動數據；官網寫沒下載又沒有運動數據，不提供任何優惠回饋。",
-          "需完成「電子或行動帳單」：當月帳單結帳日前設定電子或行動帳單，基本回饋從 0.3% 變 1%。",
-          "需完成「運動目標 + 自動扣繳」：當月在大咖 DACARD App 累積 10,000 大卡或 Apple Watch 圓滿畫圈 10 次，並在回饋前設定永豐或京城帳戶自動扣繳。",
-          "前提：運動與指定通路加碼要在大咖 DACARD App 註冊，當月達成運動目標，並設定永豐或京城帳戶自動扣繳。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          250,
-          750,
-          1500
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
       "card_id": "esun-unicard",
       "card_name": "玉山 Unicard",
       "confidence": "official_only",
@@ -2183,7 +1961,7 @@
         ],
         "needs_registration": true
       },
-      "verified_ai": "2027-01-01",
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -2208,78 +1986,6 @@
       },
       "tie": true,
       "reviewed": true
-    },
-    {
-      "card_id": "ctbc-foodpanda",
-      "card_name": "中信 foodpanda 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「綁定 pandapay 錢包」：foodpanda 聯名卡未綁定或 pandapay 錢包失效時不給胖達幣。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
     },
     {
       "card_id": "esun-ubear",
@@ -2490,151 +2196,6 @@
           240
         ]
       },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "ubot-infinite",
-      "card_name": "聯邦 無限卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 8,
-        "net_rate_bp": 80,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 81,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "當月累積消費滿 25,000 元才有加碼",
-          "前提：年收入 NT$200 萬以上"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 25000,
-        "txn_rate_bp": 100
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          40,
-          120,
-          240
-        ],
-        "best": [
-          40,
-          120,
-          300
-        ],
-        "once": [
-          40,
-          120,
-          240
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-braille",
-      "card_name": "永豐點字金融信用卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 6.66,
-        "net_rate_bp": 67,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "best": [
-          33.3,
-          99.9,
-          199.8
-        ],
-        "once": [
-          33.3,
-          99.9,
-          199.8
-        ]
-      },
       "reviewed": false
     },
     {
@@ -2781,367 +2342,6 @@
       "reviewed": false
     },
     {
-      "card_id": "sinopac-dream",
-      "card_name": "永豐夢行卡（商務御璽／商務鈦金）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "signature",
-        "net_twd_per_1000": 6,
-        "net_rate_bp": 60,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務御璽卡」：一般消費國內 0.6%、國外 1.5%，不用任務；沒有電子帳單加碼與特選通路加碼。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "titanium",
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「商務鈦金卡」：一般消費 0.3%，設定電子或行動帳單再加 0.7%；生活特選通路加碼 3% 只限這個卡等。",
-          "需完成「設定電子或行動帳單」：未設定時一般消費只有 0.3%。"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-12-23",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          15,
-          45,
-          90
-        ],
-        "best": [
-          50,
-          150,
-          300
-        ],
-        "once": [
-          30,
-          90,
-          180
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "ubot-maicoin",
-      "card_name": "聯邦 MaiCoin 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 45,
-        "net_rate_bp": 450,
-        "cap_twd_max": 1200,
-        "max_spend_twd": 30000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "前月新增消費滿 30,001 元，當月才有加碼"
-        ],
-        "needs_registration": false
-      },
-      "verified_ai": "2026-11-01",
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          225,
-          675,
-          1350
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": true
-    },
-    {
-      "card_id": "tbb-greenlife-ipass",
-      "card_name": "臺企 永續生活一卡通卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          225,
-          450
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-greenlife-easy",
-      "card_name": "臺企 永續生活悠遊卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 67,
-        "cap_twd_max": 350,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 150
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          225,
-          450
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "ctbc-sogo",
-      "card_name": "中信 遠東SOGO聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "zunzun",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "zunzun",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "zunzun",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "mega-young",
       "card_name": "兆豐 e秒刷 悠遊／一卡通聯名卡",
       "confidence": "official_only",
@@ -3184,6 +2384,7 @@
         "requirements": [],
         "needs_registration": false
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -3207,7 +2408,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "mega-young2",
@@ -3252,6 +2453,7 @@
         "requirements": [],
         "needs_registration": false
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -3275,7 +2477,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "mega-young-combo",
@@ -3326,6 +2528,7 @@
         ],
         "needs_registration": false
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -3349,149 +2552,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "sinopac-daway",
-      "card_name": "永豐 DAWAY 卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": "daway",
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：回饋為 LINE POINTS，刷卡前須先把 DAWAY 卡綁定 LINE Pay（台灣 LINE 帳號）。"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "esun-eztravel",
-      "card_name": "玉山 易遊卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "firstbank-wonderful",
@@ -3562,189 +2623,207 @@
       "reviewed": false
     },
     {
-      "card_id": "ubot-omamori",
-      "card_name": "聯邦 幸福御守卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-artfun",
-      "card_name": "臺企 藝FUN悠遊御璽卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "samsung_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
-          75,
-          150
-        ],
-        "best": [
-          25,
-          75,
-          150
-        ],
-        "once": [
-          25,
-          75,
-          150
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "firstbank-yixiang",
-      "card_name": "第一銀行 義享天地聯名卡",
+      "card_id": "esun-ecard",
+      "card_name": "玉山數位e卡",
       "confidence": "official_only",
       "basic": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "world",
-        "net_twd_per_1000": 4,
-        "net_rate_bp": 40,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [],
+        "requirements": [
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
         "needs_registration": false
       },
       "once": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "world",
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申請帳單e化＋玉山臺幣帳戶自動扣繳卡費」：兩項都要做到才有 0.5% 回饋。",
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「申請帳單e化＋玉山臺幣帳戶自動扣繳卡費」：兩項都要做到才有 0.5% 回饋。",
+          "前提：沒有實體卡：實體店要綁 Apple Pay、Google Pay 等手機支付，網購輸入卡號。"
+        ],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-kumamon",
+      "card_name": "玉山熊本熊卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 0,
+        "net_rate_bp": 0,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山帳戶自動扣繳卡費。",
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 5,
+        "net_rate_bp": 50,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "需完成「帳單 e 化 + 玉山帳戶自動扣繳」：同時申請電子帳單並用玉山帳戶自動扣繳卡費。",
+          "前提：國內 0.5% 需同時設定帳單 e 化與玉山帳戶自動扣繳；日本消費仍要付 1.5% 國外交易服務費。"
+        ],
+        "needs_registration": false
+      },
+      "verified_ai": "2027-01-01",
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "best": [
+          25,
+          75,
+          150
+        ],
+        "once": [
+          25,
+          75,
+          150
+        ]
+      },
+      "tie": true,
+      "reviewed": true
+    },
+    {
+      "card_id": "mega-happy-combo",
+      "card_name": "兆豐 e秒Happy金融信用卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
         "net_twd_per_1000": 4,
         "net_rate_bp": 40,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [],
+        "requirements": [
+          "前提：須有兆豐存款帳戶（金融卡）"
+        ],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [
+          "前提：須有兆豐存款帳戶（金融卡）"
+        ],
         "needs_registration": false
       },
       "best": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "world",
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 300,
-        "cap_twd_max": 300,
-        "max_spend_twd": 10000,
+        "tier": null,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需完成「申請電子帳單」：完成申請電子帳單並登錄活動，精選通路 3% 才算。",
-          "單筆滿 500 元才有加碼",
-          "登錄：精選通路 3% 刷卡金（需登錄、電子帳單、單筆滿 500）"
+          "前提：須有兆豐存款帳戶（金融卡）"
         ],
-        "needs_registration": true
+        "needs_registration": false
       },
-      "verified_ai": "2026-12-23",
       "monthly": {
         "twd": [
           5000,
@@ -3757,9 +2836,9 @@
           120
         ],
         "best": [
-          150,
-          300,
-          300
+          20,
+          60,
+          120
         ],
         "once": [
           20,
@@ -3767,56 +2846,118 @@
           120
         ]
       },
-      "reviewed": true
+      "tie": true,
+      "reviewed": false
     },
     {
-      "card_id": "tbb-yilan",
-      "card_name": "臺企 宜蘭悠遊認同卡",
-      "confidence": "official_x2",
+      "card_id": "firstbank-glory",
+      "card_name": "第一銀行 GLORY+ 世界卡",
+      "confidence": "official_only",
       "basic": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "lt30k",
-        "net_twd_per_1000": 3,
-        "net_rate_bp": 30,
+        "tier": null,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "once": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "lt30k",
+        "tier": null,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 4,
+        "net_rate_bp": 40,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          20,
+          60,
+          120
+        ],
+        "best": [
+          20,
+          60,
+          120
+        ],
+        "once": [
+          20,
+          60,
+          120
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "sinopac-mitsui-outlet",
+      "card_name": "永豐 MITSUI OUTLET PARK 聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
         "net_twd_per_1000": 3,
         "net_rate_bp": 30,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。"
-        ],
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
         "needs_registration": false
       },
       "best": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "ge30k",
-        "net_twd_per_1000": 6.5,
-        "net_rate_bp": 65,
+        "tier": null,
+        "net_twd_per_1000": 3,
+        "net_rate_bp": 30,
         "cap_twd_max": null,
         "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費滿 3 萬元」：依當期帳單可計回饋的消費合計。",
-          "需完成「當期悠遊卡自動加值 3 次以上」：同一期帳單內，用這張卡的悠遊卡自動加值 3 次以上。"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "monthly": {
@@ -3831,9 +2972,9 @@
           90
         ],
         "best": [
-          32.5,
-          97.5,
-          195
+          15,
+          45,
+          90
         ],
         "once": [
           15,
@@ -3844,52 +2985,46 @@
       "reviewed": false
     },
     {
-      "card_id": "tbb-visa-platinum",
-      "card_name": "臺企 VISA 白金卡",
-      "confidence": "official_x2",
+      "card_id": "esun-luxgen",
+      "card_name": "玉山LUXGEN亮點聯名卡",
+      "confidence": "official_only",
       "basic": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "t1",
+        "tier": null,
         "net_twd_per_1000": 2,
         "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期刷卡 1～49,999 元」：0.2%"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "once": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "t1",
+        "tier": null,
         "net_twd_per_1000": 2,
         "net_rate_bp": 20,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 750000,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期刷卡 1～49,999 元」：0.2%"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "best": {
         "method": "samsung_pay",
         "plan": null,
-        "tier": "t5",
-        "net_twd_per_1000": 7.5,
-        "net_rate_bp": 75,
-        "cap_twd_max": 1500,
-        "max_spend_twd": 200000,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
         "base_uncapped": false,
         "cap_points_max": null,
-        "requirements": [
-          "需符合「當期刷卡 20 萬元以上」：0.75%（白金卡限定）"
-        ],
+        "requirements": [],
         "needs_registration": false
       },
       "monthly": {
@@ -3904,9 +3039,9 @@
           60
         ],
         "best": [
-          37.5,
-          112.5,
-          225
+          10,
+          30,
+          60
         ],
         "once": [
           10,
@@ -3914,6 +3049,143 @@
           60
         ]
       },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-nissan",
+      "card_name": "玉山NISSAN悠遊聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          10,
+          30,
+          60
+        ],
+        "best": [
+          10,
+          30,
+          60
+        ],
+        "once": [
+          10,
+          30,
+          60
+        ]
+      },
+      "tie": true,
+      "reviewed": false
+    },
+    {
+      "card_id": "esun-poya",
+      "card_name": "玉山寶雅悠遊聯名卡",
+      "confidence": "official_only",
+      "basic": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "once": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "best": {
+        "method": "samsung_pay",
+        "plan": null,
+        "tier": null,
+        "net_twd_per_1000": 2,
+        "net_rate_bp": 20,
+        "cap_twd_max": null,
+        "max_spend_twd": null,
+        "base_uncapped": false,
+        "cap_points_max": null,
+        "requirements": [],
+        "needs_registration": false
+      },
+      "monthly": {
+        "twd": [
+          5000,
+          15000,
+          30000
+        ],
+        "base": [
+          10,
+          30,
+          60
+        ],
+        "best": [
+          10,
+          30,
+          60
+        ],
+        "once": [
+          10,
+          30,
+          60
+        ]
+      },
+      "tie": true,
       "reviewed": false
     }
   ],

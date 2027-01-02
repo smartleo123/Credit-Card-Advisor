@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "wallets": [
     {
       "id": "physical",
@@ -101,6 +101,189 @@
           ],
           "corroborating_source_ids": [],
           "verified_at": "2026-10-19"
+        },
+        {
+          "id": "jko-coupang-2027h1",
+          "label_zh": "酷澎單筆滿 500 元 5% 街口幣",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "街口幣",
+          "rate_bp": 500,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "每月 1 日起先到街口支付 App 活動頁登記當月「酷澎日 5% 回饋」，登記後才可獲得回饋。須在酷澎 APP 使用街口支付，單筆實際支付滿 500 元，即時回饋。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "requires_registration": true,
+          "quota_zh": "每筆最高 100 街口幣，每人每月最高 200 街口幣；每月活動總額 100,000 元，先回饋先贏",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-f28b1bcf9909"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-welcome-50-2027h1",
+          "label_zh": "新戶註冊領 50 元街口券",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "街口券",
+          "unit_zh": "每人一張",
+          "conditions_zh": "官方期間寫「即日起－2027/6/30」，本站起始日採 2027/1/1 查證日。註冊街口支付、完成實名或身分認證並綁定支付工具後，領取 50 元街口券。限指定通路，消費不限金額；繳費、捐款、車道服務、高速公路休息站區、機場、百貨館內門市及星巴克隨行卡儲值不適用。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "requires_registration": true,
+          "quota_zh": "每人限領一張 50 元街口券；名額有限",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-42419bfad704"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-first-citycafe-2027q1",
+          "label_zh": "首次付款送 CITY CAFE 咖啡優惠券",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "咖啡優惠券",
+          "unit_zh": "每人一組",
+          "conditions_zh": "限從未使用街口支付完成任何交易的會員，以街口支付完成不限金額的首次交易。優惠券僅限 CITY CAFE 販售門市，不含外送、行動隨時取、i預購及其他現調飲品；部分門市不適用。官方條款未提及需另行登錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每月限前 10,000 名；每人可得買一送一優惠券與 49 元單杯風味飲品優惠券各一張",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-42419bfad704"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-aircoolsim-202701",
+          "label_zh": "酷遊卡登記後 10% 街口幣",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "街口幣",
+          "rate_bp": 1000,
+          "unit_zh": "依活動條件",
+          "conditions_zh": "先在街口支付 App 活動頁登記「酷遊卡 10% 回饋」，再於酷遊卡使用街口支付付款，不限單筆金額，即時回饋。活動正文的登記與回饋期間為 2027/1/1–2/28；頁面另顯示 2026/12/31 11:00 開始、2027/2/28 10:59 結束，本站依正文期間記錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-02-28",
+          "requires_registration": true,
+          "quota_zh": "每人最高 200 街口幣；限量，先回饋先贏",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-c05a125c18a9"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-taobao-fee-2027q1",
+          "label_zh": "淘寶每週四限量免手續費",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "免手續費",
+          "unit_zh": "依活動條件",
+          "conditions_zh": "限淘寶 App 結帳，使用街口帳戶、街利存帳戶或銀行帳戶付款。每週四 00:00 起，先用先贏，不用領券。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每週四限量，每人每日限一次；官方未列每人免手續費金額上限",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-0537bf15d8ed"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-taobao-coupon-202701",
+          "label_zh": "淘寶領券滿 2,000 元折 200 元",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "優惠券",
+          "unit_zh": "依活動條件",
+          "conditions_zh": "每天 00:00 起至淘寶 App 銀行會場（淘寶首頁的支付優惠）領券，滿 2,000 元以街口支付結帳折 200 元。",
+          "valid_from": "2027-01-07",
+          "valid_to": "2027-01-20",
+          "requires_registration": true,
+          "quota_zh": "每張折 200 元；名額有限，先領先贏",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-0537bf15d8ed"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-tripcom-new-2027",
+          "label_zh": "街口介紹的 Trip.com 新戶優惠券",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "折扣優惠券",
+          "unit_zh": "依活動條件",
+          "conditions_zh": "限 Trip.com 新戶，須到 Trip.com App 的「帳號」領取歡迎禮包。飯店 10% off、當地體驗 5% off、租車 8% off、機場接送 15% off。此為 Trip.com 優惠券，詳細規範依 Trip.com 公告。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-12-31",
+          "requires_registration": true,
+          "quota_zh": "機票最高折 300 元；其他類別官方未列金額上限",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-d8436a5e8c2d"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-klook-overseas-202701",
+          "label_zh": "Klook 海外商品 95 折",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "折扣優惠碼",
+          "unit_zh": "依活動條件",
+          "conditions_zh": "在 Klook 官網或 App 購買海外商品，單筆不限金額，結帳時輸入街口專屬優惠碼序號。適用商品依 Klook 活動頁公告。頁面標題寫到 2027/6/30，活動正文只列 2027/1/1–1/31，本站依正文期間記錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-01-31",
+          "requires_registration": true,
+          "quota_zh": "最高折 1,000 元；每月限量 100 組",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-947daf2e9651"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "jko-klook-daytrip-202701",
+          "label_zh": "Klook 全球一日遊等商品 92 折",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "折扣優惠碼",
+          "unit_zh": "依活動條件",
+          "conditions_zh": "在 Klook 官網或 App 購買全球一日遊等商品，單筆不限金額，結帳時輸入街口專屬優惠碼序號。頁面標題為「週日全球一日遊 92折」，正文未寫限週日。本站依正文期間記錄為 2027/1/1–1/31。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-01-31",
+          "requires_registration": true,
+          "quota_zh": "最高折 200 元；每月限量 100 組",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-947daf2e9651"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
         }
       ]
     },
@@ -122,7 +305,7 @@
       "official_url": "https://www.pluspay.com.tw/",
       "promo_index": "https://www.pluspay.com.tw/News/activity",
       "cross_border": [],
-      "notes_zh": "下面列的自有回饋是 2026 年第四季的活動，都在 2026/12/31 結束；2027/1/1 官網連不上，2027 年第一季有沒有新活動還沒確認。會員日（每月 1 號）是全家隨買跨店取的商品優惠，不是 % 回饋，未收錄。",
+      "notes_zh": "會員日（每月 1 號）是全家隨買跨店取的商品優惠，不是 % 回饋，未收錄。",
       "own_rewards": [
         {
           "id": "pp-q4-select",
@@ -214,6 +397,72 @@
           ],
           "corroborating_source_ids": [],
           "verified_at": "2026-10-30"
+        },
+        {
+          "id": "pp-paypay-2027q1-55",
+          "label_zh": "日本 PayPay 商店 筆筆 5.5%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "全盈儲值金",
+          "rate_bp": 550,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "限日本 PayPay 合作商店實體門市，出示全盈+PAY 日本版付款碼或掃描店家立牌 QR Code，以全盈錢包或連結銀行帳戶付款；不支援信用卡及外幣帳戶。官方活動文字未提及需另行登錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每人每月上限 150 元；每月活動總額 33,000 元，活動期間總額 99,000 元",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-1f6fe9550671"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "pp-paypay-2027q1-13",
+          "label_zh": "日本 PayPay 單月累積滿 5,000 元 13%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "全盈儲值金",
+          "rate_bp": 1300,
+          "unit_zh": "單月累計",
+          "conditions_zh": "限日本 PayPay 合作商店實體門市，出示全盈+PAY 日本版付款碼或掃描店家立牌 QR Code，以全盈錢包或連結銀行帳戶付款；不支援信用卡及外幣帳戶。官方活動文字未提及需另行登錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "活動回饋總額用完即提前結束；官方讀取到的文字未列個人回饋上限",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-8abb329be220"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "pp-twqr-payfee-2027q1",
+          "label_zh": "TWQR 掃碼繳費繳稅 單月滿 1,200 元送 100 元",
+          "funding": [
+            "balance",
+            "bank_account",
+            "card"
+          ],
+          "reward_zh": "全盈儲值金",
+          "unit_zh": "單月累計",
+          "conditions_zh": "須掃描帳單上的 TWQR QR Code 繳費或繳稅。繳費限全盈錢包餘額或連結銀行帳戶；繳稅另可用綁定的玉山銀行信用卡。不支援台電與台灣自來水帳單，也不計點數或優惠券折抵。須保持帳戶正常開通至回饋發放。官方活動文字未提及需另行登錄。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每人每月限一次 100 元；每月總量 250 份，依達標先後回饋",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-fix0101b-c29890801933"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
         }
       ]
     },
@@ -298,6 +547,95 @@
           "verified_at": "2026-12-31"
         },
         {
+          "id": "ew-711-2027q1",
+          "label_zh": "7-ELEVEN 單筆滿 100 元 4%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "悠遊付回饋金",
+          "rate_bp": 400,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "限 7-ELEVEN 門市，用悠遊付錢包或綁定銀行帳戶付款，單筆滿 100 元。每月 7 號起可領滿 777 元 7% 券，每月用券限量 2,200 張，先用先得，本站不把這張券算進 4%。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每月每戶上限 1,000 元",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-ew-711-20270101"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "ew-family-2027q1",
+          "label_zh": "全家 單筆滿 100 元 3%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "悠遊付回饋金",
+          "rate_bp": 300,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "限全家便利商店門市，用悠遊付錢包或綁定銀行帳戶付款，單筆滿 100 元。另有限量回饋券，本站不計入。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每月每戶上限 100 元",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-ew-family-20270101"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "ew-bill-2027",
+          "label_zh": "逢 1 生活繳費 加碼 2%",
+          "funding": [
+            "balance",
+            "bank_account",
+            "card"
+          ],
+          "reward_zh": "悠遊付回饋金",
+          "rate_bp": 200,
+          "unit_zh": "每筆繳費",
+          "conditions_zh": "每月 1、11、21、31 號繳水電瓦斯等生活繳費，加碼 2%。活動從 2027/1/11 起。",
+          "valid_from": "2027-01-11",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每日每戶上限 50 元；每日回饋總額 12 萬元，先扣款先得",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-ew-bill-20270101"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
+          "id": "ew-korea-2027q1",
+          "label_zh": "韓國 TWQR 商店 筆筆 18.5%",
+          "funding": [
+            "balance",
+            "bank_account"
+          ],
+          "reward_zh": "悠遊付回饋金",
+          "rate_bp": 1850,
+          "unit_zh": "每筆交易",
+          "conditions_zh": "限韓國貼有 TWQR 的特約店，用悠遊付付款碼，並以錢包或綁定銀行帳戶付款。官方另寫免 1.5% 海外手續費，合計最高 20%；手續費減免不是回饋，本站只記 18.5%。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-03-31",
+          "requires_registration": false,
+          "quota_zh": "每會員每月上限 600 元；每月另有總額上限",
+          "confidence": "official_only",
+          "source_ids": [
+            "src-ew-korea-20270101"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        },
+        {
           "id": "ew-ride-dec2026",
           "label_zh": "雙北捷運公車 單月 11／21／30 趟送回饋券（12 月–1 月）",
           "funding": [
@@ -330,7 +668,28 @@
       "operator_id": "epay-ipass",
       "official_url": "https://www.i-pass.com.tw/",
       "promo_index": "https://www.i-pass.com.tw/Preferential",
-      "cross_border": []
+      "cross_border": [],
+      "own_rewards": [
+        {
+          "id": "ipass-google-green-10x",
+          "label_zh": "Google 錢包一卡通 大眾運輸綠點 10 倍（每趟 1 點）",
+          "funding": [
+            "any"
+          ],
+          "reward_zh": "一卡通綠點",
+          "unit_zh": "每趟大眾運輸",
+          "conditions_zh": "限 Google 錢包的一卡通儲值卡功能搭乘全台大眾運輸，不是 iPASS MONEY 掃碼付款。要完成記名、註冊 iPASS MONEY，並加入綠點回饋計畫。每趟 1 點，1 點折 1 元，含原本每趟 0.1 點。",
+          "valid_from": "2027-01-01",
+          "valid_to": "2027-06-30",
+          "requires_registration": true,
+          "confidence": "official_only",
+          "source_ids": [
+            "src-ipass-google-wallet-20270101"
+          ],
+          "corroborating_source_ids": [],
+          "verified_at": "2027-01-01"
+        }
+      ]
     },
     {
       "id": "icash_pay",

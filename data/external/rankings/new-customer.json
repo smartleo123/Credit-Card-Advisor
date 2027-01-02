@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "slug": "new-customer",
   "title_zh": "新戶首刷禮",
   "amount_twd": 1000,
@@ -15,10 +15,8 @@
     "esun-ubear-newcard-3ch-10pct-2026q4",
     "sino-cashcard-jcb-new-designated-6pct-2026q4",
     "sinopac-55688-new-app10-2026h2",
-    "sinopac-dual-currency-newcard-pay-2pct-2027h1",
     "sinopac-new-mobilepay-20pct-2027h1",
     "taishin-richart-insurance-new-2027q1",
-    "tbb-greenlife-new-pay-3pct-2027",
     "ubot-jiho-new-japan-4pct-2027h1"
   ]
 }

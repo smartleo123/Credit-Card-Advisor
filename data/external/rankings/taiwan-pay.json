@@ -2,7 +2,7 @@
   "license": "CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）",
   "attribution": "台灣支付優惠站 https://pay.elggum.com",
   "disclaimer_zh": "本資料整理自銀行與支付業者公開資訊，可能有誤或已變更，實際回饋以各機構公告為準。謹慎理財 信用至上。",
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "slug": "taiwan-pay",
   "title_zh": "台灣 Pay",
   "amount_twd": 1000,
@@ -530,80 +530,6 @@
       "reviewed": false
     },
     {
-      "card_id": "firstbank-dual-titanium",
-      "card_name": "第一銀行 雙幣鈦金商旅卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 21,
-        "net_rate_bp": 210,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 21,
-        "net_rate_bp": 210,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 21,
-        "net_rate_bp": 210,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          105,
-          190,
-          280
-        ],
-        "best": [
-          105,
-          190,
-          280
-        ],
-        "once": [
-          105,
-          190,
-          280
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
       "card_id": "tbb-visa-infinite",
       "card_name": "臺企 福企無限卡",
       "confidence": "official_x2",
@@ -672,162 +598,6 @@
           105,
           190,
           280
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-greenlife-ipass",
-      "card_name": "臺企 永續生活一卡通卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 217,
-        "cap_twd_max": 450,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 300
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          100,
-          175,
-          250
-        ],
-        "best": [
-          100,
-          325,
-          550
-        ],
-        "once": [
-          100,
-          175,
-          250
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-greenlife-easy",
-      "card_name": "臺企 永續生活悠遊卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 30,
-        "net_rate_bp": 217,
-        "cap_twd_max": 450,
-        "max_spend_twd": 35000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「Hokii 數位會員＋臺企數位帳戶自動扣繳」：加入臺企 Hokii 數位會員，同時開臺企臺幣與外幣數位存款帳戶，並設定用臺幣數位存款帳戶（不含證券交割戶）自動扣繳本卡卡費、當期扣款成功，而且當期帳單一般消費滿 6,000 元。",
-          "當期帳單累積消費滿 6,000 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 6000,
-        "txn_rate_bp": 300
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          100,
-          175,
-          250
-        ],
-        "best": [
-          100,
-          325,
-          550
-        ],
-        "once": [
-          100,
-          175,
-          250
         ]
       },
       "tie": true,
@@ -904,96 +674,21 @@
           250
         ]
       },
-      "tie": true,
       "reviewed": false
     },
     {
-      "card_id": "tbb-artfun",
-      "card_name": "臺企 藝FUN悠遊御璽卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 20,
-        "net_rate_bp": 200,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          100,
-          175,
-          250
-        ],
-        "best": [
-          100,
-          175,
-          250
-        ],
-        "once": [
-          100,
-          175,
-          250
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-smeg",
-      "card_name": "臺企 信保基金111關懷認同卡",
+      "card_id": "firstbank-glory",
+      "card_name": "第一銀行 GLORY+ 世界卡",
       "confidence": "official_only",
       "basic": {
         "method": "tw_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
         "cap_twd_max": 100,
         "max_spend_twd": 6666,
-        "base_uncapped": true,
+        "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
           "限掃碼付款（感應支付不算）"
@@ -1004,11 +699,11 @@
         "method": "tw_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
         "cap_twd_max": 100,
         "max_spend_twd": 6666,
-        "base_uncapped": true,
+        "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
           "限掃碼付款（感應支付不算）"
@@ -1019,11 +714,11 @@
         "method": "tw_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
         "cap_twd_max": 100,
         "max_spend_twd": 6666,
-        "base_uncapped": true,
+        "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
           "限掃碼付款（感應支付不算）"
@@ -1037,703 +732,39 @@
           30000
         ],
         "base": [
-          95,
-          160,
-          220
-        ],
-        "best": [
-          95,
-          160,
-          220
-        ],
-        "once": [
-          95,
-          160,
-          220
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-lionsclub",
-      "card_name": "臺企 國際獅子會台灣總會認同卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          95,
-          160,
-          220
-        ],
-        "best": [
-          95,
-          160,
-          220
-        ],
-        "once": [
-          95,
-          160,
-          220
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-eldercaring",
-      "card_name": "臺企 銀色之愛信用卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 19,
-        "net_rate_bp": 190,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          95,
-          160,
-          220
-        ],
-        "best": [
-          95,
-          160,
-          220
-        ],
-        "once": [
-          95,
-          160,
-          220
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "mega-gogoro",
-      "card_name": "兆豐 Gogoro 聯名卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 25,
-        "net_rate_bp": 250,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "每月登錄：兆豐信用卡綁台灣Pay 掃碼消費每月登錄享 1.5% 刷卡金"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          125,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tcb-kanahei",
-      "card_name": "合庫 卡娜赫拉的小動物悠遊聯名卡（環保綠能卡）",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tcb-kanahei-virtual",
-      "card_name": "合庫 卡娜赫拉的小動物無實體卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 110,
-        "net_rate_bp": 433,
-        "cap_twd_max": 100,
-        "max_spend_twd": 1000,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "當期帳單累積消費滿 2,999 元才有加碼",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false,
-        "threshold_twd": 2999,
-        "txn_rate_bp": 1100
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          50,
-          150,
-          300
-        ],
-        "best": [
-          150,
-          250,
-          400
-        ],
-        "once": [
-          50,
-          150,
-          300
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "mega-dual-currency",
-      "card_name": "兆豐 雙幣鈦金商旅卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 5,
-        "net_rate_bp": 50,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 10,
-        "net_rate_bp": 100,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「電子帳單」：綁定電子帳單（不含行動帳單）並取消紙本。"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 25,
-        "net_rate_bp": 250,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需完成「電子帳單」：綁定電子帳單（不含行動帳單）並取消紙本。",
-          "每月登錄：兆豐信用卡綁台灣Pay 掃碼消費每月登錄享 1.5% 刷卡金"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          25,
           75,
-          150
+          100,
+          100
         ],
         "best": [
-          125,
-          250,
-          400
+          75,
+          100,
+          100
         ],
         "once": [
-          50,
-          150,
-          300
+          75,
+          100,
+          100
         ]
       },
       "tie": true,
       "reviewed": false
     },
     {
-      "card_id": "tbb-yilan",
-      "card_name": "臺企 宜蘭悠遊認同卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": "lt30k",
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": "lt30k",
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費未滿 3 萬元」：依當期帳單可計回饋的消費合計。",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": "ge30k",
-        "net_twd_per_1000": 21.5,
-        "net_rate_bp": 215,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "需符合「當期一般消費滿 3 萬元」：依當期帳單可計回饋的消費合計。",
-          "需完成「當期悠遊卡自動加值 3 次以上」：同一期帳單內，用這張卡的悠遊卡自動加值 3 次以上。",
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          90,
-          145,
-          190
-        ],
-        "best": [
-          107.5,
-          197.5,
-          295
-        ],
-        "once": [
-          90,
-          145,
-          190
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-chaotiangong",
-      "card_name": "臺企 北港朝天宮認同卡",
-      "confidence": "official_x2",
+      "card_id": "firstbank-living-green",
+      "card_name": "第一銀行 Living Green 綠活卡",
+      "confidence": "official_only",
       "basic": {
         "method": "tw_pay",
         "plan": null,
         "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
         "cap_twd_max": 100,
         "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          90,
-          145,
-          190
-        ],
-        "best": [
-          90,
-          145,
-          190
-        ],
-        "once": [
-          90,
-          145,
-          190
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-temple",
-      "card_name": "臺企 宮廟認同卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 18,
-        "net_rate_bp": 180,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": true,
-        "cap_points_max": null,
-        "requirements": [
-          "限掃碼付款（感應支付不算）"
-        ],
-        "needs_registration": false
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          90,
-          145,
-          190
-        ],
-        "best": [
-          90,
-          145,
-          190
-        ],
-        "once": [
-          90,
-          145,
-          190
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "tbb-visa-platinum",
-      "card_name": "臺企 VISA 白金卡",
-      "confidence": "official_x2",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": "t1",
-        "net_twd_per_1000": 17,
-        "net_rate_bp": 170,
-        "cap_twd_max": 1600,
-        "max_spend_twd": 750000,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需符合「當期刷卡 1～49,999 元」：0.2%",
           "限掃碼付款（感應支付不算）"
         ],
         "needs_registration": false
@@ -1741,15 +772,14 @@
       "once": {
         "method": "tw_pay",
         "plan": null,
-        "tier": "t1",
-        "net_twd_per_1000": 17,
-        "net_rate_bp": 170,
-        "cap_twd_max": 1600,
-        "max_spend_twd": 750000,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
+        "cap_twd_max": 100,
+        "max_spend_twd": 6666,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需符合「當期刷卡 1～49,999 元」：0.2%",
           "限掃碼付款（感應支付不算）"
         ],
         "needs_registration": false
@@ -1757,15 +787,14 @@
       "best": {
         "method": "tw_pay",
         "plan": null,
-        "tier": "t5",
-        "net_twd_per_1000": 22.5,
-        "net_rate_bp": 225,
-        "cap_twd_max": 1600,
-        "max_spend_twd": 200000,
+        "tier": null,
+        "net_twd_per_1000": 15,
+        "net_rate_bp": 150,
+        "cap_twd_max": 100,
+        "max_spend_twd": 6666,
         "base_uncapped": false,
         "cap_points_max": null,
         "requirements": [
-          "需符合「當期刷卡 20 萬元以上」：0.75%（白金卡限定）",
           "限掃碼付款（感應支付不算）"
         ],
         "needs_registration": false
@@ -1777,21 +806,22 @@
           30000
         ],
         "base": [
-          85,
-          130,
-          160
+          75,
+          100,
+          100
         ],
         "best": [
-          112.5,
-          212.5,
-          325
+          75,
+          100,
+          100
         ],
         "once": [
-          85,
-          130,
-          160
+          75,
+          100,
+          100
         ]
       },
+      "tie": true,
       "reviewed": false
     },
     {
@@ -1839,6 +869,7 @@
         ],
         "needs_registration": true
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -1862,7 +893,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "mega-young2",
@@ -1909,6 +940,7 @@
         ],
         "needs_registration": true
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -1932,7 +964,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "mega-young-combo",
@@ -1984,6 +1016,7 @@
         ],
         "needs_registration": true
       },
+      "verified_ai": "2027-01-02",
       "monthly": {
         "twd": [
           5000,
@@ -2007,7 +1040,7 @@
         ]
       },
       "tie": true,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "card_id": "mega-happy-combo",
@@ -2081,156 +1114,6 @@
           120
         ]
       },
-      "reviewed": false
-    },
-    {
-      "card_id": "mega-world",
-      "card_name": "兆豐 世界卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上",
-          "每月登錄：兆豐信用卡綁台灣Pay 掃碼消費每月登錄享 1.5% 刷卡金"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          75,
-          100,
-          100
-        ],
-        "once": [
-          0,
-          0,
-          0
-        ]
-      },
-      "tie": true,
-      "reviewed": false
-    },
-    {
-      "card_id": "mega-infinite",
-      "card_name": "兆豐 無限卡",
-      "confidence": "official_only",
-      "basic": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "once": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 0,
-        "net_rate_bp": 0,
-        "cap_twd_max": null,
-        "max_spend_twd": null,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上"
-        ],
-        "needs_registration": false
-      },
-      "best": {
-        "method": "tw_pay",
-        "plan": null,
-        "tier": null,
-        "net_twd_per_1000": 15,
-        "net_rate_bp": 150,
-        "cap_twd_max": 100,
-        "max_spend_twd": 6666,
-        "base_uncapped": false,
-        "cap_points_max": null,
-        "requirements": [
-          "前提：年收入 NT$200 萬以上或兆豐近六個月平均存款 NT$300 萬以上",
-          "每月登錄：兆豐信用卡綁台灣Pay 掃碼消費每月登錄享 1.5% 刷卡金"
-        ],
-        "needs_registration": true
-      },
-      "monthly": {
-        "twd": [
-          5000,
-          15000,
-          30000
-        ],
-        "base": [
-          0,
-          0,
-          0
-        ],
-        "best": [
-          75,
-          100,
-          100
-        ],
-        "once": [
-          0,
-          0,
-          0
-        ]
-      },
-      "tie": true,
       "reviewed": false
     }
   ],
